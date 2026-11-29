@@ -1,12 +1,50 @@
 {
   "date": "2026-11-27",
-  "updated_at": "2026-11-28 20:02:43",
+  "updated_at": "2026-11-29 12:02:46",
   "stats": {
-    "processed": 38,
+    "processed": 49,
     "alerts": 0,
-    "filtered": 16
+    "filtered": 18
   },
   "events": [
+    {
+      "time": "2026-11-29 11:59",
+      "type": "archive",
+      "title": "中天金融，重组新进展！",
+      "content": "这家券商股权结构迎新变化。 根据企查查，中天国富证券近期完成工商变更登记，新增贵阳农村商业银行、平安银行两名股东。 除上述已落地的小比例股权变动外...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/zqgd/2026-11-29/doc-inkakpur0590221.shtml",
+      "stocks": [
+        {
+          "name": "平安银行",
+          "code": "000001",
+          "match_reason": "直接提及[平安银行]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-11-29 11:15",
+      "type": "archive",
+      "title": "科学家与企业家深度对接会——算力专场在沪举行",
+      "content": "百名科学家与百名产业代表面对面，推动算力创新从实验室走向生产线 11 月 28 日，由中国科技发展基金会指导，上海市长宁区科学技术委员会、中国平安支持...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/csjzbj/2026-11-29/doc-inkakint0695944.shtml",
+      "stocks": [
+        {
+          "name": "中国平安",
+          "code": "601318",
+          "match_reason": "直接提及[中国平安]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-11-28 18:37",
       "type": "archive",
@@ -417,7 +455,9 @@
     "002872": "2026-11-27 20:06",
     "002651": "2026-11-27 20:06",
     "002579": "2026-11-28 12:05",
-    "002548": "2026-11-28 12:05"
+    "002548": "2026-11-28 12:05",
+    "000001": "2026-11-29 12:05",
+    "601318": "2026-11-29 12:05"
   },
   "watchlist": [
     {
@@ -426,7 +466,7 @@
       "keywords": "直接提及[克来机电]（选股推荐）",
       "reason": "新闻提及 | 5次",
       "source": "event",
-      "selected_at": "2026-11-28 20:05",
+      "selected_at": "2026-11-29 12:05",
       "first_seen": "2026-11-27 16:33",
       "is_new": false
     },
@@ -436,7 +476,7 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 4次",
       "source": "event",
-      "selected_at": "2026-11-28 20:05",
+      "selected_at": "2026-11-29 12:05",
       "first_seen": "2026-11-27 16:33",
       "is_new": false
     },
@@ -446,7 +486,7 @@
       "keywords": "直接提及[九阳股份]（选股推荐）",
       "reason": "新闻提及 | 3次",
       "source": "event",
-      "selected_at": "2026-11-28 20:05",
+      "selected_at": "2026-11-29 12:05",
       "first_seen": "2026-11-27 16:33",
       "is_new": false
     },
@@ -456,7 +496,7 @@
       "keywords": "直接提及[东方海洋]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-11-28 20:05",
+      "selected_at": "2026-11-29 12:05",
       "first_seen": "2026-11-27 16:33",
       "is_new": false
     },
@@ -466,9 +506,29 @@
       "keywords": "直接提及[全筑股份]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-11-28 20:05",
+      "selected_at": "2026-11-29 12:05",
       "first_seen": "2026-11-27 16:33",
       "is_new": false
+    },
+    {
+      "name": "平安银行",
+      "code": "000001",
+      "keywords": "直接提及[平安银行]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-11-29 12:05",
+      "first_seen": "2026-11-29 12:05",
+      "is_new": true
+    },
+    {
+      "name": "中国平安",
+      "code": "601318",
+      "keywords": "直接提及[中国平安]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-11-29 12:05",
+      "first_seen": "2026-11-29 12:05",
+      "is_new": true
     },
     {
       "name": "中京电子",
@@ -476,7 +536,7 @@
       "keywords": "直接提及[中京电子]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-28 20:05",
+      "selected_at": "2026-11-29 12:05",
       "first_seen": "2026-11-28 12:05",
       "is_new": false
     },
@@ -486,7 +546,7 @@
       "keywords": "直接提及[金新农]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-28 20:05",
+      "selected_at": "2026-11-29 12:05",
       "first_seen": "2026-11-28 12:05",
       "is_new": false
     },
@@ -496,7 +556,7 @@
       "keywords": "直接提及[和仁科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-28 20:05",
+      "selected_at": "2026-11-29 12:05",
       "first_seen": "2026-11-27 16:33",
       "is_new": false
     },
@@ -506,7 +566,7 @@
       "keywords": "直接提及[报 喜 鸟]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-28 20:05",
+      "selected_at": "2026-11-29 12:05",
       "first_seen": "2026-11-27 16:33",
       "is_new": false
     },
@@ -516,7 +576,7 @@
       "keywords": "直接提及[天圣制药]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-28 20:05",
+      "selected_at": "2026-11-29 12:05",
       "first_seen": "2026-11-27 20:06",
       "is_new": false
     },
@@ -526,7 +586,7 @@
       "keywords": "直接提及[利君股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-28 20:05",
+      "selected_at": "2026-11-29 12:05",
       "first_seen": "2026-11-27 20:06",
       "is_new": false
     },
@@ -536,7 +596,7 @@
       "keywords": "直接提及[北纬科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-28 20:05",
+      "selected_at": "2026-11-29 12:05",
       "first_seen": "2026-11-27 16:33",
       "is_new": false
     },
@@ -546,27 +606,7 @@
       "keywords": "直接提及[好当家]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-28 20:05",
-      "first_seen": "2026-11-27 16:33",
-      "is_new": false
-    },
-    {
-      "name": "盛剑科技",
-      "code": "603324",
-      "keywords": "直接提及[盛剑科技]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-11-28 20:05",
-      "first_seen": "2026-11-27 16:33",
-      "is_new": false
-    },
-    {
-      "name": "冰山冷热",
-      "code": "000530",
-      "keywords": "直接提及[冰山冷热]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-11-28 20:05",
+      "selected_at": "2026-11-29 12:05",
       "first_seen": "2026-11-27 16:33",
       "is_new": false
     }
