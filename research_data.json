@@ -1,12 +1,31 @@
 {
   "date": "2026-11-27",
-  "updated_at": "2026-11-29 12:02:46",
+  "updated_at": "2026-11-29 20:02:43",
   "stats": {
-    "processed": 49,
+    "processed": 57,
     "alerts": 0,
-    "filtered": 18
+    "filtered": 19
   },
   "events": [
+    {
+      "time": "2026-11-29 19:19",
+      "type": "archive",
+      "title": "中信证券：历史最快调整后的应对",
+      "content": "来源：中信证券研究 文|裘翔 高玉森 陈泽平 吴安东 张铭楷 陈峰 本轮机构重仓股与成长宽基跌速创2000年以来最快，但对比2000年与2008年...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/2026-11-29/doc-inkamesf3669148.shtml",
+      "stocks": [
+        {
+          "name": "中信证券",
+          "code": "600030",
+          "match_reason": "直接提及[中信证券]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-11-29 11:59",
       "type": "archive",
@@ -461,22 +480,22 @@
   },
   "watchlist": [
     {
+      "name": "中信证券",
+      "code": "600030",
+      "keywords": "直接提及[中信证券]（选股推荐）",
+      "reason": "新闻提及 | 5次",
+      "source": "event",
+      "selected_at": "2026-11-29 20:05",
+      "first_seen": "2026-11-27 16:33",
+      "is_new": false
+    },
+    {
       "name": "克来机电",
       "code": "603960",
       "keywords": "直接提及[克来机电]（选股推荐）",
       "reason": "新闻提及 | 5次",
       "source": "event",
-      "selected_at": "2026-11-29 12:05",
-      "first_seen": "2026-11-27 16:33",
-      "is_new": false
-    },
-    {
-      "name": "中信证券",
-      "code": "600030",
-      "keywords": "直接提及[中信证券]（选股推荐）",
-      "reason": "新闻提及 | 4次",
-      "source": "event",
-      "selected_at": "2026-11-29 12:05",
+      "selected_at": "2026-11-29 20:05",
       "first_seen": "2026-11-27 16:33",
       "is_new": false
     },
@@ -486,7 +505,7 @@
       "keywords": "直接提及[九阳股份]（选股推荐）",
       "reason": "新闻提及 | 3次",
       "source": "event",
-      "selected_at": "2026-11-29 12:05",
+      "selected_at": "2026-11-29 20:05",
       "first_seen": "2026-11-27 16:33",
       "is_new": false
     },
@@ -496,7 +515,7 @@
       "keywords": "直接提及[东方海洋]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-11-29 12:05",
+      "selected_at": "2026-11-29 20:05",
       "first_seen": "2026-11-27 16:33",
       "is_new": false
     },
@@ -506,7 +525,7 @@
       "keywords": "直接提及[全筑股份]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-11-29 12:05",
+      "selected_at": "2026-11-29 20:05",
       "first_seen": "2026-11-27 16:33",
       "is_new": false
     },
@@ -516,9 +535,9 @@
       "keywords": "直接提及[平安银行]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-29 12:05",
+      "selected_at": "2026-11-29 20:05",
       "first_seen": "2026-11-29 12:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中国平安",
@@ -526,9 +545,9 @@
       "keywords": "直接提及[中国平安]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-29 12:05",
+      "selected_at": "2026-11-29 20:05",
       "first_seen": "2026-11-29 12:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中京电子",
@@ -536,7 +555,7 @@
       "keywords": "直接提及[中京电子]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-29 12:05",
+      "selected_at": "2026-11-29 20:05",
       "first_seen": "2026-11-28 12:05",
       "is_new": false
     },
@@ -546,7 +565,7 @@
       "keywords": "直接提及[金新农]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-29 12:05",
+      "selected_at": "2026-11-29 20:05",
       "first_seen": "2026-11-28 12:05",
       "is_new": false
     },
@@ -556,7 +575,7 @@
       "keywords": "直接提及[和仁科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-29 12:05",
+      "selected_at": "2026-11-29 20:05",
       "first_seen": "2026-11-27 16:33",
       "is_new": false
     },
@@ -566,7 +585,7 @@
       "keywords": "直接提及[报 喜 鸟]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-29 12:05",
+      "selected_at": "2026-11-29 20:05",
       "first_seen": "2026-11-27 16:33",
       "is_new": false
     },
@@ -576,7 +595,7 @@
       "keywords": "直接提及[天圣制药]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-29 12:05",
+      "selected_at": "2026-11-29 20:05",
       "first_seen": "2026-11-27 20:06",
       "is_new": false
     },
@@ -586,7 +605,7 @@
       "keywords": "直接提及[利君股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-29 12:05",
+      "selected_at": "2026-11-29 20:05",
       "first_seen": "2026-11-27 20:06",
       "is_new": false
     },
@@ -596,7 +615,7 @@
       "keywords": "直接提及[北纬科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-29 12:05",
+      "selected_at": "2026-11-29 20:05",
       "first_seen": "2026-11-27 16:33",
       "is_new": false
     },
@@ -606,7 +625,7 @@
       "keywords": "直接提及[好当家]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-29 12:05",
+      "selected_at": "2026-11-29 20:05",
       "first_seen": "2026-11-27 16:33",
       "is_new": false
     }
