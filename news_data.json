@@ -1,15 +1,300 @@
 {
-  "update_time": "2026-11-30 08:48:26",
-  "total": 252,
+  "update_time": "2026-11-30 09:08:46",
+  "total": 253,
   "source_stats": {
-    "新浪财经": 37,
-    "同花顺": 100,
+    "新浪财经": 38,
     "网易财经": 85,
-    "财联社": 30
+    "财联社": 30,
+    "同花顺": 100
   },
-  "hot_count": 12,
-  "important_count": 48,
+  "hot_count": 10,
+  "important_count": 52,
   "items": [
+    {
+      "id": "sinacomos:nkannmn3597630",
+      "time_str": "",
+      "time": 1796000646000,
+      "title": "开盘|国内期货主力合约涨多跌少，沪锡涨超6%",
+      "text": "早盘开盘，国内期货主力合约涨多跌少，沪锡涨超6%，氢氧化锂涨超4%，烧碱、沪银涨近4%，碳酸锂、沪金涨超2%，纯碱、氧化铝、铁矿石涨超1%。",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-30/doc-inkannmn3597630.shtml",
+      "sub_source": "市场资讯",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkannmn3597305",
+      "time_str": "",
+      "time": 1796000623000,
+      "title": "韩国交易所申报系统遭黑客攻击 138人信息泄露",
+      "text": "据韩联社援引韩国交易所（KRX）的消息，在恶意软件被植入韩国交易所的上市公司信息披露系统后，导致138人的个人信息遭到泄露。韩国交易所于11月27日左右发现了此次入侵事件...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkannmn3597305.shtml",
+      "sub_source": "环球市场播报",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkannmt0044737",
+      "time_str": "",
+      "time": 1796000598000,
+      "title": "韩国基准股指Kospi大涨 市场预期股市稳定基金规模将扩大",
+      "text": " 韩国股市基准指数Kospi一度上涨逾3.8%，连续第三个交易日走高，因为市场预期政府可能会将股市稳定基金的规模扩大一倍。",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkannmt0044737.shtml",
+      "sub_source": "环球市场播报",
+      "importance": "important"
+    },
+    {
+      "id": "sinacomos:nkannmt0039265",
+      "time_str": "",
+      "time": 1796000259000,
+      "title": "俊盟国际发布中期业绩 股东应占溢利270.6万港元同比增加23.51%",
+      "text": " 俊盟国际（08062）发布截至2026年9月30日止六个月中期业绩，集团收益3783万港元，同比减少9.32%；股东应占溢利270.6万港元，同比增加23.51%；每股盈利0.56港仙。",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-11-30/doc-inkannmt0039265.shtml",
+      "sub_source": "新浪港股",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkannmr3262775",
+      "time_str": "",
+      "time": 1796000252000,
+      "title": "映恩生物-B根据2025年股份计划授出期权及限制性股份单位",
+      "text": "映恩生物-B（09606）公布，为向雇员及主要服务提供商提供长期激励及肯定其对集团的贡献，于2026年11月27日，董事会或其授权代表根据公司2025年股份计划...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-11-30/doc-inkannmr3262775.shtml",
+      "sub_source": "新浪港股",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkannmr3262650",
+      "time_str": "",
+      "time": 1796000244000,
+      "title": "亚洲实业集团发布中期业绩 股东应占溢利247.1万港元同比扭亏为盈",
+      "text": "亚洲实业集团（01737）发布截至2026年9月30日止六个月中期业绩公告，集团收益2.51亿港元，同比增加9.92%；股东应占溢利247.1万港元，上年同期亏损1152.3万港元...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-11-30/doc-inkannmr3262650.shtml",
+      "sub_source": "新浪港股",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkannmt0039042",
+      "time_str": "",
+      "time": 1796000240000,
+      "title": "花旗因增长疲软下调泰国股指2027年目标点位",
+      "text": "花旗集团将泰国基准股指的2027年目标价从1676点下调至1650点，理由是公共债务和家庭债务高企，这可能会削弱大选后实现更强劲增长和稳定性的希望。",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkannmt0039042.shtml",
+      "sub_source": "环球市场播报",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkannmt0039001",
+      "time_str": "",
+      "time": 1796000237000,
+      "title": "天任集团拟折让约16.67%配售最多3.2亿股配售股份 净筹3170万港元",
+      "text": "天任集团（01429）发布公告，于2026年11月27日，本公司与配售代理订立配售协议，据此，本公司已有条件同意透过配售代理按尽力基准向不少于六（6）名承配人配售最多3...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-11-30/doc-inkannmt0039001.shtml",
+      "sub_source": "新浪港股",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkannmt0038907",
+      "time_str": "",
+      "time": 1796000231000,
+      "title": "礼邦医药-B于11月27日斥资约476.95万港元回购24.4万股",
+      "text": "礼邦医药-B（09637）发布公告，于2026年11月27日斥资约476.95万港元回购24.4万股，每股回购价格为19.2至20.04港元。",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-11-30/doc-inkannmt0038907.shtml",
+      "sub_source": "新浪港股",
+      "importance": "important"
+    },
+    {
+      "id": "sinacomos:nkannmr3262452",
+      "time_str": "",
+      "time": 1796000228000,
+      "title": "亚洲速运公布中期业绩 净利89.1万港元同比增长42.11%",
+      "text": " 亚洲速运（08620）公布截至2026年9月30日止六个月中期业绩，收益约1.79亿港元，同比增长9.18%；净利89.1万港元，同比增长42.11%；每股盈利0.16港仙。",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-11-30/doc-inkannmr3262452.shtml",
+      "sub_source": "新浪港股",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkannmr3262395",
+      "time_str": "",
+      "time": 1796000222000,
+      "title": "F8企业公布中期业绩 纯利约420万港元同比增长约20%",
+      "text": " F8企业（08347）公布截至2026年9月30日止六个月中期业绩，收益约2.07亿港元，同比增长约53.5%；纯利约420万港元，同比增长约20%；每股盈利3.03港仙。",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-11-30/doc-inkannmr3262395.shtml",
+      "sub_source": "新浪港股",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkannmr3262304",
+      "time_str": "",
+      "time": 1796000215000,
+      "title": "中关村科技租赁订立采购协议及融资租赁协议 涉资8818万元",
+      "text": "中关村科技租赁（01601）发布公告，于2026年11月27日，公司作为买方与供应商及承租人订立采购协议，公司向供应商购买租赁资产，购买价款约为人民币8531万元（单位下同）；...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-11-30/doc-inkannmr3262304.shtml",
+      "sub_source": "新浪港股",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkannmt0038685",
+      "time_str": "",
+      "time": 1796000209000,
+      "title": "中国蜀塔拟折让约12.4%发行3700万股认购股份 净筹约432万港元",
+      "text": "中国蜀塔（08623）发布公告，于2026年11月27日，公司与认购人订立认购协议，公司拟配发及发行合共3700万股认购股份，每股认购股份的认购价格为0.12港元。",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-11-30/doc-inkannmt0038685.shtml",
+      "sub_source": "新浪港股",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkannmr3258573",
+      "time_str": "",
+      "time": 1796000208000,
+      "title": "“四大行”超6000亿专项贷款支持A股 回购增持贷从应急托底走向制度长跑",
+      "text": "长江商报消息 ●长江商报记者 沈右荣 A股市场增持回购潮涌。 11月27日晚，思特威、江瀚新材等多家公司披露，公司拟回购A股股票，或者实控人提议回购。",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/roll/2026-11-30/doc-inkannmr3258573.shtml",
+      "sub_source": "市场资讯",
+      "importance": "important"
+    },
+    {
+      "id": "sinacomos:nkannmn8037895",
+      "time_str": "",
+      "time": 1796000200000,
+      "title": "九江银行60亿募资生变兴业银行退出 营收止步不前资本充足率10.97%逼近红线",
+      "text": "长江商报消息 ●长江商报记者 沈右荣 区域城商行九江银行（06190.HK）定增募资突然生变。 近日，九江银行披露，原本计划出资4亿元认缴内资股的兴业银行“放了鸽子”...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/roll/2026-11-30/doc-inkannmn8037895.shtml",
+      "sub_source": "市场资讯",
+      "importance": "important"
+    },
+    {
+      "id": "sinacomos:nkannmn3583601",
+      "time_str": "",
+      "time": 1796000122000,
+      "title": "金价一度升破每盎司3700美元 风险偏好回升缓解流动性压力",
+      "text": "随着市场风险偏好回升缓解流动性压力，黄金延续涨势。一系列美国就业数据本周即将公布，将影响市场对利率的预期。 亚洲早盘交易时段，金价一度上涨1.4%...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkannmn3583601.shtml",
+      "sub_source": "环球市场播报",
+      "importance": "important"
+    },
+    {
+      "id": "1634997445987",
+      "time_str": "2026-11-30 08:54:57",
+      "time": 1796000097000,
+      "title": "很多人没注意到，折扣零售正往更深的腹地走",
+      "text": "很多人没注意到，折扣零售正往更深的腹地走",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LCVJBB0G0511UULO.html",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkannmt0036789",
+      "time_str": "",
+      "time": 1796000044000,
+      "title": "集结双创龙头，助力布局修复机遇！科创创业ETF华泰柏瑞11月30日起发售",
+      "text": "科创板与创业板作为我国科技创新资产的核心聚集地，历经前期调整后配置价值有望逐步凸显。2026年11月30日起，科创创业ETF华泰柏瑞（认购代码：588593...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/money/fund/2026-11-30/doc-inkannmt0036789.shtml",
+      "sub_source": "新浪基金",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkannmr3258924",
+      "time_str": "",
+      "time": 1796000000000,
+      "title": "创始人失联、欠薪欠款，GMV超10亿“旅行搭子平台”突然停摆",
+      "text": "21世纪经济报道记者 余诗棋 曾经高喊“三年万店”的“旅行搭子平台”墨鱼旅行，如今突然“爆雷”。 今年4月刚搬入新大楼，11月就陷入停摆风波：App、小程序无法正常使用...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/money/lcxqs/2026-11-30/doc-inkannmr3258924.shtml",
+      "sub_source": "21世纪经济报道",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkannmt0034834",
+      "time_str": "",
+      "time": 1795999907000,
+      "title": "“十五五”电网投资有望超50000亿！电网设备ETF华宝11月30日（周一）正式开售",
+      "text": "当我们在家里按下开关点亮一盏灯时，殊不知，一场跨越千里的电力传输接力才刚刚完成：发电厂把电压抬到1000千伏，电流沿铁塔与电缆奔袭千里，经变电站降压分流...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/money/fund/2026-11-30/doc-inkannmt0034834.shtml",
+      "sub_source": "新浪基金",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkannmt0034028",
+      "time_str": "",
+      "time": 1795999852000,
+      "title": "韩国养老基金巨头超配股票，加剧Kospi指数风险",
+      "text": "韩国规模达1.2万亿美元的国民年金公团（NPS）实质上处于超配本国股票的状态。这打破了外界对该国家背景基金在Kospi指数持续低迷时发挥重大提振作用的希望——即便该指数在周...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkannmt0034028.shtml",
+      "sub_source": "环球市场播报",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkannmn8032361",
+      "time_str": "",
+      "time": 1795999717000,
+      "title": "百亿权益大将韩浩，新基发行失败",
+      "text": "来源：财联社 年内第二只发行失败产品出现，引发市场较大关注的是，这只产品拟任基金经理是中航基金的百亿权益大将韩浩。 据中航基金日前公告披露...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/roll/2026-11-30/doc-inkannmn8032361.shtml",
+      "sub_source": "21世纪经济报道",
+      "importance": ""
+    },
     {
       "id": "sinacomos:nkannmt0029663",
       "time_str": "",
@@ -21,32 +306,6 @@
       "stock": "",
       "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-11-30/doc-inkannmt0029663.shtml",
       "sub_source": "新浪港股",
-      "importance": "important"
-    },
-    {
-      "id": "sinacomos:nkannmn3583601",
-      "time_str": "",
-      "time": 1795999549000,
-      "title": "金价一度升破每盎司3700美元 风险偏好回升缓解流动性压力",
-      "text": "随着市场风险偏好回升缓解流动性压力，黄金延续涨势。一系列美国就业数据本周即将公布，将影响市场对利率的预期。 亚洲早盘交易时段，金价一度上涨1.4%...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkannmn3583601.shtml",
-      "sub_source": "环球市场播报",
-      "importance": "important"
-    },
-    {
-      "id": "sinacomos:nkanhcq3681752",
-      "time_str": "",
-      "time": 1795999532000,
-      "title": "央行发布《中国金融稳定报告（二〇二六）》——金融业运行总体稳健",
-      "text": "记者 徐佩玉 近日，中国人民银行发布《中国金融稳定报告（2026）》（以下简称《报告》），对中国金融体系的稳健性状况进行全面评估。",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/money/bank/bank_yhfg/2026-11-30/doc-inkanhcq3681752.shtml",
-      "sub_source": "人民日报",
       "importance": "important"
     },
     {
@@ -89,19 +348,6 @@
       "importance": ""
     },
     {
-      "id": "sinacomos:nkannmr3245850",
-      "time_str": "",
-      "time": 1795999359000,
-      "title": "上海楼市，彻底火了！",
-      "text": "看完上海二手房到目前为止的成交数据，上海楼市可能真是彻底火了！ 截至11月28日，上海二手房（含商业）11月份累计网签量约2.44万套，同比增加了18%...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/estate/2026-11-30/doc-inkannmr3245850.shtml",
-      "sub_source": "市场资讯",
-      "importance": ""
-    },
-    {
       "id": "sinacomos:nkannmn3577541",
       "time_str": "",
       "time": 1795999148000,
@@ -128,58 +374,6 @@
       "importance": ""
     },
     {
-      "id": "sinacomos:nkanhcq3681060",
-      "time_str": "",
-      "time": 1795998924000,
-      "title": "欧佩克+推迟2027年产能基准决议 减产或引发成员国退出风险",
-      "text": " 沙特阿拉伯、俄罗斯以及另外19个欧佩克+成员国于周日推迟了一项极具争议的产能目标决议，理由是市场存在不确定性——伊朗局势与俄乌冲突令原油市场前景扑朔迷离。",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanhcq3681060.shtml",
-      "sub_source": "环球市场播报",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkanhcq3685326",
-      "time_str": "",
-      "time": 1795998921000,
-      "title": "日本10月工厂产出意外下降",
-      "text": "受半导体相关机械及飞机零部件产量下降影响，日本10月工厂产出意外下滑。日本经济产业省周一公布的数据显示，10月工业生产环比下降1.6%，而经济学家此前预期为增长2...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanhcq3685326.shtml",
-      "sub_source": "环球市场播报",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkanhct3346190",
-      "time_str": "",
-      "time": 1795998921000,
-      "title": "日韩股市高开 韩国首尔综合指数开盘上涨2%",
-      "text": "日经225指数开盘上涨1.0%，报59289.52点，多数板块普涨。韩国综合股价指数（KOSPI）开盘上涨2%，至5012.87点。",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanhct3346190.shtml",
-      "sub_source": "环球市场播报",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkanhcq8137806",
-      "time_str": "",
-      "time": 1795998920000,
-      "title": "马斯克承诺给“每个”美国孩子SpaceX股份 但并非人人有份",
-      "text": "SpaceX在周三宣布，将向每一个当前处于活跃状态的特朗普账户赠予一股公司股票，首席执行官马斯克将以个人名义等额配捐。这项承诺...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanhcq8137806.shtml",
-      "sub_source": "环球市场播报",
-      "importance": ""
-    },
-    {
       "id": "sinacomos:nkannmr3234721",
       "time_str": "",
       "time": 1795998918000,
@@ -190,46 +384,7 @@
       "stock": "",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkannmr3234721.shtml",
       "sub_source": "环球市场播报",
-      "importance": "hot"
-    },
-    {
-      "id": "sinacomos:nkannmr3225029",
-      "time_str": "",
-      "time": 1795998918000,
-      "title": "日本芯片相关股票大幅上涨 铠侠股价上涨7.1%",
-      "text": "日本芯片相关股票大幅上涨， 铠侠股价上涨7.1%，东京电子涨4.1%，软银集团升3.6%。",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkannmr3225029.shtml",
-      "sub_source": "环球市场播报",
       "importance": ""
-    },
-    {
-      "id": "sinacomos:nkannmn8012218",
-      "time_str": "",
-      "time": 1795998917000,
-      "title": "日经指数上涨1.5% 芯片股领涨 铠侠上涨7%",
-      "text": "随着对人工智能交易的担忧缓解，且美国科技股周五上涨后，日本股市走高。芯片相关股票领涨。铠侠上涨7%，东京电子涨4.1%，软银集团升3.7%。",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkannmn8012218.shtml",
-      "sub_source": "环球市场播报",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkannmn8014201",
-      "time_str": "",
-      "time": 1795998915000,
-      "title": "韩国股市上涨 股市稳定基金规模据悉可能翻倍",
-      "text": "韩国股市在经历数月剧烈波动后上涨，此前有报道称，该国股市稳定基金规模可能翻倍至约150亿美元。韩国基准Kospi指数一度上涨3%。",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkannmn8014201.shtml",
-      "sub_source": "环球市场播报",
-      "importance": "hot"
     },
     {
       "id": "sinacomos:nkannmn8023246",
@@ -284,18 +439,6 @@
       "importance": "hot"
     },
     {
-      "id": "ths682333429",
-      "time_str": "2026/11/30 08:32",
-      "time": 1795998720000,
-      "title": "新华时评：稳市场才能更好稳预期强信心",
-      "text": "新华社发布评论文章，资本市场牵动数亿投资者，事关经济发展大局。11月27日召开的国务院常务会议就持续深化资本市场投融资综合改革作出系列部署，不仅着眼于稳住当下市场运行，更着眼于夯实资本市场长期平稳健康发展的基础。稳住市场，就是稳住...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682333429.shtml",
-      "importance": "important"
-    },
-    {
       "id": "sinacomos:nkannmt0016618",
       "time_str": "",
       "time": 1795998716000,
@@ -335,19 +478,6 @@
       "importance": ""
     },
     {
-      "id": "sinacomos:nkannmt0013357",
-      "time_str": "",
-      "time": 1795998529000,
-      "title": "华商基金张永志于股债间锚定确定性 “固收+”新品重磅来袭",
-      "text": "低利率环境叠加市场震荡，投资者基于稳中求进的配置需求持续凸显。华商基金固收冠军团队重磅推出“固收+”新品——华商稳健恒利三个月持有债券基金（A类：029492...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/money/fund/jjh/2026-11-30/doc-inkannmt0013357.shtml",
-      "sub_source": "新浪基金",
-      "importance": "important"
-    },
-    {
       "id": "sinacomos:nkannmt0013709",
       "time_str": "",
       "time": 1795998514000,
@@ -358,30 +488,6 @@
       "stock": "",
       "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-11-30/doc-inkannmt0013709.shtml",
       "sub_source": "新浪港股",
-      "importance": ""
-    },
-    {
-      "id": "ths682333326",
-      "time_str": "2026/11/30 08:28",
-      "time": 1795998480000,
-      "title": "韩国金融服务委员会将讨论扩大股市稳定基金规模",
-      "text": "11月30日，据报道，韩国金融服务委员会（FSC）一名官员在电话中表示，该委员会将于周一与金融业领袖举行会议，讨论扩大韩国股市稳定基金的规模。（界面）",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682333326.shtml",
-      "importance": "hot"
-    },
-    {
-      "id": "ths682333333",
-      "time_str": "2026/11/30 08:28",
-      "time": 1795998480000,
-      "title": "谱尼生物医药复方电解质醋酸钠注射液获批上市",
-      "text": "据谱尼测试消息，近日，由谱尼生物医药受托研发的复方电解质醋酸钠注射液（250ml、500ml）正式获国家药监局批准上市。其中250ml规格为国内独家研发，首次获批，填补了国内儿童专用补液制剂对应规格的空白。复方电解质醋酸钠注射液是临床常用的平...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "300887",
-      "url": "http://stock.10jqka.com.cn/20261130/c682333333.shtml",
       "importance": ""
     },
     {
@@ -398,18 +504,6 @@
       "importance": ""
     },
     {
-      "id": "ths682333298",
-      "time_str": "2026/11/30 08:27",
-      "time": 1795998420000,
-      "title": "上周ETF资金整体净流入479.84亿元",
-      "text": "同花顺iFinD数据显示，11月23日-11月27日，ETF资金整体净流入479.84亿元，股票型净流入809.04亿元，宽基型净流入1006.26亿元。当周ETF资金净流入榜单排名前3依次为：南方中证1000ETF（512100）净流入216.79亿元，南方中证500ETF（510500）净流入...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682333298.shtml",
-      "importance": ""
-    },
-    {
       "id": "sinacomos:nkannmr3234049",
       "time_str": "",
       "time": 1795998322000,
@@ -423,19 +517,7 @@
       "importance": ""
     },
     {
-      "id": "ths682333207",
-      "time_str": "2026/11/30 08:22",
-      "time": 1795998120000,
-      "title": "全国大部天气晴朗干燥 南方多地将挑战12月最暖纪录",
-      "text": "今天（30日），全国大部晴朗天气居多，空气干燥，而新疆北部等地仍有雨雪。未来一周冷空气实力不强，大江南北气温普遍处于较常年同期偏高的状态，南方暖热突出，12月初贵州、重庆、湖北、安徽、湖南、江西一带不少地方最高气温将突破或挑战历史...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682333207.shtml",
-      "importance": "important"
-    },
-    {
-      "id": "1631112541001",
+      "id": "1638966731119",
       "time_str": "2026-11-30 08:14:33",
       "time": 1795997673000,
       "title": "外卖行业拐点后，美团继续细琢即时零售",
@@ -447,93 +529,19 @@
       "importance": ""
     },
     {
-      "id": "ths682333023",
-      "time_str": "2026/11/30 08:12",
-      "time": 1795997520000,
-      "title": "中信证券：算力行业高景气 AI材料持续迭代",
-      "text": "中信证券研报称，算力行业维持高景气，中信证券认为技术迭代为中长期的核心方向，AI硬件端建议关注覆铜板和热管理方向。覆铜板材料领域推荐技术领先、份额提升的树脂及硅微粉龙头企业；热管理材料领域推荐液冷、金刚石材料以及TIM材料相关的龙头...",
-      "source": "同花顺",
+      "id": "1636098444728",
+      "time_str": "2026-11-30 08:00:59",
+      "time": 1795996859000,
+      "title": "意式冰淇淋正在成商场排队王，为啥突然火起来了？",
+      "text": "意式冰淇淋正在成商场排队王，为啥突然火起来了？",
+      "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682333023.shtml",
+      "url": "https://www.163.com/dy/article/LCS0VGN00519A56K.html",
       "importance": ""
     },
     {
-      "id": "ths682333006",
-      "time_str": "2026/11/30 08:11",
-      "time": 1795997460000,
-      "title": "韩国综指涨幅扩大至3%",
-      "text": "韩国综指涨幅扩大至3%，现报5064.75点。个股方面，SK海力士涨超6%，三星电子涨超3%。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682333006.shtml",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkanhcq3685115",
-      "time_str": "",
-      "time": 1795997219000,
-      "title": "【ETF周观】流动性负反馈解除，跨年行情或提前",
-      "text": "截至2026年11月27日当周，市场先扬后抑，随后再次反攻，万得全A收涨，日均成交回升至1.6万亿。通信、电子、机械领涨，石油石化、煤炭、银行领跌。",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/money/fund/2026-11-30/doc-inkanhcq3685115.shtml",
-      "sub_source": "新浪基金",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkanhcq3684423",
-      "time_str": "",
-      "time": 1795997151000,
-      "title": "《人民币存贷款利率管理规定》发布",
-      "text": "记者：张星冉 中国人民银行近日对外发布《人民币存贷款利率管理规定》（以下简称《规定》），以有效发挥存、贷款利率对市场经济的调节作用，维护正常的金融秩序...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/money/bank/bank_yhfg/2026-11-30/doc-inkanhcq3684423.shtml",
-      "sub_source": "人民日报",
-      "importance": "important"
-    },
-    {
-      "id": "ths682332497",
-      "time_str": "2026/11/30 08:04",
-      "time": 1795997040000,
-      "title": "十余家轮胎企业集体提价 行业盈利修复趋势明确",
-      "text": "据轮胎报报道，12月1日，轮胎行业将迎来2026年又一轮大规模集体涨价的高潮：三角、金宇、优盛、建新、中策、正新、赛轮、玲珑、双星、贵州、永盛、昊华等十余家企业涨价函同日生效，涨幅集中在2%—5%，部分品类最高达10%。更值得警惕的是，三角...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682332497.shtml",
-      "importance": ""
-    },
-    {
-      "id": "ths682332390",
-      "time_str": "2026/11/30 08:02",
-      "time": 1795996920000,
-      "title": "华泰证券：市场情绪修复 后续进一步反弹可期",
-      "text": "华泰证券研报称，上周主要股指多数录得上涨，市场成交重回两万亿元。在稳市政策接续落地且力度加码下，政策底部显现。短期流动性压力有所缓解，市场情绪修复，后续进一步反弹可期。向后看，尾部风险缓和下，春季行情能否前置，关注中央经济工作...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682332390.shtml",
-      "importance": "important"
-    },
-    {
-      "id": "ths682332382",
-      "time_str": "2026/11/30 08:01",
-      "time": 1795996860000,
-      "title": "日韩股市集体高开",
-      "text": "日经225指数高开0.99%，报59289.52点。韩国综指高开1.98%，报5012.87点。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682332382.shtml",
-      "importance": ""
-    },
-    {
-      "id": "163722334727",
+      "id": "1634980537984",
       "time_str": "2026-11-30 08:00:41",
       "time": 1795996841000,
       "title": "魏建军：补贴比利润还多",
@@ -545,58 +553,7 @@
       "importance": ""
     },
     {
-      "id": "ths682332370",
-      "time_str": "2026/11/30 08:00",
-      "time": 1795996800000,
-      "title": "全球最大的黄金ETF SPDR Gold Trust持仓较前日持平",
-      "text": "截至2026年11月27日，全球最大的黄金ETF SPDR Gold Trust持仓量为1027.88吨，较前一个交易日持平。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682332370.shtml",
-      "importance": "important"
-    },
-    {
-      "id": "sinacomos:nkanhcq8128529",
-      "time_str": "",
-      "time": 1795996758000,
-      "title": "针对“有一家前沿AI实验室攻破了RSA-2048”的传闻，马斯克回复称：从好几个人那里听说过这件事",
-      "text": "当地时间11月29日，埃隆·马斯克在社交平台X上回复了一篇讨论“某家前沿AI实验室可能已攻破2048位RSA加密”的帖子，表示自己“从好几个人那里听说过这件事”（I‘ve heard this...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanhcq8128529.shtml",
-      "sub_source": "环球市场播报",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkanhcv0119927",
-      "time_str": "",
-      "time": 1795996688000,
-      "title": "西班牙保守派赢得大选 势将与极右翼呼声党联合执政",
-      "text": " 阿尔韦托·努涅斯·费霍有望领导西班牙新一届政府，其所属的保守派人民党与极右翼政党呼声党在选举中大胜首相佩德罗·桑切斯领导的工人社会党。",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanhcv0119927.shtml",
-      "sub_source": "环球市场播报",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkanhcv0119635",
-      "time_str": "",
-      "time": 1795996644000,
-      "title": "OPEC+关键会议未取得突破 推迟就产量配额和产能争议做出决定",
-      "text": " 由于伊朗战争扰乱石油供应，OPEC+周日会议推迟就两大难题做出决定，不仅未能明确石油产量配额，还将成员国之间关于产能的长期争议推迟至明年解决。",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkanhcv0119635.shtml",
-      "sub_source": "环球市场播报",
-      "importance": "important"
-    },
-    {
-      "id": "1635645056119",
+      "id": "1634722648815",
       "time_str": "2026-11-30 07:53:22",
       "time": 1795996402000,
       "title": "国常会创下多个历史首次，A股会迎来新一轮牛市行情吗？",
@@ -608,119 +565,7 @@
       "importance": ""
     },
     {
-      "id": "ths682332171",
-      "time_str": "2026/11/30 07:50",
-      "time": 1795996200000,
-      "title": "中巴联合实验蓝藻首批样品返回",
-      "text": "今天，跟随神舟二十三号飞船返回的，还有空间站第十一批空间科学实验样品。这批样品里，最受关注的就是中巴合作的新项目——蓝藻，这批蓝藻几天前刚刚上天，也是空间站生命实验的新成员。这次回来的，还有水稻。今年10月，航天员采收了在太空繁...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682332171.shtml",
-      "importance": ""
-    },
-    {
-      "id": "ths682332135",
-      "time_str": "2026/11/30 07:48",
-      "time": 1795996080000,
-      "title": "用植物生产抗癌药有新方式",
-      "text": "紫杉醇是全球最重要的化疗药物之一，广泛用于治疗乳腺癌、卵巢癌、宫颈癌和某些肺癌。最新一期《自然·化学生物学》发表的一项研究显示，丹麦及希腊研究团队已在一种植物中成功生产出紫杉醇。这一研究或能开发出一种成本更低、更可持续的紫杉醇...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682332135.shtml",
-      "importance": ""
-    },
-    {
-      "id": "1637124856507",
-      "time_str": "2026-11-30 07:47:58",
-      "time": 1795996078000,
-      "title": "重磅利好爆发！A股暴力大反弹，今天还能上车吗？",
-      "text": "重磅利好爆发！A股暴力大反弹，今天还能上车吗？",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LCVFMFC50519B7K0.html",
-      "importance": "important"
-    },
-    {
-      "id": "ths682332102",
-      "time_str": "2026/11/30 07:46",
-      "time": 1795995960000,
-      "title": "日经225指数期货早盘上涨1.1%",
-      "text": "日经225指数期货早盘上涨1.1%。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682332102.shtml",
-      "importance": ""
-    },
-    {
-      "id": "ths682332107",
-      "time_str": "2026/11/30 07:46",
-      "time": 1795995960000,
-      "title": "西班牙首相桑切斯承认败选表示将领导反对派",
-      "text": "西班牙首相、工人社会党总书记桑切斯29日晚承认在当天举行的议会选举中落败，并表示将领导反对派，继续捍卫公共服务和社会权利。桑切斯当晚在位于马德里的工人社会党总部发表讲话说，左翼政党未能获得继续执政所需的议席，对西班牙而言，这是一...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682332107.shtml",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkanhcq3672757",
-      "time_str": "",
-      "time": 1795995811000,
-      "title": "天立国际控股将于2027年3月12日派发末期股息每股0.0307港元",
-      "text": "天立国际控股（01773）发布公告，该公司将于2027年3月12日派发截至2026年8月31日止年度的末期股息每股0.0307港元。",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-11-30/doc-inkanhcq3672757.shtml",
-      "sub_source": "新浪港股",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkanhcq3672226",
-      "time_str": "",
-      "time": 1795995759000,
-      "title": "天立国际控股公布年度业绩 实现收益约38.36亿元同比增长6.9%",
-      "text": " 天立国际控股（01773）公布截至2026年8月31日止年度业绩，收益约38.36亿元，同比增长6.9%；公司拥有人应占溢利约6.09亿元，每股盈利29.65分，拟派末期股息每股2.63分。",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-11-30/doc-inkanhcq3672226.shtml",
-      "sub_source": "新浪港股",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkanhcq3671740",
-      "time_str": "",
-      "time": 1795995714000,
-      "title": "星谦发展将于2027年2月23日派发特别股息每股0.03港元",
-      "text": "星谦发展（00640）发布公告，该公司将于2027年2月23日派发截至2026年9月30日止年度的特别股息每股0.03港元。",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-11-30/doc-inkanhcq3671740.shtml",
-      "sub_source": "新浪港股",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkanhcv0110538",
-      "time_str": "",
-      "time": 1795995668000,
-      "title": "星谦发展发布年度业绩 股东应占溢利1.04亿港元同比减少15.10%",
-      "text": "星谦发展（00640）发布截至2026年9月30日止年度业绩，集团收益8.45亿港元，同比增加1.12%；股东应占溢利1.04亿港元，同比减少15.10%；末期股息0.093港元；特别股息0...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-11-30/doc-inkanhcv0110538.shtml",
-      "sub_source": "新浪港股",
-      "importance": ""
-    },
-    {
-      "id": "1636784736554",
+      "id": "1639756989271",
       "time_str": "2026-11-30 07:29:11",
       "time": 1795994951000,
       "title": "客流量每天不到10人，这些小机场怎么了？",
@@ -732,67 +577,7 @@
       "importance": ""
     },
     {
-      "id": "ths682331793",
-      "time_str": "2026/11/30 07:29",
-      "time": 1795994940000,
-      "title": "新型浮动费率基金达200只 首批产品业绩首尾相差超100个百...",
-      "text": "数据显示，截至2026年11月29日，全市场新型浮动费率基金数量已达200只，合计规模达到1285亿元，相当于首批产品募集规模259亿元的近5倍。在新型浮动费率基金持续扩容的同时，首批26只产品均已运作满一年，投资业绩呈现明显分化。整体来看，数据显...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331793.shtml",
-      "importance": "hot"
-    },
-    {
-      "id": "ths682331724",
-      "time_str": "2026/11/30 07:25",
-      "time": 1795994700000,
-      "title": "超强厄尔尼诺来袭 全球多地面临气候与经济双重考验",
-      "text": "正在增强的厄尔尼诺现象持续影响全球气候。从南美洲的暴雨洪涝，到中美洲的干旱风险，全球多地出现截然不同的极端天气。世界气象组织近期发布报告指出，厄尔尼诺事件自8月以来持续增强，预计将在12月达到有记录以来最强水平，影响将持续至2027年...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331724.shtml",
-      "importance": ""
-    },
-    {
-      "id": "ths682331735",
-      "time_str": "2026/11/30 07:25",
-      "time": 1795994700000,
-      "title": "现货黄金涨超1%",
-      "text": "现货黄金涨超1%，现报3702.84美元/盎司。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331735.shtml",
-      "importance": ""
-    },
-    {
-      "id": "1631932491740",
-      "time_str": "2026-11-30 07:23:02",
-      "time": 1795994582000,
-      "title": "冲突激化！OpenAI指控苹果“偷机密”",
-      "text": "冲突激化！OpenAI指控苹果“偷机密”",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LCVE9C8F0514R9OJ.html",
-      "importance": ""
-    },
-    {
-      "id": "ths682331682",
-      "time_str": "2026/11/30 07:22",
-      "time": 1795994520000,
-      "title": "COMEX黄金期货涨超1%",
-      "text": "COMEX黄金期货涨超1%，现报3705.6美元/盎司。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331682.shtml",
-      "importance": ""
-    },
-    {
-      "id": "1635773773114",
+      "id": "1634746888148",
       "time_str": "2026-11-30 07:17:04",
       "time": 1795994224000,
       "title": "经济日报：中国经济优势正被重新定义",
@@ -804,31 +589,7 @@
       "importance": ""
     },
     {
-      "id": "ths682331590",
-      "time_str": "2026/11/30 07:17",
-      "time": 1795994220000,
-      "title": "高分红导向获认可 公募REITs近一年收益分配近130亿元",
-      "text": "在高分红导向下，公募REITs近一年分红总额已接近130亿元。近期，多只REITs分红，部分产品年内已分红4次。部分业内人士认为，强制分红机制是REITs现金流回报的基础，持续兑现的收益彰显出底层资产的运营成色，但板块基本面分化、二级市场调整等因...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331590.shtml",
-      "importance": "important"
-    },
-    {
-      "id": "ths682331592",
-      "time_str": "2026/11/30 07:17",
-      "time": 1795994220000,
-      "title": "网络安全上市公司密集布局商业航天赛道",
-      "text": "又一家网络安全行业上市公司布局商业航天安全赛道。近期，网络安全上市公司奇安信科技集团股份有限公司与北京恒舟驭远航天科技有限公司签署战略合作协议。双方将围绕火箭研制全流程共建信息安全防线。事实上，今年以来，已有多家网络安全上市公...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331592.shtml",
-      "importance": ""
-    },
-    {
-      "id": "1632077728167",
+      "id": "1634379197630",
       "time_str": "2026-11-30 07:15:25",
       "time": 1795994125000,
       "title": "接连两个季度负增长，信用评级展望被下调，法国经济短期改善但前景黯淡",
@@ -840,127 +601,7 @@
       "importance": ""
     },
     {
-      "id": "ths682331551",
-      "time_str": "2026/11/30 07:14",
-      "time": 1795994040000,
-      "title": "估值调整叠加基本面支撑 中国资产价值重估逻辑渐清晰",
-      "text": "11月27日召开的国务院常务会议，明确提出“资本市场事关经济发展大局”，并对谋划出台增量政策、加力发挥“国家队”稳市作用等作出部署。在业内人士看来，资本市场稳市机制持续完善，有助于稳定市场预期，降低流动性波动和短期风险因素对资产定...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331551.shtml",
-      "importance": "important"
-    },
-    {
-      "id": "ths682331554",
-      "time_str": "2026/11/30 07:14",
-      "time": 1795994040000,
-      "title": "纽约期金站上3700美元/盎司",
-      "text": "纽约期金站上3700美元/盎司，日内涨0.91%。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331554.shtml",
-      "importance": ""
-    },
-    {
-      "id": "ths682331540",
-      "time_str": "2026/11/30 07:13",
-      "time": 1795993980000,
-      "title": "NYMEX铂金主力合约涨超1%",
-      "text": "NYMEX铂金主力合约涨超1%，现报1326.4美元/盎司。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331540.shtml",
-      "importance": ""
-    },
-    {
-      "id": "ths682331542",
-      "time_str": "2026/11/30 07:13",
-      "time": 1795993980000,
-      "title": "COMEX白银期货涨超2%",
-      "text": "COMEX白银期货涨超2%，现报44.65美元/盎司。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331542.shtml",
-      "importance": ""
-    },
-    {
-      "id": "1638470715921",
-      "time_str": "2026-11-30 07:12:04",
-      "time": 1795993924000,
-      "title": "财经观察：“把大众卖中企”争论升温，预示欧洲汽车出路在“开放竞合”",
-      "text": "财经观察：“把大众卖中企”争论升温，预示欧洲汽车出路在“开放竞合”",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LCVDL9BO0514R9OJ.html",
-      "importance": ""
-    },
-    {
-      "id": "ths682331522",
-      "time_str": "2026/11/30 07:12",
-      "time": 1795993920000,
-      "title": "现货黄金站上3670美元/盎司",
-      "text": "现货黄金站上3670美元/盎司，日内涨0.46%。同花顺黄金现货价格报783.34元/克，较开盘价持平。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331522.shtml",
-      "importance": ""
-    },
-    {
-      "id": "ths682331529",
-      "time_str": "2026/11/30 07:12",
-      "time": 1795993920000,
-      "title": "持续完善稳市机制 A股韧性有望进一步增强",
-      "text": "11月27日召开的国务院常务会议，研究持续深化资本市场投融资综合改革工作。稳市场政策接续落地信号明确：融资保证金比例下调于11月30日正式施行；首批场外股债恒定比例指数基金在本周由证监会组织上报。市场分析人士认为，稳市场政策效果有望逐...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331529.shtml",
-      "importance": "important"
-    },
-    {
-      "id": "ths682331486",
-      "time_str": "2026/11/30 07:10",
-      "time": 1795993800000,
-      "title": "节能降碳“开关”在供应商手里 企业工作重心从厂内转到链上",
-      "text": "近期，多个省份2026年度绿色制造名单进入公示阶段，今年新增的“绿色供应链领航企业”名单位列其中。在申报推荐条件里，建立健全绿色采购管理制度，是企业一项重要考评指标。与此同时，在国内外政策引导、下游客户要求、绿色消费价值传导等多重...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331486.shtml",
-      "importance": "important"
-    },
-    {
-      "id": "ths682331489",
-      "time_str": "2026/11/30 07:10",
-      "time": 1795993800000,
-      "title": "NYMEX钯金主力合约涨超1%",
-      "text": "NYMEX钯金主力合约涨超1%，现报900.0美元/盎司。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331489.shtml",
-      "importance": ""
-    },
-    {
-      "id": "ths682331449",
-      "time_str": "2026/11/30 07:08",
-      "time": 1795993680000,
-      "title": "现货白银站上44美元/盎司",
-      "text": "现货白银站上44美元/盎司，日内涨0.66%。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331449.shtml",
-      "importance": ""
-    },
-    {
-      "id": "1637783645604",
+      "id": "1633219568151",
       "time_str": "2026-11-30 07:07:10",
       "time": 1795993630000,
       "title": "加力发挥“国家队”稳市作用 券商首席解读“如何更有效出手”",
@@ -972,43 +613,7 @@
       "importance": ""
     },
     {
-      "id": "ths682331423",
-      "time_str": "2026/11/30 07:07",
-      "time": 1795993620000,
-      "title": "美联储12月加息25个基点的概率为98.9%",
-      "text": "美联储到12月累计加息25个基点的概率为98.9%，维持利率不变的概率为1.1%。美联储到1月维持利率不变的概率为0.4%，累计加息25个基点的概率为33.8%，累计加息50个基点的概率为65.9%。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331423.shtml",
-      "importance": "important"
-    },
-    {
-      "id": "ths682331438",
-      "time_str": "2026/11/30 07:07",
-      "time": 1795993620000,
-      "title": "COMEX白银期货涨超1%",
-      "text": "COMEX白银期货涨超1%，现报44.17美元/盎司。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331438.shtml",
-      "importance": ""
-    },
-    {
-      "id": "ths682331415",
-      "time_str": "2026/11/30 07:06",
-      "time": 1795993560000,
-      "title": "纽约期金站上3690美元/盎司",
-      "text": "纽约期金站上3690美元/盎司，日内涨0.61%。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261130/c682331415.shtml",
-      "importance": ""
-    },
-    {
-      "id": "163770854626",
+      "id": "1631364783904",
       "time_str": "2026-11-30 07:02:05",
       "time": 1795993325000,
       "title": "李在明誓言“动用一切力量”发展AI",
@@ -1020,19 +625,19 @@
       "importance": ""
     },
     {
-      "id": "1633411417085",
-      "time_str": "2026-11-30 07:00:19",
-      "time": 1795993219000,
-      "title": "电路板“生猛”，股价失神",
-      "text": "电路板“生猛”，股价失神",
-      "source": "网易财经",
+      "id": "cls2547586",
+      "time_str": "",
+      "time": 1795993200000,
+      "title": "【早报】融资保证金比例降至80%今起施行；韩国拟启动10.76万亿韩元股市稳定基金",
+      "text": "①融资保证金比例降至80%今起施行② 韩国拟启动10.76万亿韩元股市稳定基金③个人投资人认购大额存单起点金额降低为不低于10万元④上证50、科创50、创业板50等多条重要指数将调整指数样本⑤摩尔线程：拟回购资金总额不低于5亿元且不超过10亿元。",
+      "source": "财联社",
       "category": "fast",
       "stock": "",
-      "url": "https://www.163.com/dy/article/LCO0DGJG0539LXZQ.html",
-      "importance": ""
+      "url": "https://www.cls.cn/detail/2547586",
+      "importance": "hot"
     },
     {
-      "id": "1637908153640",
+      "id": "1639393640605",
       "time_str": "2026-11-30 06:23:02",
       "time": 1795990982000,
       "title": "从政策红包到制度底座：以旧换新政策的三年之变",
@@ -1044,7 +649,7 @@
       "importance": "important"
     },
     {
-      "id": "1634215505345",
+      "id": "163659646921",
       "time_str": "2026-11-30 02:17:31",
       "time": 1795976251000,
       "title": "便利店之王的补课：从卖烟到卖饭",
@@ -1056,7 +661,7 @@
       "importance": ""
     },
     {
-      "id": "1636086221227",
+      "id": "1631325153721",
       "time_str": "2026-11-30 00:13:04",
       "time": 1795968784000,
       "title": "中美股市大逼空！空头卖完了吗？",
@@ -1068,7 +673,7 @@
       "importance": ""
     },
     {
-      "id": "163939249879",
+      "id": "1636614563607",
       "time_str": "2026-11-30 00:07:03",
       "time": 1795968423000,
       "title": "年年超标年年削，欧盟又来针对国产车了？",
@@ -1080,7 +685,7 @@
       "importance": ""
     },
     {
-      "id": "1636384998967",
+      "id": "1632241169278",
       "time_str": "2026-11-30 00:06:46",
       "time": 1795968406000,
       "title": "小象超市三文鱼菌群超标8.9倍！罚单不大信息量不小",
@@ -1092,7 +697,7 @@
       "importance": ""
     },
     {
-      "id": "1638029252832",
+      "id": "1638435402107",
       "time_str": "2026-11-29 23:49:33",
       "time": 1795967373000,
       "title": "理想汽车绩后大涨超12%，摩根上调评级意味着什么？",
@@ -1104,7 +709,7 @@
       "importance": "important"
     },
     {
-      "id": "1636778397328",
+      "id": "1637308708202",
       "time_str": "2026-11-29 23:20:58",
       "time": 1795965658000,
       "title": "国常会重要部署！专家解读",
@@ -1116,7 +721,7 @@
       "importance": ""
     },
     {
-      "id": "1631154602370",
+      "id": "1632877643773",
       "time_str": "2026-11-29 23:12:47",
       "time": 1795965167000,
       "title": "峰会将至，特斯拉机器人计划现场演示，关注产业链机会",
@@ -1128,7 +733,7 @@
       "importance": ""
     },
     {
-      "id": "1637804983118",
+      "id": "1631586082246",
       "time_str": "2026-11-29 22:55:29",
       "time": 1795964129000,
       "title": "市值较巅峰蒸发超300亿，国内卖不动的极米投影仪，要靠出海翻身了？",
@@ -1137,6 +742,18 @@
       "category": "fast",
       "stock": "",
       "url": "https://www.163.com/dy/article/LCUH6L5G0531MMSF.html",
+      "importance": ""
+    },
+    {
+      "id": "1637443831153",
+      "time_str": "2026-11-29 22:50:24",
+      "time": 1795963824000,
+      "title": "广州车展问界单独设展！赛力斯康波：配置堆料≠高端，高端看价值，不看价格",
+      "text": "广州车展问界单独设展！赛力斯康波：配置堆料≠高端，高端看价值，不看价格",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LCUGU8PO0519APGA.html",
       "importance": ""
     },
     {
@@ -1164,15 +781,15 @@
       "importance": ""
     },
     {
-      "id": "163835881662",
-      "time_str": "2026-11-29 22:15:02",
-      "time": 1795961702000,
-      "title": "海淀最值钱的「土特产」：科技大佬",
-      "text": "海淀最值钱的「土特产」：科技大佬",
+      "id": "1631330482882",
+      "time_str": "2026-11-29 22:15:13",
+      "time": 1795961713000,
+      "title": "中国女首富押注，又一重磅IPO要来",
+      "text": "中国女首富押注，又一重磅IPO要来",
       "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://www.163.com/dy/article/LCUETA330519E3QB.html",
+      "url": "https://www.163.com/dy/article/LCUDH9KR05198V5T.html",
       "importance": ""
     },
     {
@@ -1188,7 +805,7 @@
       "importance": ""
     },
     {
-      "id": "1638333310193",
+      "id": "1635474964890",
       "time_str": "2026-11-29 22:05:13",
       "time": 1795961113000,
       "title": "真正在A股赚到大钱的人，靠的就是这三个字！",
@@ -1200,7 +817,7 @@
       "importance": ""
     },
     {
-      "id": "1637499193671",
+      "id": "1636472120190",
       "time_str": "2026-11-29 21:57:47",
       "time": 1795960667000,
       "title": "再收大额罚单！万亿重庆农商行内控“考砸了”",
@@ -1260,7 +877,7 @@
       "importance": ""
     },
     {
-      "id": "1638790184059",
+      "id": "1633003686740",
       "time_str": "2026-11-29 20:54:41",
       "time": 1795956881000,
       "title": "6148万元！知名电动车品牌特莱维狮名下厂房等资产二拍成交",
@@ -1284,7 +901,7 @@
       "importance": ""
     },
     {
-      "id": "1638593429041",
+      "id": "163243251735",
       "time_str": "2026-11-29 20:35:12",
       "time": 1795955712000,
       "title": "“这是最糟糕时刻的经济自残”",
@@ -1308,15 +925,15 @@
       "importance": ""
     },
     {
-      "id": "1634067702677",
-      "time_str": "2026-11-29 20:29:28",
-      "time": 1795955368000,
-      "title": "资本市场再定调：新定位、新举措、新展望 | 中国金融观察",
-      "text": "资本市场再定调：新定位、新举措、新展望 | 中国金融观察",
+      "id": "1634667243740",
+      "time_str": "2026-11-29 20:06:16",
+      "time": 1795953976000,
+      "title": "2500亿大疆遭竞业“反噬”?",
+      "text": "2500亿大疆遭竞业“反噬”?",
       "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://www.163.com/dy/article/LCU8P9L10519DTSV.html",
+      "url": "https://www.163.com/dy/article/LCU72L650519875F.html",
       "importance": ""
     },
     {
@@ -1344,7 +961,7 @@
       "importance": ""
     },
     {
-      "id": "1638550301360",
+      "id": "1638486329622",
       "time_str": "2026-11-29 19:14:19",
       "time": 1795950859000,
       "title": "让网约车司机愤怒的低价是如何被卷出来的？",
@@ -1377,7 +994,7 @@
       "category": "fast",
       "stock": "",
       "url": "http://stock.10jqka.com.cn/20261129/c682329780.shtml",
-      "importance": "hot"
+      "importance": ""
     },
     {
       "id": "ths682329762",
@@ -1416,7 +1033,7 @@
       "importance": "hot"
     },
     {
-      "id": "1636265667891",
+      "id": "1638846823018",
       "time_str": "2026-11-29 18:42:22",
       "time": 1795948942000,
       "title": "九合创投王啸：AI应用将进入爆发期",
@@ -1452,7 +1069,7 @@
       "importance": ""
     },
     {
-      "id": "1635392846077",
+      "id": "1637908190945",
       "time_str": "2026-11-29 18:29:12",
       "time": 1795948152000,
       "title": "一边调研商业，一边自在蹦迪，于东来活明白了",
@@ -1461,18 +1078,6 @@
       "category": "fast",
       "stock": "",
       "url": "https://www.163.com/dy/article/LCU202JU0552LIRB.html",
-      "importance": ""
-    },
-    {
-      "id": "ths682329665",
-      "time_str": "2026/11/29 18:24",
-      "time": 1795947840000,
-      "title": "内塔尼亚胡与埃森科特结束组阁会谈 持续约两小时",
-      "text": "当地时间29日，以色列看守政府总理内塔尼亚胡与受命组建新政府的正直党领导人埃森科特，在特拉维夫的以色列国防军总部举行组阁会谈，会谈时长约两小时，目前会谈已经结束。截至目前，双方尚未公布会谈具体成果。（央视新闻）",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261129/c682329665.shtml",
       "importance": ""
     },
     {
@@ -1485,6 +1090,18 @@
       "category": "fast",
       "stock": "",
       "url": "http://stock.10jqka.com.cn/20261129/c682329660.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682329665",
+      "time_str": "2026/11/29 18:24",
+      "time": 1795947840000,
+      "title": "内塔尼亚胡与埃森科特结束组阁会谈 持续约两小时",
+      "text": "当地时间29日，以色列看守政府总理内塔尼亚胡与受命组建新政府的正直党领导人埃森科特，在特拉维夫的以色列国防军总部举行组阁会谈，会谈时长约两小时，目前会谈已经结束。截至目前，双方尚未公布会谈具体成果。（央视新闻）",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682329665.shtml",
       "importance": ""
     },
     {
@@ -1536,7 +1153,19 @@
       "importance": ""
     },
     {
-      "id": "1633110327824",
+      "id": "1639771280724",
+      "time_str": "2026-11-29 18:09:17",
+      "time": 1795946957000,
+      "title": "从爆亏70%到3年回本，就靠这一招！你也可以做到",
+      "text": "从爆亏70%到3年回本，就靠这一招！你也可以做到",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LCU0RDOG0519B7K0.html",
+      "importance": ""
+    },
+    {
+      "id": "1636507225439",
       "time_str": "2026-11-29 18:03:51",
       "time": 1795946631000,
       "title": "创源股份先飞为敬",
@@ -1546,18 +1175,6 @@
       "stock": "",
       "url": "https://www.163.com/dy/article/LCTVNTGN0519H4OO.html",
       "importance": ""
-    },
-    {
-      "id": "1637828167841",
-      "time_str": "2026-11-29 17:55:56",
-      "time": 1795946156000,
-      "title": "持续扩容！新型浮动费率基金已达200只，首批产品业绩分化明显",
-      "text": "持续扩容！新型浮动费率基金已达200只，首批产品业绩分化明显",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LCU032HR0519JFL1.html",
-      "importance": "hot"
     },
     {
       "id": "ths682329462",
@@ -1582,6 +1199,18 @@
       "stock": "",
       "url": "http://stock.10jqka.com.cn/20261129/c682329450.shtml",
       "importance": ""
+    },
+    {
+      "id": "1637491166317",
+      "time_str": "2026-11-29 17:31:11",
+      "time": 1795944671000,
+      "title": "周末大利好！央行重磅发布，DeepSeek+华为昇腾发酵，Leopold投资者信火爆",
+      "text": "周末大利好！央行重磅发布，DeepSeek+华为昇腾发酵，Leopold投资者信火爆",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LCTULPLA0519AFN9.html",
+      "importance": "important"
     },
     {
       "id": "ths682329419",
@@ -1620,7 +1249,7 @@
       "importance": ""
     },
     {
-      "id": "1635374755647",
+      "id": "1631625915289",
       "time_str": "2026-11-29 17:06:16",
       "time": 1795943176000,
       "title": "《数据周报137》：国家队救市，下周怎么走？",
@@ -1644,7 +1273,7 @@
       "importance": ""
     },
     {
-      "id": "1638543947861",
+      "id": "163605411442",
       "time_str": "2026-11-29 16:48:59",
       "time": 1795942139000,
       "title": "多放三天秋假，酒店业红利来了，压力也来了",
@@ -1656,7 +1285,7 @@
       "importance": ""
     },
     {
-      "id": "1637156961515",
+      "id": "1639491897828",
       "time_str": "2026-11-29 16:42:19",
       "time": 1795941739000,
       "title": "一边关店，一边热销，烘焙工厂店是不是一个好生意？",
@@ -1665,18 +1294,6 @@
       "category": "fast",
       "stock": "",
       "url": "https://www.163.com/dy/article/LCTRE5M00519830E.html",
-      "importance": ""
-    },
-    {
-      "id": "ths682329280",
-      "time_str": "2026/11/29 16:40",
-      "time": 1795941600000,
-      "title": "内塔尼亚胡律师团队同意就结束贪腐案审判展开对话",
-      "text": "当地时间29日，以色列看守政府总理内塔尼亚胡的律师团队发表声明，称同意在以色列总统赫尔佐格的斡旋下前往总统府展开对话，以期尽快结束针对内塔尼亚胡的贪腐案审判。其律师团队在声明中表示，鉴于主审法官此前就该案审理情况作出的表态，这场...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261129/c682329280.shtml",
       "importance": ""
     },
     {
@@ -1704,7 +1321,19 @@
       "importance": ""
     },
     {
-      "id": "1632702655704",
+      "id": "ths682329280",
+      "time_str": "2026/11/29 16:40",
+      "time": 1795941600000,
+      "title": "内塔尼亚胡律师团队同意就结束贪腐案审判展开对话",
+      "text": "当地时间29日，以色列看守政府总理内塔尼亚胡的律师团队发表声明，称同意在以色列总统赫尔佐格的斡旋下前往总统府展开对话，以期尽快结束针对内塔尼亚胡的贪腐案审判。其律师团队在声明中表示，鉴于主审法官此前就该案审理情况作出的表态，这场...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682329280.shtml",
+      "importance": ""
+    },
+    {
+      "id": "1632757891200",
       "time_str": "2026-11-29 16:30:30",
       "time": 1795941030000,
       "title": "张裕集团原董事长孙利强去世：从保管员干起，带张裕走出困境，完成AB股上市",
@@ -1788,7 +1417,7 @@
       "importance": ""
     },
     {
-      "id": "1636050727840",
+      "id": "1633201446257",
       "time_str": "2026-11-29 15:36:39",
       "time": 1795937799000,
       "title": "28岁的他，成为马化腾最得力的战将",
@@ -1812,18 +1441,6 @@
       "importance": "hot"
     },
     {
-      "id": "ths682329054",
-      "time_str": "2026/11/29 15:31",
-      "time": 1795937460000,
-      "title": "浦发银行：拟2026年12月3日全部赎回1.5亿股浦发优1，12月...",
-      "text": "浦发银行公告，公司已收到金融监管总局答复，对公司赎回优先股事项无异议，拟于2026年12月3日全部赎回公司于2014年12月3日非公开发行的1.5亿股优先股（浦发优1，优先股代码：360003）。为保证公平信息披露，维护投资者利益，公司拟申请于2026年1...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "600000",
-      "url": "http://stock.10jqka.com.cn/20261129/c682329054.shtml",
-      "importance": ""
-    },
-    {
       "id": "ths682329050",
       "time_str": "2026/11/29 15:31",
       "time": 1795937460000,
@@ -1836,7 +1453,19 @@
       "importance": "hot"
     },
     {
-      "id": "1635949759714",
+      "id": "ths682329054",
+      "time_str": "2026/11/29 15:31",
+      "time": 1795937460000,
+      "title": "浦发银行：拟2026年12月3日全部赎回1.5亿股浦发优1，12月...",
+      "text": "浦发银行公告，公司已收到金融监管总局答复，对公司赎回优先股事项无异议，拟于2026年12月3日全部赎回公司于2014年12月3日非公开发行的1.5亿股优先股（浦发优1，优先股代码：360003）。为保证公平信息披露，维护投资者利益，公司拟申请于2026年1...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "600000",
+      "url": "http://stock.10jqka.com.cn/20261129/c682329054.shtml",
+      "importance": ""
+    },
+    {
+      "id": "1636794360961",
       "time_str": "2026-11-29 15:19:31",
       "time": 1795936771000,
       "title": "6900亿爆拉：超跌反弹行情确立，A股大局被打开",
@@ -1857,7 +1486,7 @@
       "category": "fast",
       "stock": "",
       "url": "http://stock.10jqka.com.cn/20261129/c682329013.shtml",
-      "importance": ""
+      "importance": "hot"
     },
     {
       "id": "ths682329000",
@@ -1884,7 +1513,7 @@
       "importance": ""
     },
     {
-      "id": "1638560101578",
+      "id": "1632930451368",
       "time_str": "2026-11-29 14:55:03",
       "time": 1795935303000,
       "title": "金科“裂痕”之下，冯仑也出手了",
@@ -1908,7 +1537,7 @@
       "importance": ""
     },
     {
-      "id": "1634815351062",
+      "id": "1639690125484",
       "time_str": "2026-11-29 14:48:58",
       "time": 1795934938000,
       "title": "智驾18个月装车百万台，印奇为什么认准物理AI？",
@@ -1992,7 +1621,19 @@
       "importance": ""
     },
     {
-      "id": "1637556400058",
+      "id": "1637958771077",
+      "time_str": "2026-11-29 14:11:40",
+      "time": 1795932700000,
+      "title": "A股重要调整明起实施，近4000亿增量资金即将进场",
+      "text": "A股重要调整明起实施，近4000亿增量资金即将进场",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LCTJ8DML0511U82T.html",
+      "importance": "hot"
+    },
+    {
+      "id": "1633622002456",
       "time_str": "2026-11-29 14:08:01",
       "time": 1795932481000,
       "title": "关键时刻，高层重磅定调！A股彻底变天了！",
@@ -2028,7 +1669,7 @@
       "importance": ""
     },
     {
-      "id": "1632371430976",
+      "id": "1633312049280",
       "time_str": "2026-11-29 13:55:52",
       "time": 1795931752000,
       "title": "换电越主流，差异化越难守？乐道沈斐：换电壁垒不在技术，在网络建设",
@@ -2040,15 +1681,15 @@
       "importance": ""
     },
     {
-      "id": "1635097010785",
-      "time_str": "2026-11-29 13:48:34",
-      "time": 1795931314000,
-      "title": "下周，这些重磅事件落地！A股反弹能否延续？",
-      "text": "下周，这些重磅事件落地！A股反弹能否延续？",
+      "id": "1639773179340",
+      "time_str": "2026-11-29 13:47:54",
+      "time": 1795931274000,
+      "title": "18只主动ETF上市首周先抑后扬，总规模却缩水至270亿元 | 主动ETF周报",
+      "text": "18只主动ETF上市首周先抑后扬，总规模却缩水至270亿元 | 主动ETF周报",
       "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://www.163.com/dy/article/LCTHTUF50550BXD9.html",
+      "url": "https://www.163.com/dy/article/LCTHSPAB0550BXD9.html",
       "importance": ""
     },
     {
@@ -2088,7 +1729,7 @@
       "importance": ""
     },
     {
-      "id": "1639912603002",
+      "id": "1631309708264",
       "time_str": "2026-11-29 13:29:36",
       "time": 1795930176000,
       "title": "袁记食品港股发行市盈率接近蜜雪冰城：86%收入靠给加盟商供货，还要卖汉堡找增量",
@@ -2100,7 +1741,7 @@
       "importance": ""
     },
     {
-      "id": "1637249264145",
+      "id": "163496230841",
       "time_str": "2026-11-29 13:27:34",
       "time": 1795930054000,
       "title": "省长打头阵、市州分头跑，甘肃官员18天12场考察对接，想补哪块制造短板？",
@@ -2136,7 +1777,7 @@
       "importance": "important"
     },
     {
-      "id": "1639500409521",
+      "id": "1638122611164",
       "time_str": "2026-11-29 13:03:37",
       "time": 1795928617000,
       "title": "DeepSeek成了知乎的答案",
@@ -2172,7 +1813,7 @@
       "importance": "important"
     },
     {
-      "id": "1634249071863",
+      "id": "1637129668652",
       "time_str": "2026-11-29 12:58:36",
       "time": 1795928316000,
       "title": "连续20个交易日收盘价低于1元，昔日文旅巨头被强制退市",
@@ -2184,7 +1825,7 @@
       "importance": "important"
     },
     {
-      "id": "1639610859061",
+      "id": "1638380834097",
       "time_str": "2026-11-29 12:57:24",
       "time": 1795928244000,
       "title": "过了退休年龄当保洁，月薪1800元合法吗？最高法：低于最低工资，必须补",
@@ -2280,7 +1921,7 @@
       "importance": ""
     },
     {
-      "id": "163468092476",
+      "id": "1634798730071",
       "time_str": "2026-11-29 12:37:08",
       "time": 1795927028000,
       "title": "于东来夜场事件升级！身边美女身份被扒：41岁，在深圳做翡翠生意的，声称双方是“偶遇”",
@@ -2304,7 +1945,79 @@
       "importance": ""
     },
     {
-      "id": "1639616998362",
+      "id": "ths682328603",
+      "time_str": "2026/11/29 12:18",
+      "time": 1795925880000,
+      "title": "腾讯明日将发布AI原生语音助手Chatterfly",
+      "text": "据腾讯云消息，腾讯将于11月30日上午10点发布AI原生语音助手Chatterfly。",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328603.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682328602",
+      "time_str": "2026/11/29 12:17",
+      "time": 1795925820000,
+      "title": "今年以来厦门口岸出入境旅客量突破600万人次",
+      "text": "记者从厦门边检总站高崎边检站获悉，截至11月29日12时，厦门口岸今年出入境旅客突破600万人次，同比增长近10%。较去年提前28天迈过这一量级。今年口岸客流增长节奏持续提速，多项年度核心数据创下历史新高：出入境外籍旅客数量超113万人次，同比...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328602.shtml",
+      "importance": "important"
+    },
+    {
+      "id": "ths682328595",
+      "time_str": "2026/11/29 12:15",
+      "time": 1795925700000,
+      "title": "中非广电视听人工智能培训在达喀尔开班",
+      "text": "当地时间27日，“中非广电视听人工智能应用培训班·塞内加尔站”在塞内加尔首都达喀尔开班，助力当地媒体从业者提升人工智能应用能力。本次培训班由中国国家广播电视总局与塞内加尔通信和机构关系部主办、中国驻塞内加尔大使馆支持、国家广播电...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328595.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682328593",
+      "time_str": "2026/11/29 12:13",
+      "time": 1795925580000,
+      "title": "“一带一路”能源合作伙伴关系合作网络智库和“人工智能+...",
+      "text": "11月26日，“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立。国家能源局局长王宏志向智库工作组组长单位中国人民大学、“人工智能+能源”工作组组长单位清华大学授牌。为顺应全球能源治理体系和技术变革趋势，回应...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328593.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682328586",
+      "time_str": "2026/11/29 12:11",
+      "time": 1795925460000,
+      "title": "第二十八届高交会意向成交金额突破1750亿元",
+      "text": "从28日闭幕的第二十八届中国国际高新技术成果交易会上获悉，本届高交会累计吸引48万余人次专业观众到场，其中国际观众超4.5万人次；展会共迎来1365个采购团参观采购，现场促成570余项供需对接、投融资对接项目签约，意向成交金额突破1750亿元。...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328586.shtml",
+      "importance": "important"
+    },
+    {
+      "id": "ths682328545",
+      "time_str": "2026/11/29 11:59",
+      "time": 1795924740000,
+      "title": "韩国交易所拟放宽市值不达标企业的退市规则",
+      "text": "韩国交易所决定大幅放宽市值不达标企业的退市规则。盈利企业即便市值低于门槛，也不会被列为行政监管对象；交易所新增退市决定申诉机制，并设置整改期。本次调整旨在回应法院提出的异议——原有制度侵害了上市公司的程序参与权。韩国交易所29日...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328545.shtml",
+      "importance": "important"
+    },
+    {
+      "id": "163533663670",
       "time_str": "2026-11-29 11:58:42",
       "time": 1795924722000,
       "title": "山姆MM，让鹅绒迎来“大众消费元年”",
@@ -2316,7 +2029,7 @@
       "importance": ""
     },
     {
-      "id": "1636575580975",
+      "id": "1639082206858",
       "time_str": "2026-11-29 11:51:11",
       "time": 1795924271000,
       "title": "中天金融，重组新进展！",
@@ -2326,6 +2039,66 @@
       "stock": "",
       "url": "https://www.163.com/dy/article/LCTB76UP0519JFL1.html",
       "importance": ""
+    },
+    {
+      "id": "ths682328504",
+      "time_str": "2026/11/29 11:41",
+      "time": 1795923660000,
+      "title": "以媒：阿拉伯裔政党领导人“承认哈马斯是恐怖组织”",
+      "text": "以色列阿拉伯裔政党联合阿拉伯党领导人曼苏尔·阿巴斯28日晚在接受以色列第12频道电视台采访时，以间接方式认可了将巴勒斯坦伊斯兰抵抗运动（哈马斯）列为“恐怖组织”。阿巴斯在采访中谈及他所在政党共同发起的一项法案，以调查2023年10月7日哈...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328504.shtml",
+      "importance": "important"
+    },
+    {
+      "id": "ths682328497",
+      "time_str": "2026/11/29 11:35",
+      "time": 1795923300000,
+      "title": "张朝阳：庆幸搜狐没做大模型",
+      "text": "在2026关注流舞蹈盛典上，搜狐创始人、董事局主席兼首席执行官张朝阳回应了搜狐不做大模型的选择。他表示，2022年大模型取得新技术突破之后，所有企业都在进入，我们庆幸当时没有进场。事实证明，这一方向的投入规模太大，必须靠新的创新把算法...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328497.shtml",
+      "importance": "important"
+    },
+    {
+      "id": "ths682328470",
+      "time_str": "2026/11/29 11:27",
+      "time": 1795922820000,
+      "title": "印尼中爪哇省发生洪灾 超千人受灾",
+      "text": "印尼中爪哇省芝拉扎县水利局局长塔里奥当地时间11月28日表示，连日强降雨导致当地发生洪灾，数百户房屋被淹。截至28日12时，初步统计已有1530人受灾。塔里奥表示，当地救援部门正对河流决堤处采取临时封堵措施，并协调有关部门开展堤坝永久性修...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328470.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682328451",
+      "time_str": "2026/11/29 11:23",
+      "time": 1795922580000,
+      "title": "国家数据局党组书记、局长刘烈宏赴黑龙江省调研数字中国...",
+      "text": "11月25至26日，国家数据局党组书记、局长刘烈宏带队赴黑龙江省哈尔滨市，调研哈尔滨工程大学、北大荒信息有限公司、哈尔滨工业大学人工智能研究院、哈尔滨工业大学生物信息技术研究院、黑龙江省数字政府运营中心、中国农科院哈尔滨兽医研究所、...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328451.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682328442",
+      "time_str": "2026/11/29 11:16",
+      "time": 1795922160000,
+      "title": "韩国央行：半导体红利将从明年开始支撑内需",
+      "text": "韩国央行发布《半导体催生收入改善的分配与支出传导路径》报告称，受益于今年半导体行情，韩国企业附加值较过往趋势多出约576万亿韩元，这笔超额收入的拉动效应将滞后显现，自明年起支撑内需。（新浪财经）",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328442.shtml",
+      "importance": "important"
     },
     {
       "id": "cls2547354",
@@ -2340,6 +2113,186 @@
       "importance": "hot"
     },
     {
+      "id": "ths682328424",
+      "time_str": "2026/11/29 11:06",
+      "time": 1795921560000,
+      "title": "第21届世界非遗大会将于明日在福建厦门开幕",
+      "text": "联合国教科文组织保护非物质文化遗产政府间委员会第21届常会将于11月30日至12月5日在福建厦门举办，这是大会首次在我国举办。大会期间，将评审全球82个国家提交的64项非遗申报，包括18个多国联合申报项目。尤其值得关注的是，中国申报的“中餐—...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328424.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682328401",
+      "time_str": "2026/11/29 11:00",
+      "time": 1795921200000,
+      "title": "伊朗称一艘油轮在霍尔木兹海峡触雷起火",
+      "text": "伊朗新闻电视台29日援引伊朗海军声明报道说，28日23时左右，一艘油轮在霍尔木兹海峡以东地区触雷起火。伊朗海军的声明说，当时共有三艘油轮试图在关闭定位系统的情况下通过霍尔木兹海峡以东的“禁航区域”。其中一艘油轮触雷起火，无法移动，另...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328401.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682328352",
+      "time_str": "2026/11/29 10:46",
+      "time": 1795920360000,
+      "title": "OpenAI正式反诉苹果，指控其获取未发布硬件机密、施压供...",
+      "text": "当地时间11月27日，OpenAI在苹果今年7月提起的商业秘密诉讼中正式提出反诉，指控苹果通过一名离职员工获取其未发布硬件的机密信息，并向双方共用的供应商施压，干扰其AI设备的研发和生产。81页的答辩及反诉文件已提交至美国加州北区联邦地区法院...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328352.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682328335",
+      "time_str": "2026/11/29 10:43",
+      "time": 1795920180000,
+      "title": "超强厄尔尼诺影响正加强 农业农村部等多部门部署应对",
+      "text": "世界气象组织近期发布报告指出，厄尔尼诺事件自8月以来持续增强，预计将在12月达到有记录以来最强水平，影响将持续至2027年。据气象部门消息，已发展为有监测记录以来最强的厄尔尼诺事件，将对我国今冬明春气候产生明显影响。为应对未来在农业生...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328335.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682328336",
+      "time_str": "2026/11/29 10:43",
+      "time": 1795920180000,
+      "title": "赣江至赣南1000千伏交流输变电工程开工建设 总投资超72亿元",
+      "text": "据江西发布，11月28日，江西新型电网建设重点项目——赣江至赣南1000千伏交流输变电工程开工建设。作为“十五五”时期华中区域首个核准并开工的特高压交流线路工程，该工程是华中特高压交流“日”字形环网向南延伸的重要一纵，也是“目”字形环...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328336.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682328304",
+      "time_str": "2026/11/29 10:32",
+      "time": 1795919520000,
+      "title": "国家数据局局长刘烈宏赴黑龙江省调研数字中国建设工作",
+      "text": "11月25至26日，国家数据局党组书记、局长刘烈宏带队赴黑龙江省哈尔滨市，调研哈尔滨工程大学、北大荒信息有限公司、哈尔滨工业大学人工智能研究院、哈尔滨工业大学生物信息技术研究院、黑龙江省数字政府运营中心、中国农科院哈尔滨兽医研究所、...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328304.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682328290",
+      "time_str": "2026/11/29 10:30",
+      "time": 1795919400000,
+      "title": "美国大洛杉矶地区发生5级地震及数十次余震",
+      "text": "美国加利福尼亚州大洛杉矶地区28日发生5级地震及数十次余震，目前尚无重大建筑物损失及人员伤亡报告。据美国地质调查局消息，当地时间9时30分左右，洛杉矶海岸附近发生5级地震，震中位于洛杉矶县海滨城市曼哈顿比奇西南约5公里处。据当地媒体报...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328290.shtml",
+      "importance": "important"
+    },
+    {
+      "id": "ths682328276",
+      "time_str": "2026/11/29 10:24",
+      "time": 1795919040000,
+      "title": "汽车行业竞争加剧 驱动硬核技术迭代升级",
+      "text": "本届广州国际车展，大家围观的不只是新车，更是实打实的硬技术。展台之上，应急浮水技术从成熟车型移植到新款轿车，精密调整整车配重；整车被拆开，底部构造和用料直接摊开，全域千伏平台让理论充电时间缩短到5分钟；三十余项全新技术产品组成“...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328276.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682328260",
+      "time_str": "2026/11/29 10:17",
+      "time": 1795918620000,
+      "title": "美国南加州外海发生5级地震，一架客机紧急中止降落",
+      "text": "美国加利福尼亚州南部外海当地时间28日发生5级地震，洛杉矶地区震感明显，机场部分玻璃窗被震碎，一架即将着陆的客机紧急中止降落。\n据法新社报道，美国地质调查局说，地震发生于星期六（11月28日），震中位于洛杉矶附近的曼哈顿海滩市外海，随...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328260.shtml",
+      "importance": "important"
+    },
+    {
+      "id": "ths682328248",
+      "time_str": "2026/11/29 10:13",
+      "time": 1795918380000,
+      "title": "韩国加密货币账户突破1100万",
+      "text": "韩国五大韩元交易加密货币交易所提交给最大在野党国民力量党议员Park Sung-hoon的数据显示，截至7月末，账户数量达1163万个。业内人士表示，虽然韩国加密货币市场规模不小，但本国区块链技术实力与产业基础设施仍相对薄弱。（新浪财经）",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328248.shtml",
+      "importance": "important"
+    },
+    {
+      "id": "ths682328247",
+      "time_str": "2026/11/29 10:12",
+      "time": 1795918320000,
+      "title": "生态环境部部长黄润秋赴山西省、陕西省调研生态环境保护工作",
+      "text": "11月24日至26日，生态环境部部长黄润秋赴山西省、陕西省调研生态环境保护工作。严厉打击监测机构弄虚作假是规范环境监测行业秩序、提升监测数据质量的重要举措。黄润秋先后来到山西博枫检测技术有限公司、陕西国联质通环境检测技术有限公司、榆...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328247.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682328234",
+      "time_str": "2026/11/29 10:09",
+      "time": 1795918140000,
+      "title": "三部门部署开展2026年全国“宪法宣传周”活动",
+      "text": "今年12月4日是第十三个国家宪法日。日前，中央宣传部、司法部、全国普法办联合印发通知，以“推动习近平法治思想深入人心，大力弘扬宪法精神，助力建设更高水平的法治中国、平安中国”为主题，在全国组织开展2026年“宪法宣传周”活动。今年“宪...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328234.shtml",
+      "importance": "important"
+    },
+    {
+      "id": "ths682328230",
+      "time_str": "2026/11/29 10:08",
+      "time": 1795918080000,
+      "title": "西班牙提前举行议会选举 聚焦多重社会问题",
+      "text": "西班牙定于11月29日提前举行议会选举。根据惯例，在众议院获得多数席位的政党或政党联盟的领袖将被提名为新首相，并获得组阁授权。西班牙极右翼政党势力是否会通过这次选举进入中央政府，成为外界的关注焦点之一。\n据西班牙方面消息，在本次选举...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328230.shtml",
+      "importance": "important"
+    },
+    {
+      "id": "ths682328215",
+      "time_str": "2026/11/29 10:06",
+      "time": 1795917960000,
+      "title": "广州上新L4级自动驾驶巴士",
+      "text": "11月27日，广州巴士集团相关负责人表示，L4级新型中运量自动驾驶巴士于近日已在383线、B1线开启试运营。据了解，两条试运营线路各投入5台该款中巴车辆，运营时间为9时至17时，车辆票价与常规公交保持一致，统一为2元。（广州日报）",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328215.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682328217",
+      "time_str": "2026/11/29 10:06",
+      "time": 1795917960000,
+      "title": "塞内加尔总统：塞中合作助力改善农村供水条件",
+      "text": "塞内加尔总统法耶28日在该国东部坦巴昆达大区出席中国企业承建的农村供水设施投运仪式时表示，塞中合作有助于改善该国农村地区供水条件。此次正式移交塞方运营的供水设施是塞内加尔乡村打井工程二期项目的一部分。该项目由中地海外集团塞内加尔...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328217.shtml",
+      "importance": ""
+    },
+    {
       "id": "cls2547339",
       "time_str": "",
       "time": 1795917878000,
@@ -2349,10 +2302,82 @@
       "category": "fast",
       "stock": "",
       "url": "https://www.cls.cn/detail/2547339",
+      "importance": "hot"
+    },
+    {
+      "id": "ths682328194",
+      "time_str": "2026/11/29 09:58",
+      "time": 1795917480000,
+      "title": "中国物流与采购联合会：物流行业平台化转型意愿较为明显",
+      "text": "中国物流与采购联合会今天（29日）发布《2026物流平台与运力发展报告》。根据报告，物流行业平台化转型意愿较为明显，网络货运平台在运力筛选、在途监控、服务管控等数字化能力方面的优势渐显，在高价值电子产品运输方面的核心竞争力逐渐增强。...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328194.shtml",
       "importance": ""
     },
     {
-      "id": "1634612535508",
+      "id": "ths682328182",
+      "time_str": "2026/11/29 09:54",
+      "time": 1795917240000,
+      "title": "美媒：伊朗曾使用“星链”为打击美军提供支持",
+      "text": "美国《华盛顿邮报》28日援引多名美国太空探索技术公司内部人士的话报道称，伊朗曾于3月初使用“星链”卫星通信系统辅助其对美军的军事打击。报道称，太空探索技术公司首席执行官埃隆·马斯克于3月初得知其卫星互联网服务遭到“两起未经授权的使...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328182.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682328169",
+      "time_str": "2026/11/29 09:50",
+      "time": 1795917000000,
+      "title": "江西下达15.2亿元促进高质量发展激励资金",
+      "text": "据江西日报，近日，记者从省财政厅获悉，为贯彻落实省委、省政府关于深化开发区管理制度改革决策部署，激励开发区创新发展，省财政厅对《江西省促进高质量发展激励资金管理暂行办法》部分条款进行修订，将设有独立财政体制和国家金库的国家级开...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328169.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682328167",
+      "time_str": "2026/11/29 09:47",
+      "time": 1795916820000,
+      "title": "高市早苗涉嫌违规收受企业捐款",
+      "text": "据日本杂志《周刊文春》电子版11月28日报道，日本首相高市早苗从同一集团下属的4家公司收受了总额达3000万日元（约合125万元人民币）的企业捐款。报道称，相关捐款涉嫌规避《政治资金规正法》规定的企业捐款上限。日本《政治资金规正法》对企业...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328167.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682328151",
+      "time_str": "2026/11/29 09:42",
+      "time": 1795916520000,
+      "title": "A股重要调整 明起实施",
+      "text": "日前，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保证金比例下限从100%降低至80%，此次调整将自明日（11月30日）起实施。据测算，此次调...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328151.shtml",
+      "importance": "important"
+    },
+    {
+      "id": "ths682328145",
+      "time_str": "2026/11/29 09:41",
+      "time": 1795916460000,
+      "title": "美媒：美军引爆近5吨含铅爆炸物引发多方担忧，美环保署公...",
+      "text": "据美国有线电视新闻网（CNN）报道，美国陆军25日上午在艾奥瓦州东南部米德尔敦一家弹药厂内引爆近5吨用于制造起爆药的叠氮化铅，引发多方担忧。美国环境保护署28日凌晨宣布，对现场周边区域开展的首批初步检测结果显示，公共供水系统中未发现铅...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261129/c682328145.shtml",
+      "importance": ""
+    },
+    {
+      "id": "163868261976",
       "time_str": "2026-11-29 09:33:31",
       "time": 1795916011000,
       "title": "赵伟：资本市场事关经济发展大局——国常会精神学习",
@@ -2364,7 +2389,7 @@
       "importance": ""
     },
     {
-      "id": "16376713146",
+      "id": "1639346585394",
       "time_str": "2026-11-29 09:32:39",
       "time": 1795915959000,
       "title": "刘锋：二十年后巴西观感，节奏慢点也挺好",
@@ -2376,7 +2401,7 @@
       "importance": ""
     },
     {
-      "id": "1633436191017",
+      "id": "1637333195950",
       "time_str": "2026-11-29 09:32:02",
       "time": 1795915922000,
       "title": "薛鹤翔：股指全线大涨，持续反弹可期",
@@ -2388,7 +2413,7 @@
       "importance": "important"
     },
     {
-      "id": "1635683071114",
+      "id": "1636289724531",
       "time_str": "2026-11-29 09:31:50",
       "time": 1795915910000,
       "title": "燕翔：国常会罕见盘中发声彰显维护资本市场长远信心",
@@ -2400,7 +2425,7 @@
       "importance": ""
     },
     {
-      "id": "1636079673302",
+      "id": "1636947626102",
       "time_str": "2026-11-29 09:31:42",
       "time": 1795915902000,
       "title": "荀玉根：坚持稳市与改革并举 推动资本市场高质量发展",
@@ -2412,40 +2437,16 @@
       "importance": ""
     },
     {
-      "id": "1637194082309",
-      "time_str": "2026-11-29 09:08:58",
-      "time": 1795914538000,
-      "title": "月内股价翻倍后回落，华东重机回应：芯片设计及解决方案业务中期亏损203万元",
-      "text": "月内股价翻倍后回落，华东重机回应：芯片设计及解决方案业务中期亏损203万元",
-      "source": "网易财经",
+      "id": "ths682328069",
+      "time_str": "2026/11/29 09:14",
+      "time": 1795914840000,
+      "title": "斯科特·阿伦森：AI实验室可能掌握重大密码分析突破，P≠...",
+      "text": "美国理论计算机科学家斯科特·阿伦森11月25日和27日在个人博客发文称，OpenAI和Anthropic近期在数学及理论计算机科学领域取得一系列突破，包括证明矩阵乘法指数为9/4、证明VNP不等于VP，以及改进傅里叶变换线性电路复杂度界限。他认为，AI正逐步...",
+      "source": "同花顺",
       "category": "fast",
       "stock": "",
-      "url": "https://www.163.com/dy/article/LCT1UK4F05569L3G.html",
-      "importance": ""
-    },
-    {
-      "id": "1636359648829",
-      "time_str": "2026-11-29 08:58:06",
-      "time": 1795913886000,
-      "title": "Waymo召回4400台Robotaxi，高速运营遭官方叫停",
-      "text": "Waymo召回4400台Robotaxi，高速运营遭官方叫停",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LCT1ANPG0514R9OJ.html",
-      "importance": ""
-    },
-    {
-      "id": "1636213781417",
-      "time_str": "2026-11-29 08:27:06",
-      "time": 1795912026000,
-      "title": "A股忽悠式增持再现！证监局出手，要求完成增持",
-      "text": "A股忽悠式增持再现！证监局出手，要求完成增持",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LCSVHVGU053469RG.html",
-      "importance": "hot"
+      "url": "http://stock.10jqka.com.cn/20261129/c682328069.shtml",
+      "importance": "important"
     }
   ]
 }
