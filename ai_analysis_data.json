@@ -102,6 +102,13 @@
     ],
     "sectors": [
       {
+        "name": "仪器仪表制造业",
+        "code": "ZC40",
+        "pct": 8.7,
+        "amount_yi": 338.5,
+        "net_inflow_yi": 0
+      },
+      {
         "name": "通用设备制造业",
         "code": "ZC34",
         "pct": 6.51,
@@ -126,7 +133,7 @@
         "name": "计算机电子设备业",
         "code": "ZC39",
         "pct": 5.7,
-        "amount_yi": 5519.8,
+        "amount_yi": 5519.9,
         "net_inflow_yi": 0
       },
       {
@@ -158,6 +165,13 @@
         "net_inflow_yi": 0
       },
       {
+        "name": "化学原料制品业",
+        "code": "ZC26",
+        "pct": 3.27,
+        "amount_yi": 1001.6,
+        "net_inflow_yi": 0
+      },
+      {
         "name": "汽车制造业",
         "code": "ZC36",
         "pct": 3.16,
@@ -165,24 +179,10 @@
         "net_inflow_yi": 0
       },
       {
-        "name": "文教体育用品业",
-        "code": "ZC24",
+        "name": "印刷媒介复制业",
+        "code": "ZC23",
         "pct": 2.84,
-        "amount_yi": 38.8,
-        "net_inflow_yi": 0
-      },
-      {
-        "name": "专用设备制造业",
-        "code": "ZC35",
-        "pct": 2.82,
-        "amount_yi": 6.8,
-        "net_inflow_yi": 0
-      },
-      {
-        "name": "废弃资源利用业",
-        "code": "ZC42",
-        "pct": 2.6,
-        "amount_yi": 27.1,
+        "amount_yi": 9.8,
         "net_inflow_yi": 0
       }
     ],
@@ -481,5 +481,5 @@
       }
     ]
   },
-  "timestamp": "2026-11-30T15:15:21"
+  "timestamp": "2026-11-30T15:48:56"
 }
