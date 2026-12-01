@@ -1,12 +1,69 @@
 {
   "date": "2026-11-30",
-  "updated_at": "2026-11-30 20:25:04",
+  "updated_at": "2026-12-01 13:09:45",
   "stats": {
-    "processed": 17,
+    "processed": 23,
     "alerts": 0,
-    "filtered": 10
+    "filtered": 13
   },
   "events": [
+    {
+      "time": "2026-12-01 13:01",
+      "type": "archive",
+      "title": "万科A直线涨停！地产股集体异动 发生了什么？",
+      "content": "来源：东方财富 前11月百强房企销售降幅收窄，万科A、深物业A、新正大直线封板，带动地产板块逆势走强。机构认为，伴随年末业绩冲刺，房企销售表现或迎来阶段性翘尾...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-01/doc-inkaqzyh3037547.shtml",
+      "stocks": [
+        {
+          "name": "万科A",
+          "code": "000002",
+          "match_reason": "直接提及[万科A]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-01 11:29",
+      "type": "archive",
+      "title": "万科A突发涨停！地产ETF华宝（159707）标的指数冲高近5%！销售降幅收窄，估值洼地修复可期？",
+      "content": "12月1日早盘，龙头地产脉冲式走强，代表龙头地产整体行情的地产ETF华宝（159707）场内关注度高企，标的指数冲高近5%。热门个股方面，万科A涨停，滨江集团、新城控股...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-01/doc-inkaqvsk7600232.shtml",
+      "stocks": [
+        {
+          "name": "万科A",
+          "code": "000002",
+          "match_reason": "直接提及[万科A]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-01 11:28",
+      "type": "archive",
+      "title": "贵州茅台，320亿分红落地！800现金流ETF招商(159119)应声4连阳！",
+      "content": "12月1日早盘，现金流资产小幅走强。据Wind数据，截至11时19分，800现金流涨0.17%。800现金流ETF招商（159119）盘中四连阳。成分股分化：贵州茅台涨0.29%、中国电信涨0...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-01/doc-inkaqvsk7599222.shtml",
+      "stocks": [
+        {
+          "name": "贵州茅台",
+          "code": "600519",
+          "match_reason": "直接提及[贵州茅台]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-11-30 20:20",
       "type": "archive",
@@ -279,18 +336,31 @@
     "600185": "2026-11-30 19:54",
     "600169": "2026-11-30 19:54",
     "600095": "2026-11-30 19:54",
-    "600089": "2026-11-30 19:54"
+    "600089": "2026-11-30 19:54",
+    "000002": "2026-12-01 13:12",
+    "300485": "2026-12-01 13:12",
+    "600381": "2026-12-01 13:12"
   },
   "watchlist": [
     {
       "name": "贵州茅台",
       "code": "600519",
       "keywords": "直接提及[贵州茅台]（选股推荐）",
-      "reason": "新闻提及 | 2次",
+      "reason": "新闻提及 | 3次",
       "source": "event",
-      "selected_at": "2026-11-30 20:28",
+      "selected_at": "2026-12-01 13:12",
       "first_seen": "2026-11-30 19:54",
       "is_new": false
+    },
+    {
+      "name": "万科A",
+      "code": "000002",
+      "keywords": "直接提及[万科A]（选股推荐）",
+      "reason": "新闻提及 | 2次",
+      "source": "event",
+      "selected_at": "2026-12-01 13:12",
+      "first_seen": "2026-12-01 13:12",
+      "is_new": true
     },
     {
       "name": "华胜天成",
@@ -298,7 +368,7 @@
       "keywords": "直接提及[华胜天成]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-11-30 20:28",
+      "selected_at": "2026-12-01 13:12",
       "first_seen": "2026-11-30 19:54",
       "is_new": false
     },
@@ -308,7 +378,7 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-11-30 20:28",
+      "selected_at": "2026-12-01 13:12",
       "first_seen": "2026-11-30 19:54",
       "is_new": false
     },
@@ -318,7 +388,7 @@
       "keywords": "直接提及[克来机电]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-11-30 20:28",
+      "selected_at": "2026-12-01 13:12",
       "first_seen": "2026-11-30 19:54",
       "is_new": false
     },
@@ -328,7 +398,7 @@
       "keywords": "直接提及[九阳股份]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-11-30 20:28",
+      "selected_at": "2026-12-01 13:12",
       "first_seen": "2026-11-30 19:54",
       "is_new": false
     },
@@ -338,7 +408,7 @@
       "keywords": "直接提及[天圣制药]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-30 20:28",
+      "selected_at": "2026-12-01 13:12",
       "first_seen": "2026-11-30 19:54",
       "is_new": false
     },
@@ -348,7 +418,7 @@
       "keywords": "直接提及[全筑股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-30 20:28",
+      "selected_at": "2026-12-01 13:12",
       "first_seen": "2026-11-30 19:54",
       "is_new": false
     },
@@ -358,7 +428,7 @@
       "keywords": "直接提及[卡莱特]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-30 20:28",
+      "selected_at": "2026-12-01 13:12",
       "first_seen": "2026-11-30 19:54",
       "is_new": false
     },
@@ -368,7 +438,7 @@
       "keywords": "直接提及[中京电子]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-30 20:28",
+      "selected_at": "2026-12-01 13:12",
       "first_seen": "2026-11-30 19:54",
       "is_new": false
     },
@@ -378,7 +448,7 @@
       "keywords": "直接提及[金新农]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-30 20:28",
+      "selected_at": "2026-12-01 13:12",
       "first_seen": "2026-11-30 19:54",
       "is_new": false
     },
@@ -388,7 +458,7 @@
       "keywords": "直接提及[东方海洋]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-11-30 20:28",
+      "selected_at": "2026-12-01 13:12",
       "first_seen": "2026-11-30 19:54",
       "is_new": false
     },
@@ -398,39 +468,29 @@
       "keywords": "放量 · 回踩",
       "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"9.7\">量比9.7</span> | <span class=\"turnover-val\">换手率0.00%</span>",
       "source": "菠菜",
-      "selected_at": "2026-11-30 20:28",
+      "selected_at": "2026-12-01 13:12",
       "first_seen": "2026-11-30 19:54",
       "is_new": false
     },
     {
-      "name": "ST太重",
-      "code": "600169",
+      "name": "赛升药业",
+      "code": "300485",
       "keywords": "菠菜",
-      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"1.7\">量比1.7</span> | <span class=\"turnover-val\">换手率0.00%</span>",
+      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"2.5\">量比2.5</span> | <span class=\"turnover-val\">换手率0.00%</span>",
       "source": "菠菜",
-      "selected_at": "2026-11-30 20:28",
-      "first_seen": "2026-11-30 19:54",
-      "is_new": false
+      "selected_at": "2026-12-01 13:12",
+      "first_seen": "2026-12-01 13:12",
+      "is_new": true
     },
     {
-      "name": "湘财股份",
-      "code": "600095",
-      "keywords": "菠菜",
-      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"2.7\">量比2.7</span> | <span class=\"turnover-val\">换手率0.00%</span>",
+      "name": "青海春天",
+      "code": "600381",
+      "keywords": "放量",
+      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"3.3\">量比3.3</span> | <span class=\"turnover-val\">换手率0.00%</span>",
       "source": "菠菜",
-      "selected_at": "2026-11-30 20:28",
-      "first_seen": "2026-11-30 19:54",
-      "is_new": false
-    },
-    {
-      "name": "特变电工",
-      "code": "600089",
-      "keywords": "菠菜",
-      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"1.7\">量比1.7</span> | <span class=\"turnover-val\">换手率0.00%</span>",
-      "source": "菠菜",
-      "selected_at": "2026-11-30 20:28",
-      "first_seen": "2026-11-30 19:54",
-      "is_new": false
+      "selected_at": "2026-12-01 13:12",
+      "first_seen": "2026-12-01 13:12",
+      "is_new": true
     }
   ]
 }
