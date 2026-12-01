@@ -3,43 +3,43 @@
     "indices": [
       {
         "name": "上证指数",
-        "current": 3653.76,
-        "pct": -0.56
+        "current": 3653.22,
+        "pct": -0.58
       },
       {
         "name": "深证成指",
-        "current": 11008.15,
-        "pct": -1.31
+        "current": 11001.46,
+        "pct": -1.37
       },
       {
         "name": "创业板指",
-        "current": 2470.56,
-        "pct": -2.82
+        "current": 2469.09,
+        "pct": -2.88
       },
       {
         "name": "沪深300",
-        "current": 4083.12,
-        "pct": -0.76
+        "current": 4082.27,
+        "pct": -0.78
       },
       {
         "name": "科创50",
-        "current": 1372.64,
-        "pct": -3.47
+        "current": 1371.68,
+        "pct": -3.54
       },
       {
         "name": "上证50",
-        "current": 2841.77,
+        "current": 2841.74,
         "pct": -0.32
       },
       {
         "name": "中证500",
-        "current": 6499.78,
-        "pct": -1.11
+        "current": 6496.36,
+        "pct": -1.16
       },
       {
         "name": "中证1000",
-        "current": 6196.42,
-        "pct": -1.09
+        "current": 6195.44,
+        "pct": -1.11
       }
     ],
     "top_gainers": [
@@ -48,14 +48,14 @@
         "code": "300563",
         "price": 24.6,
         "change_pct": 20.0,
-        "turnover": 19.19
+        "turnover": 19.2
       },
       {
         "name": "中科磁业",
         "code": "301141",
         "price": 38.1,
         "change_pct": 20.0,
-        "turnover": 10.97
+        "turnover": 11.02
       },
       {
         "name": "司南导航",
@@ -69,142 +69,142 @@
         "code": "300984",
         "price": 37.52,
         "change_pct": 19.99,
-        "turnover": 22.08
+        "turnover": 22.09
       },
       {
         "name": "银河磁体",
         "code": "300127",
         "price": 23.96,
         "change_pct": 19.26,
-        "turnover": 8.61
+        "turnover": 8.8
       },
       {
         "name": "三未信安",
         "code": "688489",
-        "price": 31.81,
-        "change_pct": 17.99,
-        "turnover": 13.02
+        "price": 31.8,
+        "change_pct": 17.95,
+        "turnover": 13.09
       },
       {
         "name": "大地熊",
         "code": "688077",
-        "price": 24.57,
-        "change_pct": 17.34,
-        "turnover": 6.74
+        "price": 24.58,
+        "change_pct": 17.38,
+        "turnover": 6.81
       },
       {
         "name": "赛升药业",
         "code": "300485",
-        "price": 8.26,
-        "change_pct": 15.04,
-        "turnover": 9.04
+        "price": 8.25,
+        "change_pct": 14.9,
+        "turnover": 9.19
       },
       {
         "name": "金力永磁",
         "code": "300748",
-        "price": 26.21,
-        "change_pct": 14.6,
-        "turnover": 6.28
+        "price": 26.2,
+        "change_pct": 14.56,
+        "turnover": 6.36
       },
       {
         "name": "英思特",
         "code": "301622",
-        "price": 32.55,
-        "change_pct": 14.41,
-        "turnover": 9.66
+        "price": 32.5,
+        "change_pct": 14.24,
+        "turnover": 9.84
       },
       {
-        "name": "钶锐锶",
-        "code": "688827",
-        "price": 118.6,
-        "change_pct": 13.81,
-        "turnover": 64.08
+        "name": "赛特新材",
+        "code": "688398",
+        "price": 18.43,
+        "change_pct": 13.77,
+        "turnover": 3.58
       }
     ],
     "sectors": [
       {
-        "name": "稀土",
-        "code": "BK1626",
-        "pct": 10.0,
-        "amount_yi": 88.3,
-        "net_inflow_yi": 11.6
+        "name": "食品制造业",
+        "code": "ZC14",
+        "pct": 3.99,
+        "amount_yi": 3.2,
+        "net_inflow_yi": 0
       },
       {
-        "name": "磁性材料",
-        "code": "BK1618",
-        "pct": 8.8,
-        "amount_yi": 76.1,
-        "net_inflow_yi": 5.1
+        "name": "皮革毛皮制鞋业",
+        "code": "ZC19",
+        "pct": 3.12,
+        "amount_yi": 8.7,
+        "net_inflow_yi": 0
       },
       {
-        "name": "教育运营及其他",
-        "code": "BK1556",
-        "pct": 7.77,
-        "amount_yi": 6.3,
-        "net_inflow_yi": -0.1
+        "name": "有色金属冶炼业",
+        "code": "ZC32",
+        "pct": 1.33,
+        "amount_yi": 602.0,
+        "net_inflow_yi": 0
       },
       {
-        "name": "钨",
-        "code": "BK1625",
-        "pct": 6.18,
-        "amount_yi": 102.6,
-        "net_inflow_yi": 3.8
+        "name": "酒饮料茶制造业",
+        "code": "ZC15",
+        "pct": 0.7,
+        "amount_yi": 175.4,
+        "net_inflow_yi": 0
       },
       {
-        "name": "钴",
-        "code": "BK1620",
-        "pct": 6.12,
-        "amount_yi": 15.1,
-        "net_inflow_yi": 0.5
+        "name": "其他制造业",
+        "code": "ZC41",
+        "pct": 0.44,
+        "amount_yi": 33.9,
+        "net_inflow_yi": 0
       },
       {
-        "name": "涂料",
-        "code": "BK1469",
-        "pct": 5.15,
-        "amount_yi": 1.1,
-        "net_inflow_yi": 0.1
+        "name": "废弃资源利用业",
+        "code": "ZC42",
+        "pct": 0.25,
+        "amount_yi": 26.0,
+        "net_inflow_yi": 0
       },
       {
-        "name": "纺织鞋类制造",
-        "code": "BK1347",
-        "pct": 4.54,
-        "amount_yi": 2.2,
-        "net_inflow_yi": -0.0
+        "name": "金属制品修理业",
+        "code": "ZC43",
+        "pct": 0.19,
+        "amount_yi": 597.1,
+        "net_inflow_yi": 0
       },
       {
-        "name": "物业管理",
-        "code": "BK1343",
-        "pct": 4.15,
-        "amount_yi": 11.8,
-        "net_inflow_yi": 0.9
+        "name": "石油炼焦加工业",
+        "code": "ZC25",
+        "pct": 0.02,
+        "amount_yi": 6.1,
+        "net_inflow_yi": 0
       },
       {
-        "name": "金属新材料",
-        "code": "BK1288",
-        "pct": 3.68,
-        "amount_yi": 128.0,
-        "net_inflow_yi": 5.4
+        "name": "非金属矿物制品业",
+        "code": "ZC30",
+        "pct": -0.03,
+        "amount_yi": 356.6,
+        "net_inflow_yi": 0
       },
       {
-        "name": "房地产服务",
-        "code": "BK1045",
-        "pct": 3.43,
-        "amount_yi": 28.4,
-        "net_inflow_yi": 0.9
+        "name": "纺织服装服饰业",
+        "code": "ZC18",
+        "pct": -0.04,
+        "amount_yi": 39.8,
+        "net_inflow_yi": 0
       },
       {
-        "name": "小金属",
-        "code": "BK1027",
-        "pct": 3.18,
-        "amount_yi": 307.3,
-        "net_inflow_yi": 12.4
+        "name": "化学原料制品业",
+        "code": "ZC26",
+        "pct": -0.32,
+        "amount_yi": 857.9,
+        "net_inflow_yi": 0
       },
       {
-        "name": "大气治理",
-        "code": "BK1388",
-        "pct": 2.46,
-        "amount_yi": 4.0,
-        "net_inflow_yi": 0.2
+        "name": "汽车制造业",
+        "code": "ZC36",
+        "pct": -0.37,
+        "amount_yi": 505.2,
+        "net_inflow_yi": 0
       }
     ],
     "us_stocks": [],
@@ -215,14 +215,14 @@
         "code": "300563",
         "price": 24.6,
         "change_pct": 20.0,
-        "turnover": 19.19
+        "turnover": 19.2
       },
       {
         "name": "中科磁业",
         "code": "301141",
         "price": 38.1,
         "change_pct": 20.0,
-        "turnover": 10.97
+        "turnover": 11.02
       },
       {
         "name": "司南导航",
@@ -236,56 +236,56 @@
         "code": "300984",
         "price": 37.52,
         "change_pct": 19.99,
-        "turnover": 22.08
+        "turnover": 22.09
       },
       {
         "name": "银河磁体",
         "code": "300127",
         "price": 23.96,
         "change_pct": 19.26,
-        "turnover": 8.61
+        "turnover": 8.8
       },
       {
         "name": "三未信安",
         "code": "688489",
-        "price": 31.81,
-        "change_pct": 17.99,
-        "turnover": 13.02
+        "price": 31.8,
+        "change_pct": 17.95,
+        "turnover": 13.09
       },
       {
         "name": "大地熊",
         "code": "688077",
-        "price": 24.57,
-        "change_pct": 17.34,
-        "turnover": 6.74
+        "price": 24.58,
+        "change_pct": 17.38,
+        "turnover": 6.81
       },
       {
         "name": "赛升药业",
         "code": "300485",
-        "price": 8.26,
-        "change_pct": 15.04,
-        "turnover": 9.04
+        "price": 8.25,
+        "change_pct": 14.9,
+        "turnover": 9.19
       },
       {
         "name": "金力永磁",
         "code": "300748",
-        "price": 26.21,
-        "change_pct": 14.6,
-        "turnover": 6.28
+        "price": 26.2,
+        "change_pct": 14.56,
+        "turnover": 6.36
       },
       {
         "name": "英思特",
         "code": "301622",
-        "price": 32.55,
-        "change_pct": 14.41,
-        "turnover": 9.66
+        "price": 32.5,
+        "change_pct": 14.24,
+        "turnover": 9.84
       },
       {
-        "name": "钶锐锶",
-        "code": "688827",
-        "price": 118.6,
-        "change_pct": 13.81,
-        "turnover": 64.08
+        "name": "赛特新材",
+        "code": "688398",
+        "price": 18.43,
+        "change_pct": 13.77,
+        "turnover": 3.58
       }
     ],
     "yimeng_stocks": [
@@ -565,5 +565,5 @@
       }
     ]
   },
-  "timestamp": "2026-12-01T14:59:00"
+  "timestamp": "2026-12-01T15:30:39"
 }
