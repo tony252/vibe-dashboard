@@ -3,345 +3,289 @@
     "indices": [
       {
         "name": "上证指数",
-        "current": 3655.01,
-        "pct": -0.53
+        "current": 3662.45,
+        "pct": -0.33
       },
       {
         "name": "深证成指",
-        "current": 11027.71,
-        "pct": -1.13
+        "current": 11065.22,
+        "pct": -0.79
       },
       {
         "name": "创业板指",
-        "current": 2485.69,
-        "pct": -2.22
+        "current": 2493.75,
+        "pct": -1.91
       },
       {
         "name": "沪深300",
-        "current": 4083.43,
-        "pct": -0.75
+        "current": 4088.54,
+        "pct": -0.63
       },
       {
         "name": "科创50",
-        "current": 1374.84,
-        "pct": -3.32
+        "current": 1380.86,
+        "pct": -2.89
       },
       {
         "name": "上证50",
-        "current": 2837.32,
-        "pct": -0.48
+        "current": 2839.56,
+        "pct": -0.4
       },
       {
         "name": "中证500",
-        "current": 6508.67,
-        "pct": -0.97
+        "current": 6542.11,
+        "pct": -0.47
       },
       {
         "name": "中证1000",
-        "current": 6191.42,
-        "pct": -1.17
+        "current": 6237.13,
+        "pct": -0.45
       }
     ],
     "top_gainers": [
       {
-        "name": "万  科Ａ",
-        "code": "000002",
-        "price": 3.15,
-        "change_pct": 10.14,
-        "turnover": 4.16
+        "name": "赛升药业",
+        "code": "300485",
+        "price": 8.62,
+        "change_pct": 20.06,
+        "turnover": 5.76
       },
       {
-        "name": "冀衡医药",
-        "code": "002742",
-        "price": 3.6,
-        "change_pct": 10.09,
-        "turnover": 2.87
+        "name": "神宇股份",
+        "code": "300563",
+        "price": 24.6,
+        "change_pct": 20.0,
+        "turnover": 18.94
       },
       {
-        "name": "信隆健康",
-        "code": "002105",
-        "price": 5.13,
-        "change_pct": 10.09,
-        "turnover": 2.12
+        "name": "中科磁业",
+        "code": "301141",
+        "price": 38.1,
+        "change_pct": 20.0,
+        "turnover": 10.17
       },
       {
-        "name": "四环生物",
-        "code": "000518",
-        "price": 3.06,
-        "change_pct": 10.07,
-        "turnover": 3.04
+        "name": "司南导航",
+        "code": "688592",
+        "price": 21.25,
+        "change_pct": 19.99,
+        "turnover": 9.1
       },
       {
-        "name": "红太阳",
-        "code": "000525",
-        "price": 4.71,
-        "change_pct": 10.05,
-        "turnover": 10.56
+        "name": "金沃股份",
+        "code": "300984",
+        "price": 37.52,
+        "change_pct": 19.99,
+        "turnover": 21.55
       },
       {
-        "name": "通化金马",
-        "code": "000766",
-        "price": 12.72,
-        "change_pct": 10.03,
-        "turnover": 0.6
+        "name": "三旺通信",
+        "code": "688618",
+        "price": 24.81,
+        "change_pct": 19.39,
+        "turnover": 4.19
       },
       {
-        "name": "青龙管业",
-        "code": "002457",
-        "price": 10.09,
-        "change_pct": 10.03,
-        "turnover": 4.74
+        "name": "三未信安",
+        "code": "688489",
+        "price": 31.62,
+        "change_pct": 17.29,
+        "turnover": 12.08
       },
       {
-        "name": "双星新材",
-        "code": "002585",
-        "price": 8.67,
-        "change_pct": 10.03,
-        "turnover": 5.78
+        "name": "三川智慧",
+        "code": "300066",
+        "price": 4.56,
+        "change_pct": 15.74,
+        "turnover": 4.15
       },
       {
-        "name": "飞亚达",
-        "code": "000026",
-        "price": 26.46,
-        "change_pct": 10.02,
-        "turnover": 2.58
+        "name": "昀冢科技",
+        "code": "688260",
+        "price": 64.53,
+        "change_pct": 15.67,
+        "turnover": 12.46
       },
       {
-        "name": "绿康生化",
-        "code": "002868",
-        "price": 18.02,
-        "change_pct": 10.01,
-        "turnover": 0.71
+        "name": "银河磁体",
+        "code": "300127",
+        "price": 23.0,
+        "change_pct": 14.48,
+        "turnover": 5.87
       },
       {
-        "name": "拓维信息",
-        "code": "002261",
-        "price": 27.91,
-        "change_pct": 10.01,
-        "turnover": 5.91
-      },
-      {
-        "name": "建设工业",
-        "code": "002265",
-        "price": 22.65,
-        "change_pct": 10.0,
-        "turnover": 1.68
-      },
-      {
-        "name": "光迅科技",
-        "code": "002281",
-        "price": 105.34,
-        "change_pct": 10.0,
-        "turnover": 6.59
-      },
-      {
-        "name": "宇晶股份",
-        "code": "002943",
-        "price": 26.95,
-        "change_pct": 10.0,
-        "turnover": 5.8
-      },
-      {
-        "name": "阳光乳业",
-        "code": "001318",
-        "price": 13.2,
-        "change_pct": 10.0,
-        "turnover": 14.06
+        "name": "金力永磁",
+        "code": "300748",
+        "price": 26.18,
+        "change_pct": 14.47,
+        "turnover": 4.42
       }
     ],
     "sectors": [
       {
-        "name": "教育运营及其他",
-        "code": "BK1556",
-        "pct": 7.27,
-        "amount_yi": 5.3,
-        "net_inflow_yi": -0.0
+        "name": "食品制造业",
+        "code": "ZC14",
+        "pct": 4.64,
+        "amount_yi": 2.6,
+        "net_inflow_yi": 0
       },
       {
-        "name": "涂料",
-        "code": "BK1469",
-        "pct": 5.63,
-        "amount_yi": 1.0,
-        "net_inflow_yi": 0.1
+        "name": "皮革毛皮制鞋业",
+        "code": "ZC19",
+        "pct": 3.24,
+        "amount_yi": 7.3,
+        "net_inflow_yi": 0
       },
       {
-        "name": "纺织鞋类制造",
-        "code": "BK1347",
-        "pct": 4.51,
-        "amount_yi": 1.9,
-        "net_inflow_yi": -0.0
+        "name": "有色金属冶炼业",
+        "code": "ZC32",
+        "pct": 1.2,
+        "amount_yi": 461.5,
+        "net_inflow_yi": 0
       },
       {
-        "name": "物业管理",
-        "code": "BK1343",
-        "pct": 3.5,
-        "amount_yi": 10.4,
-        "net_inflow_yi": 0.7
+        "name": "金属制品修理业",
+        "code": "ZC43",
+        "pct": 0.56,
+        "amount_yi": 516.2,
+        "net_inflow_yi": 0
       },
       {
-        "name": "房地产服务",
-        "code": "BK1045",
-        "pct": 2.92,
-        "amount_yi": 24.7,
-        "net_inflow_yi": 0.6
+        "name": "非金属矿物制品业",
+        "code": "ZC30",
+        "pct": 0.55,
+        "amount_yi": 301.3,
+        "net_inflow_yi": 0
       },
       {
-        "name": "医美耗材",
-        "code": "BK1500",
-        "pct": 2.63,
-        "amount_yi": 8.2,
-        "net_inflow_yi": 0.5
+        "name": "酒饮料茶制造业",
+        "code": "ZC15",
+        "pct": 0.45,
+        "amount_yi": 144.9,
+        "net_inflow_yi": 0
       },
       {
-        "name": "医疗美容",
-        "code": "BK1253",
-        "pct": 1.97,
-        "amount_yi": 9.1,
-        "net_inflow_yi": 0.5
+        "name": "木材加工业",
+        "code": "ZC20",
+        "pct": 0.39,
+        "amount_yi": 7.6,
+        "net_inflow_yi": 0
       },
       {
-        "name": "焦炭Ⅱ",
-        "code": "BK1249",
-        "pct": 1.92,
-        "amount_yi": 15.4,
-        "net_inflow_yi": 0.2
+        "name": "其他制造业",
+        "code": "ZC41",
+        "pct": 0.33,
+        "amount_yi": 27.5,
+        "net_inflow_yi": 0
       },
       {
-        "name": "焦炭Ⅲ",
-        "code": "BK1492",
-        "pct": 1.86,
-        "amount_yi": 15.4,
-        "net_inflow_yi": 0.2
+        "name": "石油炼焦加工业",
+        "code": "ZC25",
+        "pct": 0.21,
+        "amount_yi": 5.2,
+        "net_inflow_yi": 0
       },
       {
-        "name": "管材",
-        "code": "BK1466",
-        "pct": 1.85,
-        "amount_yi": 3.9,
-        "net_inflow_yi": 0.8
+        "name": "纺织服装服饰业",
+        "code": "ZC18",
+        "pct": 0.19,
+        "amount_yi": 33.1,
+        "net_inflow_yi": 0
       },
       {
-        "name": "油气开采Ⅲ",
-        "code": "BK1574",
-        "pct": 1.8,
-        "amount_yi": 10.8,
-        "net_inflow_yi": -0.8
+        "name": "化学原料制品业",
+        "code": "ZC26",
+        "pct": 0.16,
+        "amount_yi": 741.6,
+        "net_inflow_yi": 0
       },
       {
-        "name": "油气开采Ⅱ",
-        "code": "BK1276",
-        "pct": 1.8,
-        "amount_yi": 10.8,
-        "net_inflow_yi": -0.8
+        "name": "废弃资源利用业",
+        "code": "ZC42",
+        "pct": 0.07,
+        "amount_yi": 20.6,
+        "net_inflow_yi": 0
       }
     ],
     "us_stocks": [],
     "us_indices": [],
     "strong_stocks": [
       {
-        "name": "万  科Ａ",
-        "code": "000002",
-        "price": 3.15,
-        "change_pct": 10.14,
-        "turnover": 4.16
+        "name": "赛升药业",
+        "code": "300485",
+        "price": 8.62,
+        "change_pct": 20.06,
+        "turnover": 5.76
       },
       {
-        "name": "冀衡医药",
-        "code": "002742",
-        "price": 3.6,
-        "change_pct": 10.09,
-        "turnover": 2.87
+        "name": "神宇股份",
+        "code": "300563",
+        "price": 24.6,
+        "change_pct": 20.0,
+        "turnover": 18.94
       },
       {
-        "name": "信隆健康",
-        "code": "002105",
-        "price": 5.13,
-        "change_pct": 10.09,
-        "turnover": 2.12
+        "name": "中科磁业",
+        "code": "301141",
+        "price": 38.1,
+        "change_pct": 20.0,
+        "turnover": 10.17
       },
       {
-        "name": "四环生物",
-        "code": "000518",
-        "price": 3.06,
-        "change_pct": 10.07,
-        "turnover": 3.04
+        "name": "司南导航",
+        "code": "688592",
+        "price": 21.25,
+        "change_pct": 19.99,
+        "turnover": 9.1
       },
       {
-        "name": "红太阳",
-        "code": "000525",
-        "price": 4.71,
-        "change_pct": 10.05,
-        "turnover": 10.56
+        "name": "金沃股份",
+        "code": "300984",
+        "price": 37.52,
+        "change_pct": 19.99,
+        "turnover": 21.55
       },
       {
-        "name": "通化金马",
-        "code": "000766",
-        "price": 12.72,
-        "change_pct": 10.03,
-        "turnover": 0.6
+        "name": "三旺通信",
+        "code": "688618",
+        "price": 24.81,
+        "change_pct": 19.39,
+        "turnover": 4.19
       },
       {
-        "name": "青龙管业",
-        "code": "002457",
-        "price": 10.09,
-        "change_pct": 10.03,
-        "turnover": 4.74
+        "name": "三未信安",
+        "code": "688489",
+        "price": 31.62,
+        "change_pct": 17.29,
+        "turnover": 12.08
       },
       {
-        "name": "双星新材",
-        "code": "002585",
-        "price": 8.67,
-        "change_pct": 10.03,
-        "turnover": 5.78
+        "name": "三川智慧",
+        "code": "300066",
+        "price": 4.56,
+        "change_pct": 15.74,
+        "turnover": 4.15
       },
       {
-        "name": "飞亚达",
-        "code": "000026",
-        "price": 26.46,
-        "change_pct": 10.02,
-        "turnover": 2.58
+        "name": "昀冢科技",
+        "code": "688260",
+        "price": 64.53,
+        "change_pct": 15.67,
+        "turnover": 12.46
       },
       {
-        "name": "绿康生化",
-        "code": "002868",
-        "price": 18.02,
-        "change_pct": 10.01,
-        "turnover": 0.71
+        "name": "银河磁体",
+        "code": "300127",
+        "price": 23.0,
+        "change_pct": 14.48,
+        "turnover": 5.87
       },
       {
-        "name": "拓维信息",
-        "code": "002261",
-        "price": 27.91,
-        "change_pct": 10.01,
-        "turnover": 5.91
-      },
-      {
-        "name": "建设工业",
-        "code": "002265",
-        "price": 22.65,
-        "change_pct": 10.0,
-        "turnover": 1.68
-      },
-      {
-        "name": "光迅科技",
-        "code": "002281",
-        "price": 105.34,
-        "change_pct": 10.0,
-        "turnover": 6.59
-      },
-      {
-        "name": "宇晶股份",
-        "code": "002943",
-        "price": 26.95,
-        "change_pct": 10.0,
-        "turnover": 5.8
-      },
-      {
-        "name": "阳光乳业",
-        "code": "001318",
-        "price": 13.2,
-        "change_pct": 10.0,
-        "turnover": 14.06
+        "name": "金力永磁",
+        "code": "300748",
+        "price": 26.18,
+        "change_pct": 14.47,
+        "turnover": 4.42
       }
     ],
     "yimeng_stocks": [
@@ -621,5 +565,5 @@
       }
     ]
   },
-  "timestamp": "2026-12-01T13:44:06"
+  "timestamp": "2026-12-01T14:13:14"
 }
