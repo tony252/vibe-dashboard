@@ -1,24 +1,24 @@
 {
-  "date": "2026-11-30",
-  "updated_at": "2026-12-01 13:09:45",
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01 17:47:56",
   "stats": {
-    "processed": 23,
+    "processed": 5,
     "alerts": 0,
-    "filtered": 13
+    "filtered": 5
   },
   "events": [
     {
-      "time": "2026-12-01 13:01",
+      "time": "2026-12-01 17:24",
       "type": "archive",
-      "title": "万科A直线涨停！地产股集体异动 发生了什么？",
-      "content": "来源：东方财富 前11月百强房企销售降幅收窄，万科A、深物业A、新正大直线封板，带动地产板块逆势走强。机构认为，伴随年末业绩冲刺，房企销售表现或迎来阶段性翘尾...",
+      "title": "连续涨停后！这家公司将被ST！涉嫌财务虚假",
+      "content": "来源：IPO日报 11月30日晚间，科蓝软件（300663.SZ）发布公告称，公司收到北京证监局下发的《行政处罚事先告知书》。因2020年、2022年年报涉嫌财务造假...",
       "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-01/doc-inkaqzyh3037547.shtml",
+      "source_url": "https://finance.sina.com.cn/stock/s/2026-12-01/doc-inkarnqf2975219.shtml",
       "stocks": [
         {
-          "name": "万科A",
-          "code": "000002",
-          "match_reason": "直接提及[万科A]（选股推荐）"
+          "name": "科蓝软件",
+          "code": "300663",
+          "match_reason": "直接提及[科蓝软件]（选股推荐）"
         }
       ],
       "verification": {
@@ -27,17 +27,17 @@
       }
     },
     {
-      "time": "2026-12-01 11:29",
+      "time": "2026-12-01 08:23",
       "type": "archive",
-      "title": "万科A突发涨停！地产ETF华宝（159707）标的指数冲高近5%！销售降幅收窄，估值洼地修复可期？",
-      "content": "12月1日早盘，龙头地产脉冲式走强，代表龙头地产整体行情的地产ETF华宝（159707）场内关注度高企，标的指数冲高近5%。热门个股方面，万科A涨停，滨江集团、新城控股...",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-01/doc-inkaqvsk7600232.shtml",
+      "title": "12月1日投资避雷针：10天8板全筑股份、5连板*ST瑞茂双双停牌核查",
+      "content": "①商务部、海关总署对部分腿式机器人相关物项实施出口管制，12月29日起正式实施；\n②10天8板全筑股份自11月17日起10个交易日累计涨幅97.73%，12月1日起停牌核查；\n③超强厄尔尼诺持续发威，南美多地洪水成灾，严重影响农业渔业冲击经济。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2548935",
       "stocks": [
         {
-          "name": "万科A",
-          "code": "000002",
-          "match_reason": "直接提及[万科A]（选股推荐）"
+          "name": "全筑股份",
+          "code": "603030",
+          "match_reason": "直接提及[全筑股份]（选股推荐）"
         }
       ],
       "verification": {
@@ -46,55 +46,22 @@
       }
     },
     {
-      "time": "2026-12-01 11:28",
+      "time": "2026-12-01 08:03",
       "type": "archive",
-      "title": "贵州茅台，320亿分红落地！800现金流ETF招商(159119)应声4连阳！",
-      "content": "12月1日早盘，现金流资产小幅走强。据Wind数据，截至11时19分，800现金流涨0.17%。800现金流ETF招商（159119）盘中四连阳。成分股分化：贵州茅台涨0.29%、中国电信涨0...",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-01/doc-inkaqvsk7599222.shtml",
+      "title": "券商晨会精华：短期兼顾红利防御，景气方向宜待调整后择优布局",
+      "content": "中信证券认为，重视国模配国芯机遇；中信建投认为，短期兼顾红利防御，景气方向宜待调整后择优布局；华泰证券认为，特高压六批招标创纪录，特高压兼具防御与成长属性。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2548913",
       "stocks": [
         {
-          "name": "贵州茅台",
-          "code": "600519",
-          "match_reason": "直接提及[贵州茅台]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-11-30 20:20",
-      "type": "archive",
-      "title": "张雪要给全体员工每人发一瓶茅台，贵州茅台回复：尽全力服务好",
-      "content": "据长安街知事报道，11月30日，张雪在个人社交平台发布视频，在线求助贵州茅台有没有大客户通道。 张雪在视频里说，今年公司挣钱了...",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/stock/relnews/cn/2026-11-30/doc-inkappxc3168882.shtml",
-      "stocks": [
+          "name": "中信证券",
+          "code": "600030",
+          "match_reason": "直接提及[中信证券]（选股推荐）"
+        },
         {
-          "name": "贵州茅台",
-          "code": "600519",
-          "match_reason": "直接提及[贵州茅台]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-11-30 20:10",
-      "type": "archive",
-      "title": "华胜天成提示股票交易风险 前三季度向华为供货不足100万元",
-      "content": "观点网讯：11月30日，华胜天成发布股票交易风险提示，同时披露股价异动情况及华为相关业务数据。当日公司股价涨停，10月30日以来累计涨幅110.53%。",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/stock/estate/integration/2026-11-30/doc-inkappxe9944067.shtml",
-      "stocks": [
-        {
-          "name": "华胜天成",
-          "code": "600410",
-          "match_reason": "直接提及[华胜天成]（选股推荐）"
+          "name": "华泰证券",
+          "code": "601688",
+          "match_reason": "直接提及[华泰证券]（选股推荐）"
         }
       ],
       "verification": {
@@ -149,140 +116,6 @@
         "memory": false,
         "source": true
       }
-    },
-    {
-      "time": "2026-11-30 07:51",
-      "type": "archive",
-      "title": "券商晨会精华：以“杠铃中段”行业为主稳健配置",
-      "content": "中信证券认为，以“杠铃中段”行业为主稳健配置；东方财富证券认为，放下情绪，理性布局；中信建投认为，成本传导转向供需定价，LiFSI打开氯化亚砜中期需求弹性。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2547600",
-      "stocks": [
-        {
-          "name": "中信证券",
-          "code": "600030",
-          "match_reason": "直接提及[中信证券]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-11-28 07:00",
-      "type": "archive",
-      "title": "【早报】国常会：加力发挥“国家队”稳市作用；深夜，美股存储股全线大爆发；黄金、白银，同步反弹",
-      "content": "①国常会：加力发挥\"国家队\"稳市作用②证监会：会同有关方面抓紧研究出台相关增量政策③AI交易回暖，纳指涨超2%④央行新规调整大额存单业务规则⑤贵州茅台拟派现320亿元。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2547143",
-      "stocks": [
-        {
-          "name": "贵州茅台",
-          "code": "600519",
-          "match_reason": "直接提及[贵州茅台]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-11-27 19:08",
-      "type": "archive",
-      "title": "【图解牛熊股】8股本周涨超50%，克来机电连续涨停",
-      "content": "①本周A股三大指数下跌至年内低点后大幅反弹，创业板指周涨10.48%；\n②‌‌CPO概念股全面爆发，克来机电、中京电子、天孚通信周涨幅超50%。\n",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2546472",
-      "stocks": [
-        {
-          "name": "中京电子",
-          "code": "002579",
-          "match_reason": "直接提及[中京电子]（选股推荐）"
-        },
-        {
-          "name": "克来机电",
-          "code": "603960",
-          "match_reason": "直接提及[克来机电]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-11-27 17:21",
-      "type": "archive",
-      "title": "【焦点复盘】双创指数齐创历史单日第三大涨幅，芯片半导体ETF掀大面积涨停",
-      "content": "①连板晋级率升至五成，最高标克来机电晋级6连板，部分前期高位人气股降温，九阳股份午后跳水一度逼近跌停，东方海洋、金新农等多股盘中触及跌停； ②今日创业板指、科创50均创历史单日第三大涨幅，新易盛、华虹宏力、中微公司等多只权重股录得20厘米涨停。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2546762",
-      "stocks": [
-        {
-          "name": "九阳股份",
-          "code": "002242",
-          "match_reason": "直接提及[九阳股份]（选股推荐）"
-        },
-        {
-          "name": "金新农",
-          "code": "002548",
-          "match_reason": "直接提及[金新农]（选股推荐）"
-        },
-        {
-          "name": "东方海洋",
-          "code": "002086",
-          "match_reason": "直接提及[东方海洋]（选股推荐）"
-        },
-        {
-          "name": "克来机电",
-          "code": "603960",
-          "match_reason": "直接提及[克来机电]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-11-27 17:21",
-      "type": "archive",
-      "title": "【数据看盘】深股通席位5.09亿元净买入新易盛，多路资金联手抢筹九阳股份",
-      "content": "①CPO概念股今日午后集体爆发，权重新易盛20CM涨停，获深股通净买入5.09亿元。\n②人气股九阳股份午后快速跳水后再度震荡回升，获三家机构买入2.53亿，深股通买入3.46亿。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2546747",
-      "stocks": [
-        {
-          "name": "九阳股份",
-          "code": "002242",
-          "match_reason": "直接提及[九阳股份]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-11-27 15:38",
-      "type": "archive",
-      "title": "科创50创单日历史第三高涨幅 国产算力领涨 以史为鉴后市怎么看？",
-      "content": "①科创50指数大涨14%，涨15.07%，创下自2024年9月30日、10月8日以来最大单日涨幅；\n②中信证券指出，考虑到科技股EPS高增等强现实因子，一旦2027年融资成本下行、模型能力突破与新应用驱动下一轮ARR等事件发生，科技板块将有巨大的修复弹性。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2546494",
-      "stocks": [
-        {
-          "name": "中信证券",
-          "code": "600030",
-          "match_reason": "直接提及[中信证券]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
     }
   ],
   "keywords": {
@@ -319,88 +152,65 @@
       "现金管理"
     ]
   },
-  "mode": "scan",
+  "mode": "report",
   "week": 49,
   "stock_meta": {
-    "600030": "2026-11-30 19:54",
-    "603960": "2026-11-30 19:54",
-    "002242": "2026-11-30 19:54",
-    "002872": "2026-11-30 19:54",
-    "603030": "2026-11-30 19:54",
-    "600410": "2026-11-30 19:54",
-    "301391": "2026-11-30 19:54",
-    "600519": "2026-11-30 19:54",
-    "002579": "2026-11-30 19:54",
-    "002548": "2026-11-30 19:54",
-    "002086": "2026-11-30 19:54",
-    "600185": "2026-11-30 19:54",
-    "600169": "2026-11-30 19:54",
-    "600095": "2026-11-30 19:54",
-    "600089": "2026-11-30 19:54",
-    "000002": "2026-12-01 13:12",
-    "300485": "2026-12-01 13:12",
-    "600381": "2026-12-01 13:12"
+    "603030": "2026-12-01 17:47",
+    "300663": "2026-12-01 17:47",
+    "600030": "2026-12-01 17:47",
+    "601688": "2026-12-01 17:47",
+    "002872": "2026-12-01 17:47",
+    "600410": "2026-12-01 17:47",
+    "301391": "2026-12-01 17:47",
+    "600185": "2026-12-01 17:47",
+    "300485": "2026-12-01 17:47",
+    "600381": "2026-12-01 17:47",
+    "000409": "2026-12-01 17:47",
+    "605507": "2026-12-01 17:47",
+    "300381": "2026-12-01 17:47",
+    "300563": "2026-12-01 17:47",
+    "300239": "2026-12-01 17:47"
   },
   "watchlist": [
     {
-      "name": "贵州茅台",
-      "code": "600519",
-      "keywords": "直接提及[贵州茅台]（选股推荐）",
-      "reason": "新闻提及 | 3次",
-      "source": "event",
-      "selected_at": "2026-12-01 13:12",
-      "first_seen": "2026-11-30 19:54",
-      "is_new": false
-    },
-    {
-      "name": "万科A",
-      "code": "000002",
-      "keywords": "直接提及[万科A]（选股推荐）",
+      "name": "全筑股份",
+      "code": "603030",
+      "keywords": "直接提及[全筑股份]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-01 13:12",
-      "first_seen": "2026-12-01 13:12",
+      "selected_at": "2026-12-01 17:47",
+      "first_seen": "2026-12-01 17:47",
       "is_new": true
     },
     {
-      "name": "华胜天成",
-      "code": "600410",
-      "keywords": "直接提及[华胜天成]（选股推荐）",
-      "reason": "新闻提及 | 2次",
+      "name": "科蓝软件",
+      "code": "300663",
+      "keywords": "直接提及[科蓝软件]（选股推荐）",
+      "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-01 13:12",
-      "first_seen": "2026-11-30 19:54",
-      "is_new": false
+      "selected_at": "2026-12-01 17:47",
+      "first_seen": "2026-12-01 17:47",
+      "is_new": true
     },
     {
       "name": "中信证券",
       "code": "600030",
       "keywords": "直接提及[中信证券]（选股推荐）",
-      "reason": "新闻提及 | 2次",
+      "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-01 13:12",
-      "first_seen": "2026-11-30 19:54",
-      "is_new": false
+      "selected_at": "2026-12-01 17:47",
+      "first_seen": "2026-12-01 17:47",
+      "is_new": true
     },
     {
-      "name": "克来机电",
-      "code": "603960",
-      "keywords": "直接提及[克来机电]（选股推荐）",
-      "reason": "新闻提及 | 2次",
+      "name": "华泰证券",
+      "code": "601688",
+      "keywords": "直接提及[华泰证券]（选股推荐）",
+      "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-01 13:12",
-      "first_seen": "2026-11-30 19:54",
-      "is_new": false
-    },
-    {
-      "name": "九阳股份",
-      "code": "002242",
-      "keywords": "直接提及[九阳股份]（选股推荐）",
-      "reason": "新闻提及 | 2次",
-      "source": "event",
-      "selected_at": "2026-12-01 13:12",
-      "first_seen": "2026-11-30 19:54",
-      "is_new": false
+      "selected_at": "2026-12-01 17:47",
+      "first_seen": "2026-12-01 17:47",
+      "is_new": true
     },
     {
       "name": "天圣制药",
@@ -408,19 +218,19 @@
       "keywords": "直接提及[天圣制药]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-01 13:12",
-      "first_seen": "2026-11-30 19:54",
-      "is_new": false
+      "selected_at": "2026-12-01 17:47",
+      "first_seen": "2026-12-01 17:47",
+      "is_new": true
     },
     {
-      "name": "全筑股份",
-      "code": "603030",
-      "keywords": "直接提及[全筑股份]（选股推荐）",
+      "name": "华胜天成",
+      "code": "600410",
+      "keywords": "直接提及[华胜天成]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-01 13:12",
-      "first_seen": "2026-11-30 19:54",
-      "is_new": false
+      "selected_at": "2026-12-01 17:47",
+      "first_seen": "2026-12-01 17:47",
+      "is_new": true
     },
     {
       "name": "卡莱特",
@@ -428,39 +238,9 @@
       "keywords": "直接提及[卡莱特]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-01 13:12",
-      "first_seen": "2026-11-30 19:54",
-      "is_new": false
-    },
-    {
-      "name": "中京电子",
-      "code": "002579",
-      "keywords": "直接提及[中京电子]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-01 13:12",
-      "first_seen": "2026-11-30 19:54",
-      "is_new": false
-    },
-    {
-      "name": "金新农",
-      "code": "002548",
-      "keywords": "直接提及[金新农]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-01 13:12",
-      "first_seen": "2026-11-30 19:54",
-      "is_new": false
-    },
-    {
-      "name": "东方海洋",
-      "code": "002086",
-      "keywords": "直接提及[东方海洋]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-01 13:12",
-      "first_seen": "2026-11-30 19:54",
-      "is_new": false
+      "selected_at": "2026-12-01 17:47",
+      "first_seen": "2026-12-01 17:47",
+      "is_new": true
     },
     {
       "name": "珠免集团",
@@ -468,9 +248,9 @@
       "keywords": "放量 · 回踩",
       "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"9.7\">量比9.7</span> | <span class=\"turnover-val\">换手率0.00%</span>",
       "source": "菠菜",
-      "selected_at": "2026-12-01 13:12",
-      "first_seen": "2026-11-30 19:54",
-      "is_new": false
+      "selected_at": "2026-12-01 17:47",
+      "first_seen": "2026-12-01 17:47",
+      "is_new": true
     },
     {
       "name": "赛升药业",
@@ -478,8 +258,8 @@
       "keywords": "菠菜",
       "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"2.5\">量比2.5</span> | <span class=\"turnover-val\">换手率0.00%</span>",
       "source": "菠菜",
-      "selected_at": "2026-12-01 13:12",
-      "first_seen": "2026-12-01 13:12",
+      "selected_at": "2026-12-01 17:47",
+      "first_seen": "2026-12-01 17:47",
       "is_new": true
     },
     {
@@ -488,8 +268,58 @@
       "keywords": "放量",
       "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"3.3\">量比3.3</span> | <span class=\"turnover-val\">换手率0.00%</span>",
       "source": "菠菜",
-      "selected_at": "2026-12-01 13:12",
-      "first_seen": "2026-12-01 13:12",
+      "selected_at": "2026-12-01 17:47",
+      "first_seen": "2026-12-01 17:47",
+      "is_new": true
+    },
+    {
+      "name": "云鼎科技",
+      "code": "000409",
+      "keywords": "放量 · 回踩",
+      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"3.6\">量比3.6</span> | <span class=\"turnover-val\">换手率0.00%</span>",
+      "source": "菠菜",
+      "selected_at": "2026-12-01 17:47",
+      "first_seen": "2026-12-01 17:47",
+      "is_new": true
+    },
+    {
+      "name": "国邦医药",
+      "code": "605507",
+      "keywords": "菠菜",
+      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"2.1\">量比2.1</span> | <span class=\"turnover-val\">换手率0.00%</span>",
+      "source": "菠菜",
+      "selected_at": "2026-12-01 17:47",
+      "first_seen": "2026-12-01 17:47",
+      "is_new": true
+    },
+    {
+      "name": "溢多利",
+      "code": "300381",
+      "keywords": "菠菜",
+      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"2.7\">量比2.7</span> | <span class=\"turnover-val\">换手率0.00%</span>",
+      "source": "菠菜",
+      "selected_at": "2026-12-01 17:47",
+      "first_seen": "2026-12-01 17:47",
+      "is_new": true
+    },
+    {
+      "name": "神宇股份",
+      "code": "300563",
+      "keywords": "菠菜",
+      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"1.8\">量比1.8</span> | <span class=\"turnover-val\">换手率0.00%</span>",
+      "source": "菠菜",
+      "selected_at": "2026-12-01 17:47",
+      "first_seen": "2026-12-01 17:47",
+      "is_new": true
+    },
+    {
+      "name": "东宝生物",
+      "code": "300239",
+      "keywords": "回踩",
+      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"2.7\">量比2.7</span> | <span class=\"turnover-val\">换手率0.00%</span>",
+      "source": "菠菜",
+      "selected_at": "2026-12-01 17:47",
+      "first_seen": "2026-12-01 17:47",
       "is_new": true
     }
   ]
