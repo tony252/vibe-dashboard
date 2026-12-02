@@ -1,12 +1,55 @@
 {
   "date": "2026-12-01",
-  "updated_at": "2026-12-01 20:02:44",
+  "updated_at": "2026-12-02 12:32:50",
   "stats": {
-    "processed": 12,
+    "processed": 18,
     "alerts": 0,
-    "filtered": 9
+    "filtered": 14
   },
   "events": [
+    {
+      "time": "2026-12-02 11:52",
+      "type": "archive",
+      "title": "中金：中国船舶租赁首予“跑赢行业”评级 目标价2.97港元",
+      "content": "中金发布研报称，预计中国船舶租赁（03877）2026/2027年EPS分别为0.33/0.36港币，2025-2027年CAGR为10.7%。公司当前交易于0.97x/0.91x 26e/27e P/B...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-02/doc-inkatexh7001458.shtml",
+      "stocks": [
+        {
+          "name": "中国船舶",
+          "code": "600150",
+          "match_reason": "直接提及[中国船舶]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-02 11:07",
+      "type": "archive",
+      "title": "拓维信息、三六零走强！网安与华为链双驱动，软件板块上涨",
+      "content": "12月2日，软件ETF招商（159899）标的指数涨近3%，盘中成交额超4668万，盘中现溢价。从板块内部细分结构来看，网络安全概念涨近4%，启明星辰10cm涨停，深信服...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-02/doc-inkatexn9407830.shtml",
+      "stocks": [
+        {
+          "name": "启明星辰",
+          "code": "002439",
+          "match_reason": "直接提及[启明星辰]（选股推荐）"
+        },
+        {
+          "name": "拓维信息",
+          "code": "002261",
+          "match_reason": "直接提及[拓维信息]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-01 19:33",
       "type": "archive",
@@ -84,6 +127,54 @@
       }
     },
     {
+      "time": "2026-12-01 17:40",
+      "type": "archive",
+      "title": "【数据看盘】多路资金激烈博弈稀土龙头，超5亿元资金买入PCB人气股",
+      "content": "①中国稀土获国泰海通证券上海江苏路营业部买入6361万，但遭三家机构卖出1.18亿，深股通卖出7796万。\n②PCB人气股超声电子回封涨停，获一家机构买入1.71亿，深股通买入9643万，国泰海通证券上海江苏路营业部买入1.44亿，开源证券西安西大街营业部买入1.13亿。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2549709",
+      "stocks": [
+        {
+          "name": "超声电子",
+          "code": "000823",
+          "match_reason": "直接提及[超声电子]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-01 17:27",
+      "type": "archive",
+      "title": "【焦点复盘】创业板指缩量跌2.88%，华为算力链分歧加剧，大批高位人气股遭遇跌停",
+      "content": "①连板晋级率降至一成，高位人气股遭遇批量补跌，九阳股份、真视通、好当家、冰山冷热等悉数遭遇跌停； ②高盛发布最新研报大幅上调全球氧化镨钕供应缺口预测，午后稀土永磁板块逆势爆发，中国稀土、北方稀土、中稀有色等多股封涨停。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2549672",
+      "stocks": [
+        {
+          "name": "冰山冷热",
+          "code": "000530",
+          "match_reason": "直接提及[冰山冷热]（选股推荐）"
+        },
+        {
+          "name": "真视通",
+          "code": "002771",
+          "match_reason": "直接提及[真视通]（选股推荐）"
+        },
+        {
+          "name": "好当家",
+          "code": "600467",
+          "match_reason": "直接提及[好当家]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
       "time": "2026-12-01 17:24",
       "type": "archive",
       "title": "连续涨停后！这家公司将被ST！涉嫌财务虚假",
@@ -95,6 +186,25 @@
           "name": "科蓝软件",
           "code": "300663",
           "match_reason": "直接提及[科蓝软件]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-01 12:19",
+      "type": "archive",
+      "title": "【午报】创业板指震荡回落跌超2%，房地产板块逆势走强，MLCC概念表现活跃",
+      "content": "①今日早盘市场震荡调整，创业板指跌超2%。市场热点快速轮动，房地产板块逆势走强，合成生物、MLCC概念于盘中活跃；\n②个股层面，早盘涨停数量为54家，连板股数量为21家，证通电子5连板.",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2549198",
+      "stocks": [
+        {
+          "name": "证通电子",
+          "code": "002197",
+          "match_reason": "直接提及[证通电子]（选股推荐）"
         }
       ],
       "verification": {
@@ -245,7 +355,15 @@
     "605507": "2026-12-01 17:47",
     "300381": "2026-12-01 17:47",
     "300563": "2026-12-01 17:47",
-    "300239": "2026-12-01 17:47"
+    "300239": "2026-12-01 17:47",
+    "600150": "2026-12-02 12:35",
+    "002439": "2026-12-02 12:35",
+    "002261": "2026-12-02 12:35",
+    "000823": "2026-12-02 12:35",
+    "000530": "2026-12-02 12:35",
+    "002771": "2026-12-02 12:35",
+    "600467": "2026-12-02 12:35",
+    "002197": "2026-12-02 12:35"
   },
   "watchlist": [
     {
@@ -254,7 +372,7 @@
       "keywords": "直接提及[科蓝软件]（选股推荐）",
       "reason": "新闻提及 | 5次",
       "source": "event",
-      "selected_at": "2026-12-01 20:05",
+      "selected_at": "2026-12-02 12:35",
       "first_seen": "2026-12-01 17:47",
       "is_new": false
     },
@@ -264,9 +382,89 @@
       "keywords": "直接提及[全筑股份]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-01 20:05",
+      "selected_at": "2026-12-02 12:35",
       "first_seen": "2026-12-01 17:47",
       "is_new": false
+    },
+    {
+      "name": "中国船舶",
+      "code": "600150",
+      "keywords": "直接提及[中国船舶]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-02 12:35",
+      "first_seen": "2026-12-02 12:35",
+      "is_new": true
+    },
+    {
+      "name": "启明星辰",
+      "code": "002439",
+      "keywords": "直接提及[启明星辰]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-02 12:35",
+      "first_seen": "2026-12-02 12:35",
+      "is_new": true
+    },
+    {
+      "name": "拓维信息",
+      "code": "002261",
+      "keywords": "直接提及[拓维信息]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-02 12:35",
+      "first_seen": "2026-12-02 12:35",
+      "is_new": true
+    },
+    {
+      "name": "超声电子",
+      "code": "000823",
+      "keywords": "直接提及[超声电子]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-02 12:35",
+      "first_seen": "2026-12-02 12:35",
+      "is_new": true
+    },
+    {
+      "name": "冰山冷热",
+      "code": "000530",
+      "keywords": "直接提及[冰山冷热]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-02 12:35",
+      "first_seen": "2026-12-02 12:35",
+      "is_new": true
+    },
+    {
+      "name": "真视通",
+      "code": "002771",
+      "keywords": "直接提及[真视通]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-02 12:35",
+      "first_seen": "2026-12-02 12:35",
+      "is_new": true
+    },
+    {
+      "name": "好当家",
+      "code": "600467",
+      "keywords": "直接提及[好当家]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-02 12:35",
+      "first_seen": "2026-12-02 12:35",
+      "is_new": true
+    },
+    {
+      "name": "证通电子",
+      "code": "002197",
+      "keywords": "直接提及[证通电子]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-02 12:35",
+      "first_seen": "2026-12-02 12:35",
+      "is_new": true
     },
     {
       "name": "中信证券",
@@ -274,7 +472,7 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-01 20:05",
+      "selected_at": "2026-12-02 12:35",
       "first_seen": "2026-12-01 17:47",
       "is_new": false
     },
@@ -284,7 +482,7 @@
       "keywords": "直接提及[华泰证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-01 20:05",
+      "selected_at": "2026-12-02 12:35",
       "first_seen": "2026-12-01 17:47",
       "is_new": false
     },
@@ -294,7 +492,7 @@
       "keywords": "直接提及[天圣制药]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-01 20:05",
+      "selected_at": "2026-12-02 12:35",
       "first_seen": "2026-12-01 17:47",
       "is_new": false
     },
@@ -304,7 +502,7 @@
       "keywords": "直接提及[华胜天成]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-01 20:05",
+      "selected_at": "2026-12-02 12:35",
       "first_seen": "2026-12-01 17:47",
       "is_new": false
     },
@@ -314,87 +512,7 @@
       "keywords": "直接提及[卡莱特]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-01 20:05",
-      "first_seen": "2026-12-01 17:47",
-      "is_new": false
-    },
-    {
-      "name": "珠免集团",
-      "code": "600185",
-      "keywords": "放量 · 回踩",
-      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"9.7\">量比9.7</span> | <span class=\"turnover-val\">换手率0.00%</span>",
-      "source": "菠菜",
-      "selected_at": "2026-12-01 20:05",
-      "first_seen": "2026-12-01 17:47",
-      "is_new": false
-    },
-    {
-      "name": "赛升药业",
-      "code": "300485",
-      "keywords": "菠菜",
-      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"2.5\">量比2.5</span> | <span class=\"turnover-val\">换手率0.00%</span>",
-      "source": "菠菜",
-      "selected_at": "2026-12-01 20:05",
-      "first_seen": "2026-12-01 17:47",
-      "is_new": false
-    },
-    {
-      "name": "青海春天",
-      "code": "600381",
-      "keywords": "放量",
-      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"3.3\">量比3.3</span> | <span class=\"turnover-val\">换手率0.00%</span>",
-      "source": "菠菜",
-      "selected_at": "2026-12-01 20:05",
-      "first_seen": "2026-12-01 17:47",
-      "is_new": false
-    },
-    {
-      "name": "云鼎科技",
-      "code": "000409",
-      "keywords": "放量 · 回踩",
-      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"3.6\">量比3.6</span> | <span class=\"turnover-val\">换手率0.00%</span>",
-      "source": "菠菜",
-      "selected_at": "2026-12-01 20:05",
-      "first_seen": "2026-12-01 17:47",
-      "is_new": false
-    },
-    {
-      "name": "国邦医药",
-      "code": "605507",
-      "keywords": "菠菜",
-      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"2.1\">量比2.1</span> | <span class=\"turnover-val\">换手率0.00%</span>",
-      "source": "菠菜",
-      "selected_at": "2026-12-01 20:05",
-      "first_seen": "2026-12-01 17:47",
-      "is_new": false
-    },
-    {
-      "name": "溢多利",
-      "code": "300381",
-      "keywords": "菠菜",
-      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"2.7\">量比2.7</span> | <span class=\"turnover-val\">换手率0.00%</span>",
-      "source": "菠菜",
-      "selected_at": "2026-12-01 20:05",
-      "first_seen": "2026-12-01 17:47",
-      "is_new": false
-    },
-    {
-      "name": "神宇股份",
-      "code": "300563",
-      "keywords": "菠菜",
-      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"1.8\">量比1.8</span> | <span class=\"turnover-val\">换手率0.00%</span>",
-      "source": "菠菜",
-      "selected_at": "2026-12-01 20:05",
-      "first_seen": "2026-12-01 17:47",
-      "is_new": false
-    },
-    {
-      "name": "东宝生物",
-      "code": "300239",
-      "keywords": "回踩",
-      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"2.7\">量比2.7</span> | <span class=\"turnover-val\">换手率0.00%</span>",
-      "source": "菠菜",
-      "selected_at": "2026-12-01 20:05",
+      "selected_at": "2026-12-02 12:35",
       "first_seen": "2026-12-01 17:47",
       "is_new": false
     }
