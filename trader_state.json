@@ -10,7 +10,7 @@
     "strongbuy": 0.25,
     "daily_picks": 0.2
    },
-   "cash": 46055.19077499997,
+   "cash": 46977.47927499997,
    "positions": [
     {
      "code": "000890",
@@ -107,7 +107,7 @@
      "name": "郑州煤电",
      "qty": 3800,
      "avg": 4.089,
-     "last": 4.22,
+     "last": 4.31,
      "strategy": "strong",
      "open_date": "2026-11-24"
     },
@@ -116,7 +116,7 @@
      "name": "上海亚虹",
      "qty": 100,
      "avg": 19.394,
-     "last": 19.48,
+     "last": 19.46,
      "strategy": "strong",
      "open_date": "2026-11-24"
     },
@@ -125,25 +125,16 @@
      "name": "南山控股",
      "qty": 100,
      "avg": 1.834,
-     "last": 1.82,
+     "last": 1.83,
      "strategy": "strong",
      "open_date": "2026-11-24"
-    },
-    {
-     "code": "301575",
-     "name": "艾芬达",
-     "qty": 200,
-     "avg": 34.498,
-     "last": 34.33,
-     "strategy": "strongbuy",
-     "open_date": "2026-11-25"
     },
     {
      "code": "000965",
      "name": "天保基建",
      "qty": 100,
      "avg": 2.606,
-     "last": 2.69,
+     "last": 2.7,
      "strategy": "strong",
      "open_date": "2026-11-27"
     },
@@ -161,7 +152,7 @@
      "name": "光大嘉宝",
      "qty": 100,
      "avg": 1.844,
-     "last": 1.84,
+     "last": 1.86,
      "strategy": "strong",
      "open_date": "2026-12-01"
     },
@@ -170,7 +161,7 @@
      "name": "克来机电",
      "qty": 100,
      "avg": 23.683,
-     "last": 23.63,
+     "last": 24.58,
      "strategy": "strongbuy",
      "open_date": "2026-12-01"
     },
@@ -179,12 +170,21 @@
      "name": "赤天化",
      "qty": 100,
      "avg": 3.608,
-     "last": 3.6,
+     "last": 3.68,
      "strategy": "strongbuy",
      "open_date": "2026-12-01"
+    },
+    {
+     "code": "688845",
+     "name": "N傲拓",
+     "qty": 100,
+     "avg": 70.158,
+     "last": 70.0,
+     "strategy": "strongbuy",
+     "open_date": "2026-12-02"
     }
    ],
-   "realized": 18191.898749999993
+   "realized": 19230.340749999996
   },
   {
    "id": "cloud-sat-B",
@@ -227,7 +227,7 @@
      "name": "郑州煤电",
      "qty": 1700,
      "avg": 4.089,
-     "last": 4.22,
+     "last": 4.31,
      "strategy": "strong",
      "open_date": "2026-11-24"
     },
@@ -236,7 +236,7 @@
      "name": "华联控股",
      "qty": 100,
      "avg": 3.087,
-     "last": 3.21,
+     "last": 3.23,
      "strategy": "strong",
      "open_date": "2026-11-26"
     },
@@ -245,7 +245,7 @@
      "name": "天保基建",
      "qty": 300,
      "avg": 2.606,
-     "last": 2.69,
+     "last": 2.7,
      "strategy": "strong",
      "open_date": "2026-11-27"
     },
@@ -254,7 +254,7 @@
      "name": "克来机电",
      "qty": 200,
      "avg": 23.683,
-     "last": 23.63,
+     "last": 24.58,
      "strategy": "strongbuy",
      "open_date": "2026-12-01"
     },
@@ -263,7 +263,7 @@
      "name": "汇洲智能",
      "qty": 300,
      "avg": 4.36,
-     "last": 4.35,
+     "last": 4.6,
      "strategy": "strongbuy",
      "open_date": "2026-12-01"
     }
@@ -439,31 +439,13 @@
   {
    "ts": "2026-12-01 04:27",
    "equity": 172697.52
+  },
+  {
+   "ts": "2026-12-02 12:51",
+   "equity": 174623.81
   }
  ],
  "trades": [
-  {
-   "date": "2026-09-29",
-   "ts": "2026-09-29 22:11",
-   "code": "000665",
-   "name": "湖北广电",
-   "side": "BUY",
-   "qty": 100,
-   "price": 4.188,
-   "reason": "strong 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-09-29",
-   "ts": "2026-09-29 22:11",
-   "code": "000560",
-   "name": "我爱我家",
-   "side": "BUY",
-   "qty": 200,
-   "price": 3.768,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-main-A"
-  },
   {
    "date": "2026-09-29",
    "ts": "2026-09-29 22:11",
@@ -3741,7 +3723,29 @@
    "price": 4.359,
    "reason": "strongbuy 信号买入",
    "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-02",
+   "ts": "2026-12-02 12:51",
+   "code": "301575",
+   "name": "艾芬达",
+   "side": "SELL",
+   "qty": 200,
+   "price": 39.72,
+   "reason": "止盈 +15.4%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-02",
+   "ts": "2026-12-02 12:51",
+   "code": "688845",
+   "name": "N傲拓",
+   "side": "BUY",
+   "qty": 100,
+   "price": 70.14,
+   "reason": "strongbuy 信号买入",
+   "account": "cloud-main-A"
   }
  ],
- "last_run_date": "2026-12-01"
+ "last_run_date": "2026-12-02"
 }
