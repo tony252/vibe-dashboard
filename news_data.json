@@ -1,19 +1,188 @@
 {
-  "update_time": "2026-12-02 14:48:29",
-  "total": 256,
+  "update_time": "2026-12-02 15:03:56",
+  "total": 251,
   "source_stats": {
-    "新浪财经": 43,
+    "新浪财经": 37,
+    "网易财经": 84,
     "同花顺": 100,
-    "网易财经": 83,
     "财联社": 30
   },
-  "hot_count": 10,
-  "important_count": 55,
+  "hot_count": 8,
+  "important_count": 59,
   "items": [
+    {
+      "id": "sinacomos:nkatmfn9618325",
+      "time_str": "",
+      "time": 1796194983000,
+      "title": "澳元兑美元回升乏力，两大央行政策预期分化压制上行空间",
+      "text": "文章来源：汇通财经 亚市盘中，受澳大利亚国内GDP数据不及预期拖累，澳元兑美元一度下探至0.6600附近，随后汇率小幅收回跌幅，但买盘跟进力度偏弱，目前交投于0.6632附近...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/money/forex/hbfx/2026-12-02/doc-inkatmfn9618325.shtml",
+      "sub_source": "市场资讯",
+      "importance": "important"
+    },
+    {
+      "id": "sinacomos:nkatrph9316350",
+      "time_str": "",
+      "time": 1796194967000,
+      "title": "【猪周期】能繁母猪3602万头、单季去化4.7%为近年最大：拐点为何还要等2027年",
+      "text": "12月2日，畜牧养殖板块小幅回调。据Wind数据，截至12月2日14时42分，中证畜牧跌0.39%。畜牧养殖ETF招商（516670）成分股中，安迪苏、巨星农牧、京基智农、新希望...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-02/doc-inkatrph9316350.shtml",
+      "sub_source": "新浪基金",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkatrpa6851547",
+      "time_str": "",
+      "time": 1796194949000,
+      "title": "收评|国内期货主力合约涨多跌少，低硫燃料油（LU）涨超5%",
+      "text": "2026年12月2日，国内期货主力合约涨多跌少，低硫燃料油（LU）涨超5%，SC原油涨近5%，集运欧线、液化石油气（LPG）、沪锡涨超4%，氢氧化锂涨近4%，沥青、对二甲苯...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-02/doc-inkatrpa6851547.shtml",
+      "sub_source": "市场资讯",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkatrpk9510701",
+      "time_str": "",
+      "time": 1796194904000,
+      "title": "【看点】国产算力＋信创＋网安三线叠加：软件ETF招商(159899)盘中爆揽3600万！",
+      "text": "12月2日，软件板块大幅走强。据Wind数据，截至12月2日13时58分，软件指数涨4.06%。软件ETF招商（159899）盘中放量拉升，净流入约3600万元。",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-02/doc-inkatrpk9510701.shtml",
+      "sub_source": "新浪基金",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkatrph9314603",
+      "time_str": "",
+      "time": 1796194886000,
+      "title": "Anthropic推出Apple Watch版Claude应用",
+      "text": "Anthropic今日将Claude扩展至Apple Watch平台，使Claude用户能够直接通过智能手表提问。 Apple Watch版Claude采用语音输入方式，用户可以开启新的语音对话...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatrph9314603.shtml",
+      "sub_source": "环球市场播报",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkatrpf2536283",
+      "time_str": "",
+      "time": 1796194752000,
+      "title": "太空数据中心：SpaceX计划每年向太空发射价值190亿美元的芯片",
+      "text": " 随着SpaceX着手建设实现其目标所需的供应链和基础设施，该公司计划发射多达100万颗轨道数据中心卫星的蓝图正逐渐清晰。",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatrpf2536283.shtml",
+      "sub_source": "环球市场播报",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkatmfe6946472",
+      "time_str": "",
+      "time": 1796194738000,
+      "title": "美加政策预期相互拉扯，美元兑加元反弹受阻",
+      "text": "文章来源：汇通财经 周三亚盘 USD/CAD 几乎持平运行在 1.4270，盘面呈现明显的多空博弈格局。美元指数强势冲高刷新 21 个月高点至 104.78，但加元并未被动跟随走弱...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/money/forex/whxwsd/2026-12-02/doc-inkatmfe6946472.shtml",
+      "sub_source": "市场资讯",
+      "importance": "important"
+    },
+    {
+      "id": "sinacomos:nkatrph9309499",
+      "time_str": "",
+      "time": 1796194647000,
+      "title": "年内密集“补血”超160亿：信托业增资潮里的资本账本",
+      "text": "来源：每日财报 2026年走到年末，信托业在转型换挡升级中稳步前行。6月1日，信托业务“三分类”新规三年过渡期正式结束，行业彻底告别融资类和通道类的旧模式...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/money/bank/bank_hydt/2026-12-02/doc-inkatrph9309499.shtml",
+      "sub_source": "市场资讯",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkatrpa6846386",
+      "time_str": "",
+      "time": 1796194518000,
+      "title": "亚马逊推出最新开源模型Ergo",
+      "text": "亚马逊推出的新AI模型将使其能够与其他开源模型展开竞争，后者在寻求降低AI模型使用成本的企业中颇受欢迎。 亚马逊在拉斯维加斯举行的亚马逊云科技（AWS）年度re：Invent大...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatrpa6846386.shtml",
+      "sub_source": "环球市场播报",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkatrpk9505955",
+      "time_str": "",
+      "time": 1796194470000,
+      "title": "埃克森美孚公布2027年经营目标：日产量500万桶油当量，计划回购200亿美元股票",
+      "text": "12月2日，埃克森美孚公布2027年产量及资本支出指引，预计上游油气日产量将达到约500万桶油当量，其中二叠纪盆地产量将达到每日200万桶油当量。",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatrpk9505955.shtml",
+      "sub_source": "环球市场播报",
+      "importance": "important"
+    },
+    {
+      "id": "sinacomos:nkatmfe6969474",
+      "time_str": "",
+      "time": 1796194444000,
+      "title": "Meta正在开发名为“IRL”的新社交应用",
+      "text": " Meta正在开发一款名为IRL的新应用，旨在帮助用户发现本地活动。该应用目前已在苹果App Store上架，但要到2027年4月27日才会正式推出。",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatmfe6969474.shtml",
+      "sub_source": "环球市场播报",
+      "importance": "important"
+    },
+    {
+      "id": "sinacomos:nkatrph9309098",
+      "time_str": "",
+      "time": 1796194402000,
+      "title": "巴菲特辞世，回望他留给市场的重磅遗产：押注日本五大商社，精准预测日本股市反弹",
+      "text": " 巴菲特留下的诸多投资遗产之一，是他对日本五大综合商社的标志性投资。这些投资为日本股市在经历“失去的几十年”后迎来历史性上涨奠定了基础。",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatrph9309098.shtml",
+      "sub_source": "环球市场播报",
+      "importance": ""
+    },
+    {
+      "id": "sinacomos:nkatmfi2657786",
+      "time_str": "",
+      "time": 1796194401000,
+      "title": "“我会无比想念他”：盖茨、戴蒙领衔各界悼念沃伦・巴菲特",
+      "text": "美国商界巨头与领袖周二纷纷悼念沃伦・巴菲特的辞世，缅怀这位一代传奇投资人对全球企业界带来的深远影响。 铺天盖地的悼词，既彰显了巴菲特作为资本主义守护者的地位...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatmfi2657786.shtml",
+      "sub_source": "环球市场播报",
+      "importance": ""
+    },
     {
       "id": "sinacomos:nkatmfi2659038",
       "time_str": "",
-      "time": 1796193996000,
+      "time": 1796194391000,
       "title": "泰雷兹阿莱尼亚宇航公司与思科达成合作，联手部署太空算力",
       "text": "泰雷兹阿莱尼亚宇航公司（Thales Alenia Space）——法国泰雷兹集团（Thales）与意大利莱昂纳多集团（Leonardo）的合资企业——与美国思科公司（Cisco）达成合作...",
       "source": "新浪财经",
@@ -24,17 +193,56 @@
       "importance": ""
     },
     {
-      "id": "sinacomos:nkatmfn9615713",
+      "id": "sinacomos:nkatmfe6974253",
       "time_str": "",
-      "time": 1796193930000,
-      "title": "洪灏发文总结巴菲特的人生忠告",
-      "text": "为热爱工作：想象你不缺钱，还愿不愿意每天早起做这件事？他叫“跳着踢踏舞去上班”。 和优秀的人同行：你最亲近的几个人，往往决定你的眼界和水平。",
+      "time": 1796194379000,
+      "title": "马斯克收购星链移动业务所需频谱的计划遭乌克兰裔美国人反对",
+      "text": " 由于对埃隆·马斯克处理乌克兰星链网络连接问题的方式感到不满，乌克兰裔美国人正在反对SpaceX为扩大美国业务而收购频谱的计划。",
       "source": "新浪财经",
       "category": "fast",
       "stock": "",
-      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-02/doc-inkatmfn9615713.shtml",
-      "sub_source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatmfe6974253.shtml",
+      "sub_source": "环球市场播报",
       "importance": ""
+    },
+    {
+      "id": "sinacomos:nkatmfe6974474",
+      "time_str": "",
+      "time": 1796194370000,
+      "title": "OpenAI拟大规模部署自研AI芯片，数据中心项目融资利率或接近20%",
+      "text": "12月2日，据知情人士透露，OpenAI正在与软银控股的能源及数据中心开发商SB Energy进行谈判，计划在其租用的数据中心内部署约300兆瓦算力容量的自研AI芯片Jalapeño。",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatmfe6974474.shtml",
+      "sub_source": "环球市场播报",
+      "importance": "important"
+    },
+    {
+      "id": "sinacomos:nkatrpf2531576",
+      "time_str": "",
+      "time": 1796194314000,
+      "title": "韩国11月CPI降至七个月低点，但核心通胀继续升温",
+      "text": " 12月2日，韩国公布的数据显示，11月消费者价格指数（CPI）同比上涨2.7%，创今年4月以来最低水平，低于市场预期的2.9%及前值2.8%；环比下降0.3%，降幅超过市场预期的0.2%。",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatrpf2531576.shtml",
+      "sub_source": "环球市场播报",
+      "importance": "important"
+    },
+    {
+      "id": "sinacomos:nkatmfk9417890",
+      "time_str": "",
+      "time": 1796194223000,
+      "title": "英伟达现身国会作证，美股反弹重新站上200日均线",
+      "text": "撰文：嘉盛集团资深分析师Fiona Cincotta 美国股市周二高开，在经历了艰难的11月后，以积极走势开启12月。不过，市场情绪仍较为谨慎：美国国债收益率突破5%...",
+      "source": "新浪财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatmfk9417890.shtml",
+      "sub_source": "市场资讯",
+      "importance": "important"
     },
     {
       "id": "sinacomos:nkatmfk9424135",
@@ -46,19 +254,6 @@
       "category": "fast",
       "stock": "",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatmfk9424135.shtml",
-      "sub_source": "环球市场播报",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkatmfi2657786",
-      "time_str": "",
-      "time": 1796193914000,
-      "title": "“我会无比想念他”：盖茨、戴蒙领衔各界悼念沃伦・巴菲特",
-      "text": "美国商界巨头与领袖周二纷纷悼念沃伦・巴菲特的辞世，缅怀这位一代传奇投资人对全球企业界带来的深远影响。 铺天盖地的悼词，既彰显了巴菲特作为资本主义守护者的地位...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatmfi2657786.shtml",
       "sub_source": "环球市场播报",
       "importance": ""
     },
@@ -115,17 +310,28 @@
       "importance": ""
     },
     {
-      "id": "sinacomos:nkatmfe6969474",
-      "time_str": "",
-      "time": 1796193748000,
-      "title": "Meta正在开发名为“IRL”的新社交应用",
-      "text": " Meta正在开发一款名为IRL的新应用，旨在帮助用户发现本地活动。该应用目前已在苹果App Store上架，但要到2027年4月27日才会正式推出。",
-      "source": "新浪财经",
+      "id": "1638943899383",
+      "time_str": "2026-12-02 14:39:10",
+      "time": 1796193550000,
+      "title": "雷克萨斯门店数降至250家，ES裸车价降至20万元上下",
+      "text": "雷克萨斯门店数降至250家，ES裸车价降至20万元上下",
+      "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatmfe6969474.shtml",
-      "sub_source": "环球市场播报",
-      "importance": "important"
+      "url": "https://www.163.com/dy/article/LD5C0PMA0519DDOA.html",
+      "importance": ""
+    },
+    {
+      "id": "1637820530531",
+      "time_str": "2026-12-02 14:39:08",
+      "time": 1796193548000,
+      "title": "26亿、四家险资：这笔智算基金如何组局",
+      "text": "26亿、四家险资：这笔智算基金如何组局",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD5C0JQJ0519DDOA.html",
+      "importance": ""
     },
     {
       "id": "sinacomos:nkatmfn9626436",
@@ -167,6 +373,18 @@
       "importance": "important"
     },
     {
+      "id": "1631051450093",
+      "time_str": "2026-12-02 14:36:43",
+      "time": 1796193403000,
+      "title": "全国最大村行集团抛出20亿募股计划后，9合1及7合1的子行增资近4亿",
+      "text": "全国最大村行集团抛出20亿募股计划后，9合1及7合1的子行增资近4亿",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD5B01UB0552FWS9.html",
+      "importance": ""
+    },
+    {
       "id": "sinacomos:nkatmfi2650174",
       "time_str": "",
       "time": 1796193369000,
@@ -206,19 +424,6 @@
       "importance": ""
     },
     {
-      "id": "sinacomos:nkatmfk9417890",
-      "time_str": "",
-      "time": 1796192658000,
-      "title": "英伟达现身国会作证，美股反弹重新站上200日均线",
-      "text": "撰文：嘉盛集团资深分析师Fiona Cincotta 美国股市周二高开，在经历了艰难的11月后，以积极走势开启12月。不过，市场情绪仍较为谨慎：美国国债收益率突破5%...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatmfk9417890.shtml",
-      "sub_source": "市场资讯",
-      "importance": "important"
-    },
-    {
       "id": "sinacomos:nkatmfi2637273",
       "time_str": "",
       "time": 1796192422000,
@@ -232,29 +437,15 @@
       "importance": "important"
     },
     {
-      "id": "sinacomos:nkatmfk9408022",
-      "time_str": "",
-      "time": 1796192230000,
-      "title": "再传换帅的魏牌走到第十年仍在重建",
-      "text": "界面新闻记者 | 刘泽然界面新闻编辑 | 周姝祺 成立十年的魏牌，又传出了管理层变动的消息。 12月1日，据新浪科技等媒体报道，魏牌CEO赵永坡疑似离职...",
-      "source": "新浪财经",
+      "id": "1637984431898",
+      "time_str": "2026-12-02 14:15:18",
+      "time": 1796192118000,
+      "title": "巴菲特科技股投资往事：“不想玩这种别人有优势的游戏”，曾短暂持仓台积电",
+      "text": "巴菲特科技股投资往事：“不想玩这种别人有优势的游戏”，曾短暂持仓台积电",
+      "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatmfk9408022.shtml",
-      "sub_source": "界面",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkatmfe6949711",
-      "time_str": "",
-      "time": 1796192170000,
-      "title": "巴菲特留下的食品投资之道：寻找品牌的护城河",
-      "text": "界面新闻记者 | 李烨界面新闻编辑 | 许悦 当地时间12月1日，沃伦·巴菲特去世，享年96岁。 作为伯克希尔·哈撒韦公司的缔造者，巴菲特被中文世界称为“股神”...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatmfe6949711.shtml",
-      "sub_source": "界面",
+      "url": "https://www.163.com/dy/article/LD5AL9Q40519APGA.html",
       "importance": ""
     },
     {
@@ -271,18 +462,6 @@
       "importance": ""
     },
     {
-      "id": "ths682451417",
-      "time_str": "2026/12/02 14:14",
-      "time": 1796192040000,
-      "title": "携程：将继续有选择性地进行AI投资",
-      "text": "携程CEO孙洁在今日财报业绩会上表示，携程在AI上的投资专注于应用开发、使现有大模型适配旅游特定应用场景以及支持性技术基础设施，这使得尽管算力和技术成本有所增加，但投资依然保持聚焦且可控。“我们相信AI能够增强携程的长期增长潜力和运营...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261202/c682451417.shtml",
-      "importance": ""
-    },
-    {
       "id": "sinacomos:nkatmfe6951150",
       "time_str": "",
       "time": 1796191994000,
@@ -296,92 +475,16 @@
       "importance": ""
     },
     {
-      "id": "ths682451409",
-      "time_str": "2026/12/02 14:13",
-      "time": 1796191980000,
-      "title": "中微半导成立津芯科技公司 含集成电路芯片业务",
-      "text": "企查查APP显示，近日，中微津芯（天津）科技有限公司成立，经营范围包含：集成电路设计；软件开发；电子产品销售；集成电路芯片设计及服务；集成电路芯片及产品销售等。企查查股权穿透显示，该公司由中微半导全资持股。(人民财讯)",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "688380",
-      "url": "http://news.10jqka.com.cn/20261202/c682451409.shtml",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkatmfk9407717",
-      "time_str": "",
-      "time": 1796191887000,
-      "title": "国元证券年内屡收罚单，投行、经纪、反洗钱均被点名，合规防线为何频频亮灯？",
-      "text": "界面新闻记者 | 孙艺真 国元证券（000728.SZ）年内屡收监管罚单，合规问题正从单一业务条线向多个管理环节延伸。 近日，安徽证监局披露对国元证券采取出具警示函措施的决定...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatmfk9407717.shtml",
-      "sub_source": "界面",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkatmfe6943709",
-      "time_str": "",
-      "time": 1796191846000,
-      "title": "国货香水闻献高歌猛进，二股东却“掀桌”了",
-      "text": "界面新闻记者 | 周芳颖界面新闻编辑 | 楼婍沁 成立五年多来，国产高端香水品牌DOCUMENTS闻献获得了多轮融资，陆续开出数十家门店，去年底又推出了独立熏香子品牌...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatmfe6943709.shtml",
-      "sub_source": "界面",
-      "importance": ""
-    },
-    {
-      "id": "ths682451306",
-      "time_str": "2026/12/02 14:10",
-      "time": 1796191800000,
-      "title": "钢铁行业对标挖潜工作交流会在上海召开",
-      "text": "据中国冶金报，12月1日，钢铁行业对标挖潜工作交流会在上海召开，旨在总结2025年—2026年行业对标挖潜工作经验，探索人工智能赋能钢铁企业降本创效的新思路、新方法，助力钢铁企业改善经营、应对挑战。会上，来自中国宝武、鞍钢、河钢、首钢、沙...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261202/c682451306.shtml",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkatmfe6942006",
-      "time_str": "",
-      "time": 1796191721000,
-      "title": "R2级个人养老金理财也亏钱，风险评级的BUG如何解？",
-      "text": "理财公司投研能力、信披规范正面临新的“拷问”。 “我买的可是R2，又不是股票基金。”“没想到R1居然也能亏！”近期，理财净值大面积回撤...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkatmfe6942006.shtml",
-      "sub_source": "第一财经",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkatmfe6943651",
-      "time_str": "",
-      "time": 1796191670000,
-      "title": "短剧开启新一轮整顿，低成本、批量剧模式走不通了",
-      "text": "界面新闻记者 | 佘晓晨界面新闻编辑 | 文姝琪 微短剧行业的监管力度还在加大。 12月1日，国家广播电视总局召开微短剧专项治理推进会，部署八个方面重点治理举措...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatmfe6943651.shtml",
-      "sub_source": "界面",
-      "importance": ""
-    },
-    {
-      "id": "1637810068362",
-      "time_str": "2026-12-02 14:05:57",
-      "time": 1796191557000,
-      "title": "助力十万企业家迈向伟大企业，心本教育品牌正式发布",
-      "text": "助力十万企业家迈向伟大企业，心本教育品牌正式发布",
+      "id": "1631889143588",
+      "time_str": "2026-12-02 14:07:15",
+      "time": 1796191635000,
+      "title": "突破1000万 ！上海年入境游客量创历史纪录，韩国客源规模第一",
+      "text": "突破1000万 ！上海年入境游客量创历史纪录，韩国客源规模第一",
       "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://www.163.com/dy/article/LD58VFMR051982PD.html",
-      "importance": ""
+      "url": "https://www.163.com/dy/article/LD5A6KHR0519APGA.html",
+      "importance": "important"
     },
     {
       "id": "sinacomos:nkatmfi2628646",
@@ -397,16 +500,15 @@
       "importance": ""
     },
     {
-      "id": "sinacomos:nkatmfk9404187",
-      "time_str": "",
-      "time": 1796191462000,
-      "title": "A股再现“肉签”，中一签浮盈超4万元",
-      "text": "财闻 12月2日，傲拓科技登陆上交所科创板。该股大幅高开，盘中一度涨超440%，截至发稿时，该股涨幅收窄至333.44%，现报78.8元，成交额超15亿元。",
-      "source": "新浪财经",
+      "id": "163147732273",
+      "time_str": "2026-12-02 14:03:41",
+      "time": 1796191421000,
+      "title": "DeepSeek的AGI野心不止于大模型",
+      "text": "DeepSeek的AGI野心不止于大模型",
+      "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://finance.sina.com.cn/stock/newstock/zxdt/2026-12-02/doc-inkatmfk9404187.shtml",
-      "sub_source": "市场资讯",
+      "url": "https://www.163.com/dy/article/LD4RJASP051980A4.html",
       "importance": ""
     },
     {
@@ -460,19 +562,6 @@
       "importance": "hot"
     },
     {
-      "id": "sinacomos:nkatmfn9600506",
-      "time_str": "",
-      "time": 1796190893000,
-      "title": "读懂当下经济变局，和讯财经2026年会开放报名",
-      "text": "来源：和讯 2026年全球经济在撕裂与失衡中寻找新锚点，地缘政治冲突多点并发，贸易保护主义加速升温，主要经济体货币政策深度分化，人工智能产业高速扩张...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/hy/hyjz/2026-12-02/doc-inkatmfn9600506.shtml",
-      "sub_source": "市场资讯",
-      "importance": "important"
-    },
-    {
       "id": "ths682450860",
       "time_str": "2026/12/02 13:51",
       "time": 1796190660000,
@@ -523,32 +612,6 @@
       "importance": ""
     },
     {
-      "id": "sinacomos:nkatmfk9395731",
-      "time_str": "",
-      "time": 1796190533000,
-      "title": "中原建业于12月2日上午起短暂停牌 待刊发内幕消息",
-      "text": " 中原建业（09982）发布公告，本公司股份已于2026年12月2日上午9时17分起于香港联合交易所有限公司短暂停止买卖，以待刊发内幕消息公告。",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-02/doc-inkatmfk9395731.shtml",
-      "sub_source": "新浪港股",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkatmfi2618740",
-      "time_str": "",
-      "time": 1796190483000,
-      "title": "中信里昂：裕元集团维持“跑赢大市”评级 目标价15港元",
-      "text": "中信里昂发布研报称，维持裕元集团（00551）“跑赢大市”评级及目标价15港元。 报告引述，11月25日至26日在裕元CFO、投资者关系团队及当地管理层的陪同下...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-02/doc-inkatmfi2618740.shtml",
-      "sub_source": "新浪港股",
-      "importance": ""
-    },
-    {
       "id": "ths682450790",
       "time_str": "2026/12/02 13:48",
       "time": 1796190480000,
@@ -559,19 +622,6 @@
       "stock": "",
       "url": "http://stock.10jqka.com.cn/20261202/c682450790.shtml",
       "importance": "important"
-    },
-    {
-      "id": "sinacomos:nkatmfi2618135",
-      "time_str": "",
-      "time": 1796190433000,
-      "title": "瑞银：下调2026年末金价目标至4250美元 料目前水平对长期买家仍具吸引力",
-      "text": "瑞银发布研报称，将2026年末金价目标从4500美元进一步下调至4250美元，2027年全年均价预测从4800美元下调至4600美元，2027年末目标维持5000美元不变...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-02/doc-inkatmfi2618135.shtml",
-      "sub_source": "新浪港股",
-      "importance": ""
     },
     {
       "id": "ths682450751",
@@ -598,18 +648,6 @@
       "importance": ""
     },
     {
-      "id": "ths682450732",
-      "time_str": "2026/12/02 13:46",
-      "time": 1796190360000,
-      "title": "大商所液化石油气（LPG）主力合约大涨5%",
-      "text": "大商所液化石油气（LPG）主力合约大涨5%，报5908元/吨。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://goodsfu.10jqka.com.cn/20261202/c682450732.shtml",
-      "importance": "important"
-    },
-    {
       "id": "ths682450742",
       "time_str": "2026/12/02 13:46",
       "time": 1796190360000,
@@ -619,6 +657,18 @@
       "category": "fast",
       "stock": "",
       "url": "http://stock.10jqka.com.cn/20261202/c682450742.shtml",
+      "importance": "important"
+    },
+    {
+      "id": "ths682450732",
+      "time_str": "2026/12/02 13:46",
+      "time": 1796190360000,
+      "title": "大商所液化石油气（LPG）主力合约大涨5%",
+      "text": "大商所液化石油气（LPG）主力合约大涨5%，报5908元/吨。",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://goodsfu.10jqka.com.cn/20261202/c682450732.shtml",
       "importance": "important"
     },
     {
@@ -646,18 +696,6 @@
       "importance": ""
     },
     {
-      "id": "163679845413",
-      "time_str": "2026-12-02 13:40:30",
-      "time": 1796190030000,
-      "title": "巴菲特1500亿遗产，三个子女怎么捐？",
-      "text": "巴菲特1500亿遗产，三个子女怎么捐？",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LD58LV5805198NMR.html",
-      "importance": ""
-    },
-    {
       "id": "ths682450593",
       "time_str": "2026/12/02 13:40",
       "time": 1796190000000,
@@ -670,7 +708,7 @@
       "importance": ""
     },
     {
-      "id": "1631017895985",
+      "id": "1639605957397",
       "time_str": "2026-12-02 13:39:28",
       "time": 1796189968000,
       "title": "黄仁勋12小时听证会：承认与Alice Huang多次性行为",
@@ -691,18 +729,6 @@
       "category": "fast",
       "stock": "",
       "url": "http://stock.10jqka.com.cn/20261202/c682450559.shtml",
-      "importance": ""
-    },
-    {
-      "id": "1637042075919",
-      "time_str": "2026-12-02 13:35:02",
-      "time": 1796189702000,
-      "title": "短剧也要“换剧本”！“霸总”“重生”“甜宠”将大幅减少",
-      "text": "短剧也要“换剧本”！“霸总”“重生”“甜宠”将大幅减少",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LD56UDEP0519848A.html",
       "importance": ""
     },
     {
@@ -742,6 +768,18 @@
       "importance": "important"
     },
     {
+      "id": "1635796572223",
+      "time_str": "2026-12-02 13:30:12",
+      "time": 1796189412000,
+      "title": "英伟达联手SpaceX推出新型太空算力平台，马斯克发声",
+      "text": "英伟达联手SpaceX推出新型太空算力平台，马斯克发声",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD5834890514BQ68.html",
+      "importance": "hot"
+    },
+    {
       "id": "ths682450320",
       "time_str": "2026/12/02 13:30",
       "time": 1796189400000,
@@ -763,22 +801,22 @@
       "category": "fast",
       "stock": "",
       "url": "http://stock.10jqka.com.cn/20261202/c682450259.shtml",
-      "importance": "hot"
+      "importance": "important"
     },
     {
-      "id": "1638579400170",
-      "time_str": "2026-12-02 13:27:09",
-      "time": 1796189229000,
-      "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
-      "text": "李强同主要国际经济组织负责人举行“1+10”对话会",
+      "id": "163421566362",
+      "time_str": "2026-12-02 13:24:49",
+      "time": 1796189089000,
+      "title": "黄仁勋公布5页开场陈述：坚决否认泄密；支持开源模型；再次就婚外情道歉，继续努力工作",
+      "text": "黄仁勋公布5页开场陈述：坚决否认泄密；支持开源模型；再次就婚外情道歉，继续努力工作",
       "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://www.163.com/dy/article/LD57TH1505346RC6.html",
-      "importance": "hot"
+      "url": "https://www.163.com/dy/article/LD57P8KH05199NPP.html",
+      "importance": ""
     },
     {
-      "id": "1634113611213",
+      "id": "1636353809297",
       "time_str": "2026-12-02 13:22:04",
       "time": 1796188924000,
       "title": "三星电子DX部门拟裁员约1万人 昔日\"摇钱树\"连续亏损",
@@ -790,52 +828,27 @@
       "importance": ""
     },
     {
-      "id": "163101531723",
-      "time_str": "2026-12-02 13:22:04",
-      "time": 1796188924000,
-      "title": "巴菲特逝世！收割玉米的大儿子接掌伯克希尔董事会",
-      "text": "巴菲特逝世！收割玉米的大儿子接掌伯克希尔董事会",
+      "id": "1632769627559",
+      "time_str": "2026-12-02 13:16:04",
+      "time": 1796188564000,
+      "title": "黄金理财产品光环褪去，部分产品净值跌破1元",
+      "text": "黄金理财产品光环褪去，部分产品净值跌破1元",
       "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://www.163.com/dy/article/LD57K7LG0514D3UH.html",
+      "url": "https://www.163.com/dy/article/LD5797OJ0519CD0B.html",
       "importance": ""
     },
     {
-      "id": "1634013467254",
-      "time_str": "2026-12-02 13:20:02",
-      "time": 1796188802000,
-      "title": "50元和20万元存银行利率一样 大额存单高息标签褪色",
-      "text": "50元和20万元存银行利率一样 大额存单高息标签褪色",
+      "id": "1639264584346",
+      "time_str": "2026-12-02 13:13:29",
+      "time": 1796188409000,
+      "title": "只来过中国4次，投资比亚迪赚了约40倍，巴菲特曾说中国好公司不多",
+      "text": "只来过中国4次，投资比亚迪赚了约40倍，巴菲特曾说中国好公司不多",
       "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://www.163.com/dy/article/LD57GG9J05199NPP.html",
-      "importance": "important"
-    },
-    {
-      "id": "1634562295912",
-      "time_str": "2026-12-02 13:19:25",
-      "time": 1796188765000,
-      "title": "张雪：一线员工年终奖大约2个月工资",
-      "text": "张雪：一线员工年终奖大约2个月工资",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LD57FBR60519DDQ2.html",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkatmfi2598700",
-      "time_str": "",
-      "time": 1796188727000,
-      "title": "舒默保住领导权，民主党却要变天？承诺推行经济民粹主义，党内分歧难解",
-      "text": "文章来源：金十数据 美国参议院民主党领袖查克·舒默（Chuck Schumer）成功抵挡党内挑战，继续掌握民主党团的领导权，但这场罕见的权力争夺也凸显出民主党内部要求改变政治...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/money/forex/whxwsd/2026-12-02/doc-inkatmfi2598700.shtml",
-      "sub_source": "市场资讯",
+      "url": "https://www.163.com/dy/article/LD56C1V00519TG73.html",
       "importance": ""
     },
     {
@@ -863,7 +876,7 @@
       "importance": ""
     },
     {
-      "id": "1636917909138",
+      "id": "1636668246188",
       "time_str": "2026-12-02 13:09:14",
       "time": 1796188154000,
       "title": "黄仁勋否认英伟达对美国国家安全构成威胁，特朗普再次力挺黄仁勋",
@@ -875,7 +888,7 @@
       "importance": ""
     },
     {
-      "id": "1633061286030",
+      "id": "163501597110",
       "time_str": "2026-12-02 13:06:02",
       "time": 1796187962000,
       "title": "12名师范生入职三个月被通知“不能聘用”进展：贵州安顺已成立多部门联合调查组调查",
@@ -899,18 +912,6 @@
       "importance": ""
     },
     {
-      "id": "ths682449722",
-      "time_str": "2026/12/02 13:04",
-      "time": 1796187840000,
-      "title": "电子布12月涨价落地，薄布涨幅远超厚布，产业链上市公司回应",
-      "text": "12月2日，有市场消息称，电子布12月涨价落地。厚布和薄布价差持续扩大。依据市场消息，7628厚布12月每米涨1元至1.5元，以11月约14.6元/米的基准价测算，涨幅基本延续前期水平；2116薄布及1080、1078等更薄规格上调幅度加大，12月每米涨价2.5元至...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261202/c682449722.shtml",
-      "importance": ""
-    },
-    {
       "id": "ths682449736",
       "time_str": "2026/12/02 13:04",
       "time": 1796187840000,
@@ -923,6 +924,18 @@
       "importance": "important"
     },
     {
+      "id": "ths682449722",
+      "time_str": "2026/12/02 13:04",
+      "time": 1796187840000,
+      "title": "电子布12月涨价落地，薄布涨幅远超厚布，产业链上市公司回应",
+      "text": "12月2日，有市场消息称，电子布12月涨价落地。厚布和薄布价差持续扩大。依据市场消息，7628厚布12月每米涨1元至1.5元，以11月约14.6元/米的基准价测算，涨幅基本延续前期水平；2116薄布及1080、1078等更薄规格上调幅度加大，12月每米涨价2.5元至...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261202/c682449722.shtml",
+      "importance": ""
+    },
+    {
       "id": "ths682449712",
       "time_str": "2026/12/02 13:03",
       "time": 1796187780000,
@@ -932,6 +945,30 @@
       "category": "fast",
       "stock": "688801",
       "url": "http://stock.10jqka.com.cn/20261202/c682449712.shtml",
+      "importance": ""
+    },
+    {
+      "id": "1631860121693",
+      "time_str": "2026-12-02 13:01:04",
+      "time": 1796187664000,
+      "title": "复盘巴菲特与中国的缘分：两大交易成就经典，价投理念跨洋传响",
+      "text": "复盘巴菲特与中国的缘分：两大交易成就经典，价投理念跨洋传响",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD56DOTD05198CJN.html",
+      "importance": ""
+    },
+    {
+      "id": "163354781295",
+      "time_str": "2026-12-02 12:57:36",
+      "time": 1796187456000,
+      "title": "公司的硅光平台是否已向华为昇腾等供货？粤芯半导体回应",
+      "text": "公司的硅光平台是否已向华为昇腾等供货？粤芯半导体回应",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD567D920550WHYR.html",
       "importance": ""
     },
     {
@@ -947,29 +984,15 @@
       "importance": ""
     },
     {
-      "id": "sinacomos:nkatmfe6902217",
-      "time_str": "",
-      "time": 1796186578000,
-      "title": "巩俐与优酷达成深度合作：首次出演剧集并担任创意总监",
-      "text": "新浪科技讯 12月2日午间消息，优酷官宣携手巩俐共同打造其首部剧集作品，巩俐为领衔主演并担任创意总监。据介绍，该剧讲述一个关于母子情感关系的故事...",
-      "source": "新浪财经",
+      "id": "16355560118",
+      "time_str": "2026-12-02 12:41:24",
+      "time": 1796186484000,
+      "title": "“股神”巴菲特谢幕：二度投资港股、三次访华、四位中国门徒",
+      "text": "“股神”巴菲特谢幕：二度投资港股、三次访华、四位中国门徒",
+      "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://finance.sina.com.cn/china/gncj/2026-12-02/doc-inkatmfe6902217.shtml",
-      "sub_source": "新浪科技",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkatexq9689355",
-      "time_str": "",
-      "time": 1796186374000,
-      "title": "“股神”落幕 回顾巴菲特十大经典投资语录",
-      "text": "北京时间12月2日早间消息，伯克希尔哈撒韦公司公告，传奇投资者、前首席执行官沃伦·巴菲特已于96岁高龄去世。 一图回顾巴菲特的十大经典投资语录。",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatexq9689355.shtml",
-      "sub_source": "环球市场播报",
+      "url": "https://www.163.com/dy/article/LD54DSR10519875F.html",
       "importance": ""
     },
     {
@@ -985,92 +1008,27 @@
       "importance": ""
     },
     {
-      "id": "sinacomos:nkatexq9690620",
-      "time_str": "",
-      "time": 1796186135000,
-      "title": "元点科技全球首发Matrix OS 1.0",
-      "text": "新浪科技讯 12月2日中午消息，元点科技在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会，全球首发面向物理AI的操作系统级平台Matrix OS 1.0...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/china/gncj/2026-12-02/doc-inkatexq9690620.shtml",
-      "sub_source": "新浪科技",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkatexq9691248",
-      "time_str": "",
-      "time": 1796186118000,
-      "title": "富瑞：康方生物维持“买入”评级 目标价226港元",
-      "text": "富瑞发布研报称，康方生物（09926）依沃西联合化疗对比帕博利珠联合化疗，用于一线治疗鳞状NSCLC的全球三期H3研究数据显示，无进展生存期（PFS）改善达统计学显著和临床获...",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-02/doc-inkatexq9691248.shtml",
-      "sub_source": "新浪港股",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkatexh7031176",
-      "time_str": "",
-      "time": 1796186097000,
-      "title": "富瑞：内地电讯商维持高股息回报 列中国通信服务为行业首选",
-      "text": "富瑞发布研报称，将中国通信服务（00552）评级由“持有”上调至“买入”，看好其派息承诺提高，列为首选股，目标价由4.24港元升至4.3港元。",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-02/doc-inkatexh7031176.shtml",
-      "sub_source": "新浪港股",
-      "importance": ""
-    },
-    {
-      "id": "sinacomos:nkatexh7029538",
-      "time_str": "",
-      "time": 1796185980000,
-      "title": "豆瓣回应实名传闻：实名制要求没有变化，原则上仅需手机号认证",
-      "text": " 新浪科技讯 12月2日午间消息，今日，有市场消息传出，豆瓣将新增后台实名，一证最多捆绑3个账号。其后，“曝豆瓣要实名了”等话题登上热搜。",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/china/gncj/2026-12-02/doc-inkatexh7029538.shtml",
-      "sub_source": "新浪科技",
-      "importance": ""
-    },
-    {
-      "id": "1634538444324",
-      "time_str": "2026-12-02 12:32:14",
-      "time": 1796185934000,
-      "title": "张楠退场，字节“换血”抗焦虑",
-      "text": "张楠退场，字节“换血”抗焦虑",
+      "id": "1632391847885",
+      "time_str": "2026-12-02 12:26:07",
+      "time": 1796185567000,
+      "title": "巴菲特走了，他的中国学生们怎么样了",
+      "text": "巴菲特走了，他的中国学生们怎么样了",
       "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://www.163.com/dy/article/LD53I7I405399DAP.html",
+      "url": "https://www.163.com/dy/article/LD53IOS905199O51.html",
       "importance": ""
     },
     {
-      "id": "sinacomos:nkatexn9472847",
-      "time_str": "",
-      "time": 1796185822000,
-      "title": "小红书：将打击利用点点进行GEO违规营销",
-      "text": "新浪科技讯 12月2日午间消息，今日，小红书薯管家发布关于打击利用点点进行GEO违规营销的公告。 小红书表示，“平台致力于让用户通过点点获取真实、可信的信息。",
-      "source": "新浪财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://finance.sina.com.cn/china/gncj/2026-12-02/doc-inkatexn9472847.shtml",
-      "sub_source": "新浪科技",
-      "importance": ""
-    },
-    {
-      "id": "1636560293627",
-      "time_str": "2026-12-02 12:23:14",
-      "time": 1796185394000,
-      "title": "半年合并90家农信机构后，甘肃省内最大、千亿农商行也准备并入了",
-      "text": "半年合并90家农信机构后，甘肃省内最大、千亿农商行也准备并入了",
+      "id": "1639052071908",
+      "time_str": "2026-12-02 12:24:58",
+      "time": 1796185498000,
+      "title": "最火行业，即将大洗牌",
+      "text": "最火行业，即将大洗牌",
       "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://www.163.com/dy/article/LD53ODIE0552FWS9.html",
+      "url": "https://www.163.com/dy/article/LD543MH10519DH2H.html",
       "importance": ""
     },
     {
@@ -1134,6 +1092,18 @@
       "importance": ""
     },
     {
+      "id": "1633382445174",
+      "time_str": "2026-12-02 12:12:39",
+      "time": 1796184759000,
+      "title": "巴菲特与中国商人的二十年：段永平带黄峥赴宴，“重仓”王传福赚了超30倍",
+      "text": "巴菲特与中国商人的二十年：段永平带黄峥赴宴，“重仓”王传福赚了超30倍",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD53KC3D0519APGA.html",
+      "importance": ""
+    },
+    {
       "id": "ths682447634",
       "time_str": "2026/12/02 12:12",
       "time": 1796184720000,
@@ -1167,6 +1137,18 @@
       "category": "fast",
       "stock": "",
       "url": "http://stock.10jqka.com.cn/20261202/c682447512.shtml",
+      "importance": ""
+    },
+    {
+      "id": "1636014078768",
+      "time_str": "2026-12-02 12:06:10",
+      "time": 1796184370000,
+      "title": "巴菲特离世｜25岁因为想退休，踏上了股神之路",
+      "text": "巴菲特离世｜25岁因为想退休，踏上了股神之路",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD51TV4F05399MBQ.html",
       "importance": ""
     },
     {
@@ -1206,7 +1188,19 @@
       "importance": ""
     },
     {
-      "id": "1636707925225",
+      "id": "1637787948955",
+      "time_str": "2026-12-02 11:52:45",
+      "time": 1796183565000,
+      "title": "美联储“明年底开启降息”？有交易员下重注",
+      "text": "美联储“明年底开启降息”？有交易员下重注",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD52GLB005198NMR.html",
+      "importance": "important"
+    },
+    {
+      "id": "1637698530880",
       "time_str": "2026-12-02 11:51:01",
       "time": 1796183461000,
       "title": "巴菲特错过所有超级大牛市，把60年熬成了孤本",
@@ -1242,7 +1236,7 @@
       "importance": ""
     },
     {
-      "id": "1634645965852",
+      "id": "1639553440022",
       "time_str": "2026-12-02 11:47:04",
       "time": 1796183224000,
       "title": "巴菲特1575亿美元仅留0.5%给子女！44年财富增长630倍，千亿资产做慈善",
@@ -1278,7 +1272,7 @@
       "importance": ""
     },
     {
-      "id": "1638920719788",
+      "id": "1639664052648",
       "time_str": "2026-12-02 11:40:05",
       "time": 1796182805000,
       "title": "华为领衔、各家跟进，从折叠屏到阔直板，手机行业开启“SUV时刻”？",
@@ -1287,6 +1281,18 @@
       "category": "fast",
       "stock": "",
       "url": "https://www.163.com/dy/article/LD4UTKL1051189U0.html",
+      "importance": ""
+    },
+    {
+      "id": "1631375252712",
+      "time_str": "2026-12-02 11:39:23",
+      "time": 1796182763000,
+      "title": "傲拓科技登陆科创板，为工业控制中枢植入中国“芯”",
+      "text": "傲拓科技登陆科创板，为工业控制中枢植入中国“芯”",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD51NKNU0519APGA.html",
       "importance": ""
     },
     {
@@ -1326,7 +1332,7 @@
       "importance": ""
     },
     {
-      "id": "1639211830685",
+      "id": "1639831444776",
       "time_str": "2026-12-02 11:34:30",
       "time": 1796182470000,
       "title": "沪指半日涨0.25% 华为算力概念爆发",
@@ -1374,18 +1380,6 @@
       "importance": ""
     },
     {
-      "id": "ths682445363",
-      "time_str": "2026/12/02 11:30",
-      "time": 1796182200000,
-      "title": "ETF午评：计算机ETF领涨5.40%，港股通汽车ETF领跌3.92%",
-      "text": "ETF午间收盘涨跌不一，计算机ETF（159586）领涨5.40%，云计算50ETF（560660）涨5.39%，大数据ETF（516000）涨5.35%，港股通汽车ETF（520680）领跌3.92%，港股通汽车ETF（520780）跌3.88%，港股通汽车ETF（159323）跌3.82%。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://news.10jqka.com.cn/20261202/c682445363.shtml",
-      "importance": ""
-    },
-    {
       "id": "ths682445368",
       "time_str": "2026/12/02 11:30",
       "time": 1796182200000,
@@ -1396,6 +1390,18 @@
       "stock": "",
       "url": "http://stock.10jqka.com.cn/20261202/c682445368.shtml",
       "importance": "hot"
+    },
+    {
+      "id": "ths682445363",
+      "time_str": "2026/12/02 11:30",
+      "time": 1796182200000,
+      "title": "ETF午评：计算机ETF领涨5.40%，港股通汽车ETF领跌3.92%",
+      "text": "ETF午间收盘涨跌不一，计算机ETF（159586）领涨5.40%，云计算50ETF（560660）涨5.39%，大数据ETF（516000）涨5.35%，港股通汽车ETF（520680）领跌3.92%，港股通汽车ETF（520780）跌3.88%，港股通汽车ETF（159323）跌3.82%。",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://news.10jqka.com.cn/20261202/c682445363.shtml",
+      "importance": ""
     },
     {
       "id": "ths682445230",
@@ -1422,18 +1428,6 @@
       "importance": "important"
     },
     {
-      "id": "ths682444502",
-      "time_str": "2026/12/02 11:15",
-      "time": 1796181300000,
-      "title": "郑州：开展氢能技术装备攻关 试点期内开展不低于5项技术...",
-      "text": "郑州市工信局就《郑州市氢能综合应用试点实施方案（征求意见稿）》公开征求意见。征求意见稿指出，开展氢能技术装备攻关，围绕商用车、液氢、加氢装备等关键领域实施技术攻关，试点期内开展不低于5项技术装备攻关项目，打造氢能技术装备产业集群...",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "",
-      "url": "http://stock.10jqka.com.cn/20261202/c682444502.shtml",
-      "importance": ""
-    },
-    {
       "id": "ths682444526",
       "time_str": "2026/12/02 11:15",
       "time": 1796181300000,
@@ -1443,6 +1437,18 @@
       "category": "fast",
       "stock": "688777",
       "url": "http://stock.10jqka.com.cn/20261202/c682444526.shtml",
+      "importance": ""
+    },
+    {
+      "id": "ths682444502",
+      "time_str": "2026/12/02 11:15",
+      "time": 1796181300000,
+      "title": "郑州：开展氢能技术装备攻关 试点期内开展不低于5项技术...",
+      "text": "郑州市工信局就《郑州市氢能综合应用试点实施方案（征求意见稿）》公开征求意见。征求意见稿指出，开展氢能技术装备攻关，围绕商用车、液氢、加氢装备等关键领域实施技术攻关，试点期内开展不低于5项技术装备攻关项目，打造氢能技术装备产业集群...",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "",
+      "url": "http://stock.10jqka.com.cn/20261202/c682444502.shtml",
       "importance": ""
     },
     {
@@ -1494,7 +1500,7 @@
       "importance": ""
     },
     {
-      "id": "1633120859254",
+      "id": "1637173858301",
       "time_str": "2026-12-02 11:08:28",
       "time": 1796180908000,
       "title": "满屏涨停，金钱在这个行业沸腾！",
@@ -1554,6 +1560,18 @@
       "importance": ""
     },
     {
+      "id": "1632495380498",
+      "time_str": "2026-12-02 11:01:38",
+      "time": 1796180498000,
+      "title": "黄仁勋恢复CEO后首次国会问询！回应芯片管制观点，CFO称下财年营收有望涨75%",
+      "text": "黄仁勋恢复CEO后首次国会问询！回应芯片管制观点，CFO称下财年营收有望涨75%",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD4VB7A50530IU8N.html",
+      "importance": ""
+    },
+    {
       "id": "cls2550424",
       "time_str": "",
       "time": 1796180403000,
@@ -1563,7 +1581,7 @@
       "category": "fast",
       "stock": "",
       "url": "https://www.cls.cn/detail/2550424",
-      "importance": "hot"
+      "importance": ""
     },
     {
       "id": "ths682443830",
@@ -1576,6 +1594,18 @@
       "stock": "000759",
       "url": "http://stock.10jqka.com.cn/20261202/c682443830.shtml",
       "importance": "important"
+    },
+    {
+      "id": "1633253165202",
+      "time_str": "2026-12-02 10:55:12",
+      "time": 1796180112000,
+      "title": "特斯拉拟收购德国EMAG：全球机器人行业面临大洗牌",
+      "text": "特斯拉拟收购德国EMAG：全球机器人行业面临大洗牌",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD4TTH640539IZSR.html",
+      "importance": ""
     },
     {
       "id": "ths682443527",
@@ -1611,30 +1641,6 @@
       "category": "fast",
       "stock": "600858",
       "url": "http://stock.10jqka.com.cn/20261202/c682443375.shtml",
-      "importance": ""
-    },
-    {
-      "id": "1632072594984",
-      "time_str": "2026-12-02 10:44:41",
-      "time": 1796179481000,
-      "title": "散户VS量化：内卷的A股，普通人的交易优势在哪里？",
-      "text": "散户VS量化：内卷的A股，普通人的交易优势在哪里？",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LD4UK06D0534A4SC.html",
-      "importance": "hot"
-    },
-    {
-      "id": "1637015940678",
-      "time_str": "2026-12-02 10:42:17",
-      "time": 1796179337000,
-      "title": "新势力11月销量：零跑破11万，理想反弹，鸿蒙止跌",
-      "text": "新势力11月销量：零跑破11万，理想反弹，鸿蒙止跌",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LD4TRQ1Q05564B6E.html",
       "importance": ""
     },
     {
@@ -1734,6 +1740,18 @@
       "importance": ""
     },
     {
+      "id": "1636882502425",
+      "time_str": "2026-12-02 10:26:58",
+      "time": 1796178418000,
+      "title": "DeepSeek揭秘！昇腾单卡推理收入或为B200的1/3",
+      "text": "DeepSeek揭秘！昇腾单卡推理收入或为B200的1/3",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD4TJJ3005199NPP.html",
+      "importance": ""
+    },
+    {
       "id": "cls2550381",
       "time_str": "",
       "time": 1796178405000,
@@ -1746,7 +1764,7 @@
       "importance": ""
     },
     {
-      "id": "1635146545031",
+      "id": "1637017762286",
       "time_str": "2026-12-02 10:25:08",
       "time": 1796178308000,
       "title": "张瑜：资产荒新解，股与债思辨",
@@ -1758,7 +1776,7 @@
       "importance": ""
     },
     {
-      "id": "1637012768256",
+      "id": "1635780755311",
       "time_str": "2026-12-02 10:24:33",
       "time": 1796178273000,
       "title": "李湛：国常会资本市场影响解读——传递政策支持常态化、制度化信号，助力修复风险偏好",
@@ -1767,30 +1785,6 @@
       "category": "fast",
       "stock": "",
       "url": "https://www.163.com/dy/article/LD4TEPEO0519IGF7.html",
-      "importance": "important"
-    },
-    {
-      "id": "1634296955119",
-      "time_str": "2026-12-02 10:24:33",
-      "time": 1796178273000,
-      "title": "赵伟：11月PMI修复的“掣肘”何在？",
-      "text": "赵伟：11月PMI修复的“掣肘”何在？",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LD4TEJJ30519IGF7.html",
-      "importance": "important"
-    },
-    {
-      "id": "1631515618508",
-      "time_str": "2026-12-02 10:24:02",
-      "time": 1796178242000,
-      "title": "熊园：再论当前A股反弹的持续性—兼评11月PMI小升",
-      "text": "熊园：再论当前A股反弹的持续性—兼评11月PMI小升",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LD4TDO8U0519IGF7.html",
       "importance": "important"
     },
     {
@@ -1818,7 +1812,7 @@
       "importance": "important"
     },
     {
-      "id": "1637921010491",
+      "id": "1631523617816",
       "time_str": "2026-12-02 10:23:57",
       "time": 1796178237000,
       "title": "邢自强：最新分享——国家队资金还有60%富余，短期走出漂亮的反弹行情可能性非常大",
@@ -1827,30 +1821,6 @@
       "category": "fast",
       "stock": "",
       "url": "https://www.163.com/dy/article/LD4TDIEG0519IGF7.html",
-      "importance": ""
-    },
-    {
-      "id": "1639598920973",
-      "time_str": "2026-12-02 10:23:36",
-      "time": 1796178216000,
-      "title": "屈宏斌：30万应收账款与“千元养老金”",
-      "text": "屈宏斌：30万应收账款与“千元养老金”",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LD4TD0M60519IGF7.html",
-      "importance": ""
-    },
-    {
-      "id": "1633549756863",
-      "time_str": "2026-12-02 10:22:41",
-      "time": 1796178161000,
-      "title": "以文化力量激活红色资源 华泰证券携手南京大学新闻传播学院共建 “户籍寻迹” 党史教育项目",
-      "text": "以文化力量激活红色资源 华泰证券携手南京大学新闻传播学院共建 “户籍寻迹” 党史教育项目",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LD4T9U9N0519DTSV.html",
       "importance": ""
     },
     {
@@ -1878,18 +1848,6 @@
       "importance": ""
     },
     {
-      "id": "ths682441404",
-      "time_str": "2026/12/02 10:14",
-      "time": 1796177640000,
-      "title": "休闲食品板块短线拉升，黑芝麻涨停",
-      "text": "休闲食品板块短线拉升，黑芝麻涨停，桂发祥、三只松鼠、青岛食品、良品铺子、好想你等跟涨。",
-      "source": "同花顺",
-      "category": "fast",
-      "stock": "000716",
-      "url": "http://stock.10jqka.com.cn/20261202/c682441404.shtml",
-      "importance": "important"
-    },
-    {
       "id": "ths682441428",
       "time_str": "2026/12/02 10:14",
       "time": 1796177640000,
@@ -1902,6 +1860,18 @@
       "importance": ""
     },
     {
+      "id": "ths682441404",
+      "time_str": "2026/12/02 10:14",
+      "time": 1796177640000,
+      "title": "休闲食品板块短线拉升，黑芝麻涨停",
+      "text": "休闲食品板块短线拉升，黑芝麻涨停，桂发祥、三只松鼠、青岛食品、良品铺子、好想你等跟涨。",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "000716",
+      "url": "http://stock.10jqka.com.cn/20261202/c682441404.shtml",
+      "importance": "important"
+    },
+    {
       "id": "ths682441302",
       "time_str": "2026/12/02 10:11",
       "time": 1796177460000,
@@ -1912,18 +1882,6 @@
       "stock": "",
       "url": "http://goodsfu.10jqka.com.cn/20261202/c682441302.shtml",
       "importance": "important"
-    },
-    {
-      "id": "1639596798418",
-      "time_str": "2026-12-02 10:09:32",
-      "time": 1796177372000,
-      "title": "湖南辖内沪农商村行改革二度上会，三地村并村后、下一步怎么走",
-      "text": "湖南辖内沪农商村行改革二度上会，三地村并村后、下一步怎么走",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LD4S0U8D0552FWS9.html",
-      "importance": ""
     },
     {
       "id": "ths682441146",
@@ -2034,27 +1992,15 @@
       "importance": "important"
     },
     {
-      "id": "1631969802964",
-      "time_str": "2026-12-02 09:58:11",
-      "time": 1796176691000,
-      "title": "一个人干翻15人剧组？AI正在重算汽车大片的“制作账”",
-      "text": "一个人干翻15人剧组？AI正在重算汽车大片的“制作账”",
+      "id": "1639321497170",
+      "time_str": "2026-12-02 09:58:16",
+      "time": 1796176696000,
+      "title": "第一创业迎“85后”总裁青美平措",
+      "text": "第一创业迎“85后”总裁青美平措",
       "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://www.163.com/dy/article/LD4R8RHO05564B6E.html",
-      "importance": ""
-    },
-    {
-      "id": "1635496624751",
-      "time_str": "2026-12-02 09:58:03",
-      "time": 1796176683000,
-      "title": "从芯片到终端的“通信长链” 通信主题指数的“技术覆盖面”",
-      "text": "从芯片到终端的“通信长链” 通信主题指数的“技术覆盖面”",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LD4RG12I05396IQY.html",
+      "url": "https://www.163.com/dy/article/LD4RTFKJ0519DDOA.html",
       "importance": ""
     },
     {
@@ -2082,7 +2028,7 @@
       "importance": "important"
     },
     {
-      "id": "1635524808115",
+      "id": "1634759891382",
       "time_str": "2026-12-02 09:56:16",
       "time": 1796176576000,
       "title": "小米，在爬“绝望坡”",
@@ -2118,7 +2064,7 @@
       "importance": ""
     },
     {
-      "id": "1637445074064",
+      "id": "1637475000859",
       "time_str": "2026-12-02 09:50:58",
       "time": 1796176258000,
       "title": "巴菲特的遗产：善良、不装、不躲",
@@ -2127,6 +2073,18 @@
       "category": "fast",
       "stock": "",
       "url": "https://www.163.com/money/article/LD4RHM0E00259SHK.html",
+      "importance": ""
+    },
+    {
+      "id": "1631176843407",
+      "time_str": "2026-12-02 09:50:02",
+      "time": 1796176202000,
+      "title": "白酒集体拉升，有人悄悄上桌",
+      "text": "白酒集体拉升，有人悄悄上桌",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD4QEJDR0519BQPG.html",
       "importance": ""
     },
     {
@@ -2152,6 +2110,18 @@
       "stock": "688503",
       "url": "http://stock.10jqka.com.cn/20261202/c682440127.shtml",
       "importance": "important"
+    },
+    {
+      "id": "163640350953",
+      "time_str": "2026-12-02 09:45:16",
+      "time": 1796175916000,
+      "title": "红杉中国“入局”，金粒门再获一笔融资",
+      "text": "红杉中国“入局”，金粒门再获一笔融资",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD4R6TO40519APGA.html",
+      "importance": ""
     },
     {
       "id": "ths682440083",
@@ -2202,27 +2172,39 @@
       "importance": ""
     },
     {
-      "id": "1635575759046",
-      "time_str": "2026-12-02 09:25:17",
-      "time": 1796174717000,
-      "title": "巴菲特去世，留下10大投资理念",
-      "text": "巴菲特去世，留下10大投资理念",
-      "source": "网易财经",
+      "id": "ths682439749",
+      "time_str": "2026/12/02 09:40",
+      "time": 1796175600000,
+      "title": "通信设备板块走高，通宇通讯涨停",
+      "text": "通信设备板块走高，通宇通讯涨停，东土科技涨超10%，海能达、国盾量子、朗威股份、光迅科技、天邑股份等跟涨。",
+      "source": "同花顺",
+      "category": "fast",
+      "stock": "300353",
+      "url": "http://stock.10jqka.com.cn/20261202/c682439749.shtml",
+      "importance": "important"
+    },
+    {
+      "id": "ths682439557",
+      "time_str": "2026/12/02 09:38",
+      "time": 1796175480000,
+      "title": "上汽通用五菱与宁德时代、时代电服签署全面换电战略合作协议",
+      "text": "12月1日，上汽通用五菱与宁德时代、时代电服签署全面换电战略合作协议。三方将围绕换电车型开发、换电网络建设、用户服务保障开展合作，共建百万辆级全民换电生态，为民生出行提供可复制的补能方案。在家用领域，华境品牌首款换电车型计划2027年...",
+      "source": "同花顺",
       "category": "fast",
       "stock": "",
-      "url": "https://www.163.com/dy/article/LD4PTA4T0519DH2H.html",
+      "url": "http://stock.10jqka.com.cn/20261202/c682439557.shtml",
       "importance": ""
     },
     {
-      "id": "1638798583112",
-      "time_str": "2026-12-02 09:20:25",
-      "time": 1796174425000,
-      "title": "打了两剂“强心针”",
-      "text": "打了两剂“强心针”",
-      "source": "网易财经",
+      "id": "ths682439568",
+      "time_str": "2026/12/02 09:38",
+      "time": 1796175480000,
+      "title": "科创50指数涨幅扩大至2%",
+      "text": "科创50指数涨幅扩大至2%，现报1399.36点。中科星图、国盾量子涨超6%，华丰科技、盛科通信、中科飞测跟涨。",
+      "source": "同花顺",
       "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LD4POBT10519DH2H.html",
+      "stock": "688629",
+      "url": "http://stock.10jqka.com.cn/20261202/c682439568.shtml",
       "importance": ""
     },
     {
@@ -2238,27 +2220,15 @@
       "importance": ""
     },
     {
-      "id": "1638123812587",
-      "time_str": "2026-12-02 09:06:11",
-      "time": 1796173571000,
-      "title": "溢价最高逼近40%，纳指科技ETF缘何被资金推高？",
-      "text": "溢价最高逼近40%，纳指科技ETF缘何被资金推高？",
+      "id": "163961742493",
+      "time_str": "2026-12-02 09:05:50",
+      "time": 1796173550000,
+      "title": "巴菲特留下的清单里，没有一家汽车制造商",
+      "text": "巴菲特留下的清单里，没有一家汽车制造商",
       "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://www.163.com/dy/article/LD4OUDP60519DTSV.html",
-      "importance": ""
-    },
-    {
-      "id": "1638851615197",
-      "time_str": "2026-12-02 09:00:40",
-      "time": 1796173240000,
-      "title": "沃伦·巴菲特投资史重要时刻回顾",
-      "text": "沃伦·巴菲特投资史重要时刻回顾",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LD4OLJ1M0519DDQ2.html",
+      "url": "https://www.163.com/dy/article/LD4OV1HD0519DDQ2.html",
       "importance": ""
     },
     {
@@ -2274,7 +2244,7 @@
       "importance": "important"
     },
     {
-      "id": "163697256327",
+      "id": "1635028690198",
       "time_str": "2026-12-02 08:41:05",
       "time": 1796172065000,
       "title": "中企出海驶入深水区，财资管理如何掌握主动权？",
@@ -2286,15 +2256,51 @@
       "importance": ""
     },
     {
-      "id": "1634174813259",
-      "time_str": "2026-12-02 08:24:54",
-      "time": 1796171094000,
-      "title": "巴菲特逝世享年96岁，伯克希尔完成制度化交接",
-      "text": "巴菲特逝世享年96岁，伯克希尔完成制度化交接",
+      "id": "163575744402",
+      "time_str": "2026-12-02 08:32:41",
+      "time": 1796171561000,
+      "title": "锅圈把“钱袋子”交给了29岁的“公主”",
+      "text": "锅圈把“钱袋子”交给了29岁的“公主”",
       "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://www.163.com/dy/article/LD4MEG120519848A.html",
+      "url": "https://www.163.com/dy/article/LD4N0R360519DTSV.html",
+      "importance": ""
+    },
+    {
+      "id": "1639758266498",
+      "time_str": "2026-12-02 08:30:55",
+      "time": 1796171455000,
+      "title": "海伦司，还得打硬仗",
+      "text": "海伦司，还得打硬仗",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD4MJJDA0519C95F.html",
+      "importance": ""
+    },
+    {
+      "id": "163351953848",
+      "time_str": "2026-12-02 08:24:19",
+      "time": 1796171059000,
+      "title": "一杯4块钱的柠檬水，盘活了一座县城",
+      "text": "一杯4块钱的柠檬水，盘活了一座县城",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD4MIGB705535KLV.html",
+      "importance": ""
+    },
+    {
+      "id": "1636258948775",
+      "time_str": "2026-12-02 08:18:31",
+      "time": 1796170711000,
+      "title": "百润股份终止10亿买桶，崃州威士忌放慢狂奔？",
+      "text": "百润股份终止10亿买桶，崃州威士忌放慢狂奔？",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD4LUFL60519C95F.html",
       "importance": ""
     },
     {
@@ -2319,7 +2325,7 @@
       "category": "fast",
       "stock": "",
       "url": "https://www.cls.cn/detail/2550210",
-      "importance": "important"
+      "importance": "hot"
     },
     {
       "id": "cls2550213",
@@ -2331,18 +2337,6 @@
       "category": "fast",
       "stock": "",
       "url": "https://www.cls.cn/detail/2550213",
-      "importance": ""
-    },
-    {
-      "id": "1636677301864",
-      "time_str": "2026-12-02 07:50:12",
-      "time": 1796169012000,
-      "title": "关键信号来了！机构强烈看好，接下来聚焦这些板块",
-      "text": "关键信号来了！机构强烈看好，接下来聚焦这些板块",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LD4KJRQH0519B7K0.html",
       "importance": ""
     },
     {
@@ -2358,7 +2352,19 @@
       "importance": "important"
     },
     {
-      "id": "1633218408582",
+      "id": "1638838163299",
+      "time_str": "2026-12-02 07:31:25",
+      "time": 1796167885000,
+      "title": "融资保证金比例降至80%，未来A股增量资金会来自哪里？",
+      "text": "融资保证金比例降至80%，未来A股增量资金会来自哪里？",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD4JC11C051983MB.html",
+      "importance": ""
+    },
+    {
+      "id": "1636720158740",
       "time_str": "2026-12-02 07:24:48",
       "time": 1796167488000,
       "title": "巴菲特逝世，享年96岁",
@@ -2367,18 +2373,6 @@
       "category": "fast",
       "stock": "",
       "url": "https://www.163.com/money/article/LD4J61B500258105.html",
-      "importance": ""
-    },
-    {
-      "id": "1636488689910",
-      "time_str": "2026-12-02 07:19:14",
-      "time": 1796167154000,
-      "title": "年内私募注销数量，已超千家",
-      "text": "年内私募注销数量，已超千家",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LD4IRBRA0519JFL1.html",
       "importance": ""
     },
     {
@@ -2394,31 +2388,7 @@
       "importance": "important"
     },
     {
-      "id": "1638742093688",
-      "time_str": "2026-12-02 06:36:43",
-      "time": 1796164603000,
-      "title": "特朗普：已无意与伊达成协议",
-      "text": "特朗普：已无意与伊达成协议",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LD4GE0NS053469LG.html",
-      "importance": ""
-    },
-    {
-      "id": "1638766704146",
-      "time_str": "2026-12-02 06:35:35",
-      "time": 1796164535000,
-      "title": "是时候重估中芯国际了",
-      "text": "是时候重估中芯国际了",
-      "source": "网易财经",
-      "category": "fast",
-      "stock": "",
-      "url": "https://www.163.com/dy/article/LD4GBTKD055624A8.html",
-      "importance": ""
-    },
-    {
-      "id": "1637347067522",
+      "id": "1637030485982",
       "time_str": "2026-12-02 02:38:42",
       "time": 1796150322000,
       "title": "乌克兰当废铁甩卖的加油机，被中国\"救活\"净赚4000万，这笔买卖双赢了",
@@ -2430,27 +2400,51 @@
       "importance": ""
     },
     {
-      "id": "1639813681017",
-      "time_str": "2026-12-02 02:34:21",
-      "time": 1796150061000,
-      "title": "交割完成！东方证券+上海证券，合二为一",
-      "text": "交割完成！东方证券+上海证券，合二为一",
+      "id": "1639377413741",
+      "time_str": "2026-12-02 00:05:36",
+      "time": 1796141136000,
+      "title": "Claude推迟训练，OpenAI劝别卷，AI巨头这出戏演给谁看？",
+      "text": "Claude推迟训练，OpenAI劝别卷，AI巨头这出戏演给谁看？",
       "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://www.163.com/dy/article/LD42HNT90519JFL1.html",
+      "url": "https://www.163.com/dy/article/LD3GP8AS051100B9.html",
       "importance": ""
     },
     {
-      "id": "1635119034454",
-      "time_str": "2026-12-02 01:38:10",
-      "time": 1796146690000,
-      "title": "大佬亲传！悟透了这个绝招，炒股想亏钱都难！",
-      "text": "大佬亲传！悟透了这个绝招，炒股想亏钱都难！",
+      "id": "1631555237690",
+      "time_str": "2026-12-01 23:15:09",
+      "time": 1796138109000,
+      "title": "操纵股价被罚后，\"智能按摩器龙头\"实控人新增183万股被冻结|司见",
+      "text": "操纵股价被罚后，\"智能按摩器龙头\"实控人新增183万股被冻结|司见",
       "source": "网易财经",
       "category": "fast",
       "stock": "",
-      "url": "https://www.163.com/dy/article/LD3VAPFJ0519B7K0.html",
+      "url": "https://www.163.com/money/article/LD3N5FMF00258105.html",
+      "importance": ""
+    },
+    {
+      "id": "1638371927739",
+      "time_str": "2026-12-01 22:40:08",
+      "time": 1796136008000,
+      "title": "坑VC套校友，90后美女老板栽了",
+      "text": "坑VC套校友，90后美女老板栽了",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD3JKPA405198V5T.html",
+      "importance": ""
+    },
+    {
+      "id": "1637098954353",
+      "time_str": "2026-12-01 21:57:24",
+      "time": 1796133444000,
+      "title": "客服的本质，从来不是“处理请求”，而是“交付信任”｜资本局评论",
+      "text": "客服的本质，从来不是“处理请求”，而是“交付信任”｜资本局评论",
+      "source": "网易财经",
+      "category": "fast",
+      "stock": "",
+      "url": "https://www.163.com/dy/article/LD3IMP1B0511U82T.html",
       "importance": ""
     }
   ]
