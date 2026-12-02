@@ -3,43 +3,43 @@
     "indices": [
       {
         "name": "上证指数",
-        "current": 3670.27,
-        "pct": 0.47
+        "current": 3668.91,
+        "pct": 0.43
       },
       {
         "name": "深证成指",
-        "current": 11069.01,
-        "pct": 0.61
+        "current": 11066.13,
+        "pct": 0.59
       },
       {
         "name": "创业板指",
-        "current": 2485.95,
-        "pct": 0.68
+        "current": 2484.86,
+        "pct": 0.64
       },
       {
         "name": "沪深300",
-        "current": 4079.43,
-        "pct": -0.07
+        "current": 4078.91,
+        "pct": -0.08
       },
       {
         "name": "科创50",
-        "current": 1401.16,
-        "pct": 2.15
+        "current": 1399.61,
+        "pct": 2.04
       },
       {
         "name": "上证50",
-        "current": 2842.39,
-        "pct": 0.02
+        "current": 2841.93,
+        "pct": 0.01
       },
       {
         "name": "中证500",
-        "current": 6578.29,
-        "pct": 1.26
+        "current": 6575.71,
+        "pct": 1.22
       },
       {
         "name": "中证1000",
-        "current": 6286.39,
-        "pct": 1.47
+        "current": 6282.08,
+        "pct": 1.4
       }
     ],
     "top_gainers": [
@@ -90,7 +90,7 @@
         "code": "002439",
         "price": 14.71,
         "change_pct": 10.02,
-        "turnover": 11.1
+        "turnover": 11.11
       },
       {
         "name": "先锋电子",
@@ -132,7 +132,7 @@
         "code": "002197",
         "price": 10.33,
         "change_pct": 10.01,
-        "turnover": 49.51
+        "turnover": 49.52
       },
       {
         "name": "恒铭达",
@@ -146,93 +146,93 @@
         "code": "002889",
         "price": 14.95,
         "change_pct": 10.01,
-        "turnover": 16.31
+        "turnover": 16.32
       }
     ],
     "sectors": [
       {
-        "name": "仪器仪表制造业",
-        "code": "ZC40",
-        "pct": 6.55,
-        "amount_yi": 199.4,
-        "net_inflow_yi": 0
+        "name": "横向通用软件",
+        "code": "BK1448",
+        "pct": 5.56,
+        "amount_yi": 160.7,
+        "net_inflow_yi": 11.6
       },
       {
-        "name": "食品制造业",
-        "code": "ZC14",
-        "pct": 6.07,
-        "amount_yi": 3.5,
-        "net_inflow_yi": 0
+        "name": "IT服务Ⅲ",
+        "code": "BK1444",
+        "pct": 4.88,
+        "amount_yi": 635.1,
+        "net_inflow_yi": 32.2
       },
       {
-        "name": "计算机电子设备业",
-        "code": "ZC39",
-        "pct": 2.66,
-        "amount_yi": 3679.5,
-        "net_inflow_yi": 0
+        "name": "IT服务Ⅱ",
+        "code": "BK1238",
+        "pct": 4.88,
+        "amount_yi": 635.1,
+        "net_inflow_yi": 32.2
       },
       {
-        "name": "皮革毛皮制鞋业",
-        "code": "ZC19",
-        "pct": 2.1,
-        "amount_yi": 6.8,
-        "net_inflow_yi": 0
+        "name": "涂料",
+        "code": "BK1469",
+        "pct": 4.66,
+        "amount_yi": 1.1,
+        "net_inflow_yi": -0.0
       },
       {
-        "name": "专用设备制造业",
-        "code": "ZC35",
-        "pct": 1.63,
-        "amount_yi": 5.7,
-        "net_inflow_yi": 0
+        "name": "通信应用增值服务",
+        "code": "BK1589",
+        "pct": 4.65,
+        "amount_yi": 65.8,
+        "net_inflow_yi": 4.8
       },
       {
-        "name": "金属制品业",
-        "code": "ZC33",
-        "pct": 1.5,
-        "amount_yi": 198.5,
-        "net_inflow_yi": 0
+        "name": "通信工程及服务",
+        "code": "BK1588",
+        "pct": 4.46,
+        "amount_yi": 57.0,
+        "net_inflow_yi": 0.2
       },
       {
-        "name": "酒饮料茶制造业",
-        "code": "ZC15",
-        "pct": 1.4,
-        "amount_yi": 185.7,
-        "net_inflow_yi": 0
+        "name": "集成电路封测",
+        "code": "BK1328",
+        "pct": 4.39,
+        "amount_yi": 201.8,
+        "net_inflow_yi": 5.1
       },
       {
-        "name": "印刷媒介复制业",
-        "code": "ZC23",
-        "pct": 1.26,
-        "amount_yi": 7.2,
-        "net_inflow_yi": 0
+        "name": "餐饮",
+        "code": "BK1559",
+        "pct": 4.39,
+        "amount_yi": 3.2,
+        "net_inflow_yi": 0.7
       },
       {
-        "name": "通用设备制造业",
-        "code": "ZC34",
-        "pct": 1.19,
-        "amount_yi": 472.7,
-        "net_inflow_yi": 0
+        "name": "印制电路板",
+        "code": "BK1340",
+        "pct": 4.21,
+        "amount_yi": 838.8,
+        "net_inflow_yi": 17.3
       },
       {
-        "name": "家具制造业",
-        "code": "ZC21",
-        "pct": 1.04,
-        "amount_yi": 22.8,
-        "net_inflow_yi": 0
+        "name": "计算机",
+        "code": "BK1207",
+        "pct": 4.17,
+        "amount_yi": 1457.3,
+        "net_inflow_yi": 51.2
       },
       {
-        "name": "造纸纸制品业",
-        "code": "ZC22",
-        "pct": 0.92,
-        "amount_yi": 68.9,
-        "net_inflow_yi": 0
+        "name": "超市",
+        "code": "BK1552",
+        "pct": 4.13,
+        "amount_yi": 26.9,
+        "net_inflow_yi": 2.7
       },
       {
-        "name": "农副食品加工业",
-        "code": "ZC13",
-        "pct": 0.66,
-        "amount_yi": 37.5,
-        "net_inflow_yi": 0
+        "name": "通信服务",
+        "code": "BK0736",
+        "pct": 4.12,
+        "amount_yi": 139.9,
+        "net_inflow_yi": 5.3
       }
     ],
     "us_stocks": [],
@@ -285,7 +285,7 @@
         "code": "002439",
         "price": 14.71,
         "change_pct": 10.02,
-        "turnover": 11.1
+        "turnover": 11.11
       },
       {
         "name": "先锋电子",
@@ -327,7 +327,7 @@
         "code": "002197",
         "price": 10.33,
         "change_pct": 10.01,
-        "turnover": 49.51
+        "turnover": 49.52
       },
       {
         "name": "恒铭达",
@@ -341,7 +341,7 @@
         "code": "002889",
         "price": 14.95,
         "change_pct": 10.01,
-        "turnover": 16.31
+        "turnover": 16.32
       }
     ],
     "yimeng_stocks": [
@@ -558,5 +558,5 @@
       }
     ]
   },
-  "timestamp": "2026-12-02T14:06:15"
+  "timestamp": "2026-12-02T14:06:45"
 }
