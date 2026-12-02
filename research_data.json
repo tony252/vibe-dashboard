@@ -1,48 +1,29 @@
 {
-  "date": "2026-12-01",
-  "updated_at": "2026-12-02 12:32:50",
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02 17:36:01",
   "stats": {
-    "processed": 18,
+    "processed": 7,
     "alerts": 0,
-    "filtered": 14
+    "filtered": 7
   },
   "events": [
     {
-      "time": "2026-12-02 11:52",
+      "time": "2026-12-02 08:42",
       "type": "archive",
-      "title": "中金：中国船舶租赁首予“跑赢行业”评级 目标价2.97港元",
-      "content": "中金发布研报称，预计中国船舶租赁（03877）2026/2027年EPS分别为0.33/0.36港币，2025-2027年CAGR为10.7%。公司当前交易于0.97x/0.91x 26e/27e P/B...",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-02/doc-inkatexh7001458.shtml",
+      "title": "券商晨会精华：关注交易型资金回补",
+      "content": "华泰证券认为，关注交易型资金回补；中信建投认为，政策底确立，情绪底部回升；中信证券认为，抬升的分红意愿，被低估的分红能力。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2550249",
       "stocks": [
         {
-          "name": "中国船舶",
-          "code": "600150",
-          "match_reason": "直接提及[中国船舶]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-02 11:07",
-      "type": "archive",
-      "title": "拓维信息、三六零走强！网安与华为链双驱动，软件板块上涨",
-      "content": "12月2日，软件ETF招商（159899）标的指数涨近3%，盘中成交额超4668万，盘中现溢价。从板块内部细分结构来看，网络安全概念涨近4%，启明星辰10cm涨停，深信服...",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-02/doc-inkatexn9407830.shtml",
-      "stocks": [
-        {
-          "name": "启明星辰",
-          "code": "002439",
-          "match_reason": "直接提及[启明星辰]（选股推荐）"
+          "name": "中信证券",
+          "code": "600030",
+          "match_reason": "直接提及[中信证券]（选股推荐）"
         },
         {
-          "name": "拓维信息",
-          "code": "002261",
-          "match_reason": "直接提及[拓维信息]（选股推荐）"
+          "name": "华泰证券",
+          "code": "601688",
+          "match_reason": "直接提及[华泰证券]（选股推荐）"
         }
       ],
       "verification": {
@@ -51,74 +32,17 @@
       }
     },
     {
-      "time": "2026-12-01 19:33",
+      "time": "2026-12-01 17:52",
       "type": "archive",
-      "title": "科蓝软件、豪尔赛收到行政处罚事先告知书 投资者可参与索赔",
-      "content": "2026年11月30日晚间，科蓝软件、豪尔赛分别发布：关于公司及相关当事人收到《行政处罚事先告知书》的公告和关于收到《行政处罚事先告知书》的公告。",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-01/doc-inkarsvy2966319.shtml",
+      "title": "最大城商行股价历史新高！市净率排名入围板块前五，当前板块估值什么水平？",
+      "content": "①今日，江苏银行股价创历史新高，近期获融资客连续加仓，市净率回升至0.9倍。\n②中证银行指数当前市净率已升至0.75倍，处于近十年63.47分位，股息率达4.49%。\n③当前，5只银行股市净率超0.9倍，分别为成都银行、宁波银行、农业银行、招商银行、江苏银行。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2549734",
       "stocks": [
         {
-          "name": "科蓝软件",
-          "code": "300663",
-          "match_reason": "直接提及[科蓝软件]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-01 19:32",
-      "type": "archive",
-      "title": "科蓝软件涉信批违法面临证监会的处罚，适格股民可索赔损失！",
-      "content": "2026年12月1日，北京科蓝软件系统股份有限公司发布《关于公司及相关当事人收到&lt;行政处罚事先告知书&gt;的公告》。因科蓝软件虚增虚减业绩...",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-01/doc-inkarsvy7414811.shtml",
-      "stocks": [
-        {
-          "name": "科蓝软件",
-          "code": "300663",
-          "match_reason": "直接提及[科蓝软件]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-01 19:17",
-      "type": "archive",
-      "title": "科蓝软件（300663）收到处罚事先告知书，索赔已提交法院立案",
-      "content": "2026年11月30日晚，科蓝软件（300663）公告收到证监会下发的《行政处罚事先告知书》，上海久诚律师事务所股票索赔律师许峰律师提示，该案目前已可发起索赔。",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-01/doc-inkarswc2936622.shtml",
-      "stocks": [
-        {
-          "name": "科蓝软件",
-          "code": "300663",
-          "match_reason": "直接提及[科蓝软件]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-01 19:16",
-      "type": "archive",
-      "title": "科蓝软件涉嫌信披违法违规收预罚单，受损股民可进行预登记索赔",
-      "content": "根据最新消息，北京科蓝软件系统股份有限公司（以下简称“科蓝软件”）涉嫌信披违法违规收到预罚单。上海市信本律师事务所赵敬国律师（执业证号：13101200410820485）提示...",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-01/doc-inkarswc2936031.shtml",
-      "stocks": [
-        {
-          "name": "科蓝软件",
-          "code": "300663",
-          "match_reason": "直接提及[科蓝软件]（选股推荐）"
+          "name": "农业银行",
+          "code": "601288",
+          "match_reason": "直接提及[农业银行]（选股推荐）"
         }
       ],
       "verification": {
@@ -138,6 +62,11 @@
           "name": "超声电子",
           "code": "000823",
           "match_reason": "直接提及[超声电子]（选股推荐）"
+        },
+        {
+          "name": "中国稀土",
+          "code": "000831",
+          "match_reason": "直接提及[中国稀土]（选股推荐）"
         }
       ],
       "verification": {
@@ -159,33 +88,24 @@
           "match_reason": "直接提及[冰山冷热]（选股推荐）"
         },
         {
+          "name": "好当家",
+          "code": "600467",
+          "match_reason": "直接提及[好当家]（选股推荐）"
+        },
+        {
           "name": "真视通",
           "code": "002771",
           "match_reason": "直接提及[真视通]（选股推荐）"
         },
         {
-          "name": "好当家",
-          "code": "600467",
-          "match_reason": "直接提及[好当家]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-01 17:24",
-      "type": "archive",
-      "title": "连续涨停后！这家公司将被ST！涉嫌财务虚假",
-      "content": "来源：IPO日报 11月30日晚间，科蓝软件（300663.SZ）发布公告称，公司收到北京证监局下发的《行政处罚事先告知书》。因2020年、2022年年报涉嫌财务造假...",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/stock/s/2026-12-01/doc-inkarnqf2975219.shtml",
-      "stocks": [
+          "name": "九阳股份",
+          "code": "002242",
+          "match_reason": "直接提及[九阳股份]（选股推荐）"
+        },
         {
-          "name": "科蓝软件",
-          "code": "300663",
-          "match_reason": "直接提及[科蓝软件]（选股推荐）"
+          "name": "中国稀土",
+          "code": "000831",
+          "match_reason": "直接提及[中国稀土]（选股推荐）"
         }
       ],
       "verification": {
@@ -254,54 +174,6 @@
         "memory": false,
         "source": true
       }
-    },
-    {
-      "time": "2026-11-30 12:23",
-      "type": "archive",
-      "title": "【午报】创业板指探底回升涨近3%，华为算力链持续走强，机器人概念股反复活跃",
-      "content": "①今日早盘延续反弹，创业板指探底回升涨近3%，科创50指数再度涨超4%，其中华为算力概念持续走强，机器人概念股反复活跃；\n②个股层面，早盘涨停数量为154家，封板率90%，连板股数量为104家，天圣制药、全筑股份5连板。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2547892",
-      "stocks": [
-        {
-          "name": "天圣制药",
-          "code": "002872",
-          "match_reason": "直接提及[天圣制药]（选股推荐）"
-        },
-        {
-          "name": "全筑股份",
-          "code": "603030",
-          "match_reason": "直接提及[全筑股份]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-11-30 08:23",
-      "type": "archive",
-      "title": "11月30日投资避雷针：华胜天成、卡莱特等国产算力概念股密集提示风险",
-      "content": "①崔东树发文称，1-10月汽车行业利润率3.2%、收入增1.9%、成本增3.2%、利润降26%；\n②华胜天成公告，截至2026年9月30日公司向华为的供货金额不足100万元；\n③机构预估2027年存储器产值增速放缓。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2547624",
-      "stocks": [
-        {
-          "name": "华胜天成",
-          "code": "600410",
-          "match_reason": "直接提及[华胜天成]（选股推荐）"
-        },
-        {
-          "name": "卡莱特",
-          "code": "301391",
-          "match_reason": "直接提及[卡莱特]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
     }
   ],
   "keywords": {
@@ -338,82 +210,64 @@
       "现金管理"
     ]
   },
-  "mode": "scan",
+  "mode": "report",
   "week": 49,
   "stock_meta": {
-    "603030": "2026-12-01 17:47",
-    "300663": "2026-12-01 17:47",
-    "600030": "2026-12-01 17:47",
-    "601688": "2026-12-01 17:47",
-    "002872": "2026-12-01 17:47",
-    "600410": "2026-12-01 17:47",
-    "301391": "2026-12-01 17:47",
-    "600185": "2026-12-01 17:47",
-    "300485": "2026-12-01 17:47",
-    "600381": "2026-12-01 17:47",
-    "000409": "2026-12-01 17:47",
-    "605507": "2026-12-01 17:47",
-    "300381": "2026-12-01 17:47",
-    "300563": "2026-12-01 17:47",
-    "300239": "2026-12-01 17:47",
-    "600150": "2026-12-02 12:35",
-    "002439": "2026-12-02 12:35",
-    "002261": "2026-12-02 12:35",
-    "000823": "2026-12-02 12:35",
-    "000530": "2026-12-02 12:35",
-    "002771": "2026-12-02 12:35",
-    "600467": "2026-12-02 12:35",
-    "002197": "2026-12-02 12:35"
+    "600030": "2026-12-02 17:36",
+    "601688": "2026-12-02 17:36",
+    "000831": "2026-12-02 17:36",
+    "601288": "2026-12-02 17:36",
+    "000823": "2026-12-02 17:36",
+    "000530": "2026-12-02 17:36",
+    "600467": "2026-12-02 17:36",
+    "002771": "2026-12-02 17:36",
+    "002242": "2026-12-02 17:36",
+    "002197": "2026-12-02 17:36",
+    "603030": "2026-12-02 17:36",
+    "002642": "2026-12-02 17:36",
+    "600980": "2026-12-02 17:36",
+    "603711": "2026-12-02 17:36",
+    "600505": "2026-12-02 17:36"
   },
   "watchlist": [
     {
-      "name": "科蓝软件",
-      "code": "300663",
-      "keywords": "直接提及[科蓝软件]（选股推荐）",
-      "reason": "新闻提及 | 5次",
-      "source": "event",
-      "selected_at": "2026-12-02 12:35",
-      "first_seen": "2026-12-01 17:47",
-      "is_new": false
-    },
-    {
-      "name": "全筑股份",
-      "code": "603030",
-      "keywords": "直接提及[全筑股份]（选股推荐）",
+      "name": "中信证券",
+      "code": "600030",
+      "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-02 12:35",
-      "first_seen": "2026-12-01 17:47",
-      "is_new": false
-    },
-    {
-      "name": "中国船舶",
-      "code": "600150",
-      "keywords": "直接提及[中国船舶]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-02 12:35",
-      "first_seen": "2026-12-02 12:35",
+      "selected_at": "2026-12-02 17:36",
+      "first_seen": "2026-12-02 17:36",
       "is_new": true
     },
     {
-      "name": "启明星辰",
-      "code": "002439",
-      "keywords": "直接提及[启明星辰]（选股推荐）",
-      "reason": "新闻提及 | 1次",
+      "name": "华泰证券",
+      "code": "601688",
+      "keywords": "直接提及[华泰证券]（选股推荐）",
+      "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-02 12:35",
-      "first_seen": "2026-12-02 12:35",
+      "selected_at": "2026-12-02 17:36",
+      "first_seen": "2026-12-02 17:36",
       "is_new": true
     },
     {
-      "name": "拓维信息",
-      "code": "002261",
-      "keywords": "直接提及[拓维信息]（选股推荐）",
+      "name": "中国稀土",
+      "code": "000831",
+      "keywords": "直接提及[中国稀土]（选股推荐）",
+      "reason": "新闻提及 | 2次",
+      "source": "event",
+      "selected_at": "2026-12-02 17:36",
+      "first_seen": "2026-12-02 17:36",
+      "is_new": true
+    },
+    {
+      "name": "农业银行",
+      "code": "601288",
+      "keywords": "直接提及[农业银行]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-02 12:35",
-      "first_seen": "2026-12-02 12:35",
+      "selected_at": "2026-12-02 17:36",
+      "first_seen": "2026-12-02 17:36",
       "is_new": true
     },
     {
@@ -422,8 +276,8 @@
       "keywords": "直接提及[超声电子]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-02 12:35",
-      "first_seen": "2026-12-02 12:35",
+      "selected_at": "2026-12-02 17:36",
+      "first_seen": "2026-12-02 17:36",
       "is_new": true
     },
     {
@@ -432,18 +286,8 @@
       "keywords": "直接提及[冰山冷热]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-02 12:35",
-      "first_seen": "2026-12-02 12:35",
-      "is_new": true
-    },
-    {
-      "name": "真视通",
-      "code": "002771",
-      "keywords": "直接提及[真视通]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-02 12:35",
-      "first_seen": "2026-12-02 12:35",
+      "selected_at": "2026-12-02 17:36",
+      "first_seen": "2026-12-02 17:36",
       "is_new": true
     },
     {
@@ -452,8 +296,28 @@
       "keywords": "直接提及[好当家]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-02 12:35",
-      "first_seen": "2026-12-02 12:35",
+      "selected_at": "2026-12-02 17:36",
+      "first_seen": "2026-12-02 17:36",
+      "is_new": true
+    },
+    {
+      "name": "真视通",
+      "code": "002771",
+      "keywords": "直接提及[真视通]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-02 17:36",
+      "first_seen": "2026-12-02 17:36",
+      "is_new": true
+    },
+    {
+      "name": "九阳股份",
+      "code": "002242",
+      "keywords": "直接提及[九阳股份]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-02 17:36",
+      "first_seen": "2026-12-02 17:36",
       "is_new": true
     },
     {
@@ -462,59 +326,59 @@
       "keywords": "直接提及[证通电子]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-02 12:35",
-      "first_seen": "2026-12-02 12:35",
+      "selected_at": "2026-12-02 17:36",
+      "first_seen": "2026-12-02 17:36",
       "is_new": true
     },
     {
-      "name": "中信证券",
-      "code": "600030",
-      "keywords": "直接提及[中信证券]（选股推荐）",
+      "name": "全筑股份",
+      "code": "603030",
+      "keywords": "直接提及[全筑股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-02 12:35",
-      "first_seen": "2026-12-01 17:47",
-      "is_new": false
+      "selected_at": "2026-12-02 17:36",
+      "first_seen": "2026-12-02 17:36",
+      "is_new": true
     },
     {
-      "name": "华泰证券",
-      "code": "601688",
-      "keywords": "直接提及[华泰证券]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-02 12:35",
-      "first_seen": "2026-12-01 17:47",
-      "is_new": false
+      "name": "荣联科技",
+      "code": "002642",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.02%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-02 17:36",
+      "first_seen": "2026-12-02 17:36",
+      "is_new": true
     },
     {
-      "name": "天圣制药",
-      "code": "002872",
-      "keywords": "直接提及[天圣制药]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-02 12:35",
-      "first_seen": "2026-12-01 17:47",
-      "is_new": false
+      "name": "北矿科技",
+      "code": "600980",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.01%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-02 17:36",
+      "first_seen": "2026-12-02 17:36",
+      "is_new": true
     },
     {
-      "name": "华胜天成",
-      "code": "600410",
-      "keywords": "直接提及[华胜天成]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-02 12:35",
-      "first_seen": "2026-12-01 17:47",
-      "is_new": false
+      "name": "香飘飘",
+      "code": "603711",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.97\">涨幅9.97%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.15%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-02 17:36",
+      "first_seen": "2026-12-02 17:36",
+      "is_new": true
     },
     {
-      "name": "卡莱特",
-      "code": "301391",
-      "keywords": "直接提及[卡莱特]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-02 12:35",
-      "first_seen": "2026-12-01 17:47",
-      "is_new": false
+      "name": "西昌电力",
+      "code": "600505",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.97\">涨幅9.97%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.20%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-02 17:36",
+      "first_seen": "2026-12-02 17:36",
+      "is_new": true
     }
   ]
 }
