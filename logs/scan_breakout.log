@@ -779,3 +779,20 @@
 [2026-12-02 12:17:13] [INFO] 已写入 /home/runner/work/vibe-dashboard/vibe-dashboard/daily_picks.json [2026-12-02][高欣唯科科技形态]: 10 只
 [2026-12-02 12:17:13] [INFO] 完成！共找到 10 只
 [2026-12-02 12:17:13] [INFO] ===== 结束 =====
+[2026-12-03 15:18:08] [INFO] ===== 高欣唯科科技形态选股开始 =====
+[2026-12-03 15:18:08] [INFO] 进入云端扫描模式（无本地TDX，使用网络行情）
+[2026-12-03 15:18:15] [INFO] 候选池 308 只
+[2026-12-03 15:20:23] [INFO] 云端已扫描 100/308...
+[2026-12-03 15:22:32] [INFO] 云端已扫描 200/308...
+[2026-12-03 15:24:11] [INFO] 网络K线获取失败 002537: <urlopen error _ssl.c:1001: The handshake operation timed out>
+[2026-12-03 15:24:41] [INFO] 网络K线获取失败 002908: <urlopen error _ssl.c:1001: The handshake operation timed out>
+[2026-12-03 15:25:02] [INFO] 网络K线获取失败 600673: <urlopen error _ssl.c:1001: The handshake operation timed out>
+[2026-12-03 15:25:25] [INFO] 网络K线获取失败 301515: <urlopen error _ssl.c:1001: The handshake operation timed out>
+[2026-12-03 15:25:58] [INFO] 网络K线获取失败 603332: <urlopen error _ssl.c:1001: The handshake operation timed out>
+[2026-12-03 15:26:20] [INFO] 网络K线获取失败 300963: <urlopen error _ssl.c:1001: The handshake operation timed out>
+[2026-12-03 15:26:50] [INFO] 网络K线获取失败 603839: <urlopen error _ssl.c:1001: The handshake operation timed out>
+[2026-12-03 15:27:00] [INFO] 云端已扫描 300/308...
+[2026-12-03 15:27:15] [INFO] 结果已保存到: /home/runner/work/vibe-dashboard/vibe-dashboard/breakout_stocks.txt
+[2026-12-03 15:27:16] [INFO] 已写入 /home/runner/work/vibe-dashboard/vibe-dashboard/daily_picks.json [2026-12-03][高欣唯科科技形态]: 10 只
+[2026-12-03 15:27:16] [INFO] 完成！共找到 10 只
+[2026-12-03 15:27:16] [INFO] ===== 结束 =====
