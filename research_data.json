@@ -1,12 +1,50 @@
 {
   "date": "2026-12-03",
-  "updated_at": "2026-12-03 18:09:59",
+  "updated_at": "2026-12-03 20:03:15",
   "stats": {
-    "processed": 10,
+    "processed": 20,
     "alerts": 0,
-    "filtered": 10
+    "filtered": 12
   },
   "events": [
+    {
+      "time": "2026-12-03 19:06",
+      "type": "archive",
+      "title": "差错更正一年后被立案，嘉和美康索赔窗口打开",
+      "content": " 12月1日晚，嘉和美康（688246）公告，公司当日收到中国证监会《立案告知书》（证监立案字0142026054号），因涉嫌信息披露违法违规被立案。",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-03/doc-inkawfaf0317931.shtml",
+      "stocks": [
+        {
+          "name": "嘉和美康",
+          "code": "688246",
+          "match_reason": "直接提及[嘉和美康]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-03 19:05",
+      "type": "archive",
+      "title": "又一家！突遭监管立案，指向会计差错",
+      "content": "嘉和美康，688246，12月1日晚间公告收到证监会《立案告知书》，涉嫌信息披露违法违规。 先给不太熟悉的朋友捋一下这家公司什么来头。",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-03/doc-inkawfaa8996076.shtml",
+      "stocks": [
+        {
+          "name": "嘉和美康",
+          "code": "688246",
+          "match_reason": "直接提及[嘉和美康]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-03 17:51",
       "type": "archive",
@@ -272,7 +310,7 @@
       "现金管理"
     ]
   },
-  "mode": "report",
+  "mode": "scan",
   "week": 49,
   "stock_meta": {
     "002261": "2026-12-03 18:09",
@@ -289,7 +327,8 @@
     "603583": "2026-12-03 18:09",
     "603097": "2026-12-03 18:09",
     "603496": "2026-12-03 18:09",
-    "605128": "2026-12-03 18:09"
+    "605128": "2026-12-03 18:09",
+    "688246": "2026-12-03 20:06"
   },
   "watchlist": [
     {
@@ -298,9 +337,9 @@
       "keywords": "直接提及[拓维信息]（选股推荐）",
       "reason": "新闻提及 | 3次",
       "source": "event",
-      "selected_at": "2026-12-03 18:09",
+      "selected_at": "2026-12-03 20:06",
       "first_seen": "2026-12-03 18:09",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中信证券",
@@ -308,8 +347,18 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 3次",
       "source": "event",
-      "selected_at": "2026-12-03 18:09",
+      "selected_at": "2026-12-03 20:06",
       "first_seen": "2026-12-03 18:09",
+      "is_new": false
+    },
+    {
+      "name": "嘉和美康",
+      "code": "688246",
+      "keywords": "直接提及[嘉和美康]（选股推荐）",
+      "reason": "新闻提及 | 2次",
+      "source": "event",
+      "selected_at": "2026-12-03 20:06",
+      "first_seen": "2026-12-03 20:06",
       "is_new": true
     },
     {
@@ -318,9 +367,9 @@
       "keywords": "直接提及[常山北明]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-03 18:09",
+      "selected_at": "2026-12-03 20:06",
       "first_seen": "2026-12-03 18:09",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "智明达",
@@ -328,9 +377,9 @@
       "keywords": "直接提及[智明达]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-03 18:09",
+      "selected_at": "2026-12-03 20:06",
       "first_seen": "2026-12-03 18:09",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "华泰证券",
@@ -338,9 +387,9 @@
       "keywords": "直接提及[华泰证券]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-03 18:09",
+      "selected_at": "2026-12-03 20:06",
       "first_seen": "2026-12-03 18:09",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "神州数码",
@@ -348,9 +397,9 @@
       "keywords": "直接提及[神州数码]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-03 18:09",
+      "selected_at": "2026-12-03 20:06",
       "first_seen": "2026-12-03 18:09",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "农业银行",
@@ -358,9 +407,9 @@
       "keywords": "直接提及[农业银行]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-03 18:09",
+      "selected_at": "2026-12-03 20:06",
       "first_seen": "2026-12-03 18:09",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "华胜天成",
@@ -368,9 +417,9 @@
       "keywords": "直接提及[华胜天成]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-03 18:09",
+      "selected_at": "2026-12-03 20:06",
       "first_seen": "2026-12-03 18:09",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "贵州茅台",
@@ -378,9 +427,9 @@
       "keywords": "直接提及[贵州茅台]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-03 18:09",
+      "selected_at": "2026-12-03 20:06",
       "first_seen": "2026-12-03 18:09",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "荣联科技",
@@ -388,9 +437,9 @@
       "keywords": "直接提及[荣联科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-03 18:09",
+      "selected_at": "2026-12-03 20:06",
       "first_seen": "2026-12-03 18:09",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "证通电子",
@@ -398,9 +447,9 @@
       "keywords": "直接提及[证通电子]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-03 18:09",
+      "selected_at": "2026-12-03 20:06",
       "first_seen": "2026-12-03 18:09",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "捷昌驱动",
@@ -408,9 +457,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.78%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-03 18:09",
+      "selected_at": "2026-12-03 20:06",
       "first_seen": "2026-12-03 18:09",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "江苏华辰",
@@ -418,9 +467,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.10%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-03 18:09",
+      "selected_at": "2026-12-03 20:06",
       "first_seen": "2026-12-03 18:09",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "恒为科技",
@@ -428,19 +477,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.99%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-03 18:09",
+      "selected_at": "2026-12-03 20:06",
       "first_seen": "2026-12-03 18:09",
-      "is_new": true
-    },
-    {
-      "name": "上海沿浦",
-      "code": "605128",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.20%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-03 18:09",
-      "first_seen": "2026-12-03 18:09",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
