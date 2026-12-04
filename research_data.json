@@ -1,12 +1,36 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-04 16:34:37",
+  "updated_at": "2026-12-04 20:02:46",
   "stats": {
-    "processed": 11,
+    "processed": 22,
     "alerts": 0,
-    "filtered": 11
+    "filtered": 13
   },
   "events": [
+    {
+      "time": "2026-12-04 19:04",
+      "type": "archive",
+      "title": "贵州茅台股价重回1500元！白酒龙头逆市猛拉，食品饮料ETF华宝（515710）标的指数涨超1%",
+      "content": "吃喝板块逆市猛拉，白酒大面积上涨。截至收盘，金徽酒涨停，山西汾酒涨超4%，贵州茅台、泸州老窖、古井贡酒等亦涨幅居前，贵州茅台股价站上1500元。",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/money/fund/etf/2026-12-04/doc-inkayizr2009014.shtml",
+      "stocks": [
+        {
+          "name": "泸州老窖",
+          "code": "000568",
+          "match_reason": "直接提及[泸州老窖]（选股推荐）"
+        },
+        {
+          "name": "金徽酒",
+          "code": "603919",
+          "match_reason": "直接提及[金徽酒]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-04 16:08",
       "type": "archive",
@@ -19,6 +43,30 @@
           "name": "常山北明",
           "code": "000158",
           "match_reason": "直接提及[常山北明]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-04 12:18",
+      "type": "archive",
+      "title": "【午报】创业板指冲高回落跌1.72%，全市场超4900股飘绿，白酒板块逆势走强",
+      "content": "①今日早盘市场冲高回落，三大指数全线下跌，超4900股飘绿，其中量子科技持续活跃，白酒、农业种植板块逆势走强；\n②个股层面，早盘涨停数量为27家，炸板率超5成，连板股数量为10家，格尔软件、大唐电信3连板。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2552868",
+      "stocks": [
+        {
+          "name": "格尔软件",
+          "code": "603232",
+          "match_reason": "直接提及[格尔软件]（选股推荐）"
+        },
+        {
+          "name": "大唐电信",
+          "code": "600198",
+          "match_reason": "直接提及[大唐电信]（选股推荐）"
         }
       ],
       "verification": {
@@ -301,7 +349,7 @@
       "现金管理"
     ]
   },
-  "mode": "report",
+  "mode": "scan",
   "week": 49,
   "stock_meta": {
     "000158": "2026-12-04 16:34",
@@ -318,7 +366,10 @@
     "688636": "2026-12-04 16:34",
     "601688": "2026-12-04 16:34",
     "002855": "2026-12-04 16:34",
-    "603583": "2026-12-04 16:34"
+    "603583": "2026-12-04 16:34",
+    "000568": "2026-12-04 20:05",
+    "603919": "2026-12-04 20:05",
+    "600198": "2026-12-04 20:05"
   },
   "watchlist": [
     {
@@ -327,9 +378,19 @@
       "keywords": "直接提及[常山北明]（选股推荐）",
       "reason": "新闻提及 | 5次",
       "source": "event",
-      "selected_at": "2026-12-04 16:34",
+      "selected_at": "2026-12-04 20:05",
       "first_seen": "2026-12-04 16:34",
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "name": "格尔软件",
+      "code": "603232",
+      "keywords": "直接提及[格尔软件]（选股推荐）",
+      "reason": "新闻提及 | 2次",
+      "source": "event",
+      "selected_at": "2026-12-04 20:05",
+      "first_seen": "2026-12-04 16:34",
+      "is_new": false
     },
     {
       "name": "中信证券",
@@ -337,9 +398,9 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-04 16:34",
+      "selected_at": "2026-12-04 20:05",
       "first_seen": "2026-12-04 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "克来机电",
@@ -347,9 +408,9 @@
       "keywords": "直接提及[克来机电]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-04 16:34",
+      "selected_at": "2026-12-04 20:05",
       "first_seen": "2026-12-04 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "光洋股份",
@@ -357,9 +418,9 @@
       "keywords": "直接提及[光洋股份]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-04 16:34",
+      "selected_at": "2026-12-04 20:05",
       "first_seen": "2026-12-04 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "拓维信息",
@@ -367,18 +428,38 @@
       "keywords": "直接提及[拓维信息]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-04 16:34",
+      "selected_at": "2026-12-04 20:05",
       "first_seen": "2026-12-04 16:34",
+      "is_new": false
+    },
+    {
+      "name": "泸州老窖",
+      "code": "000568",
+      "keywords": "直接提及[泸州老窖]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-04 20:05",
+      "first_seen": "2026-12-04 20:05",
       "is_new": true
     },
     {
-      "name": "格尔软件",
-      "code": "603232",
-      "keywords": "直接提及[格尔软件]（选股推荐）",
+      "name": "金徽酒",
+      "code": "603919",
+      "keywords": "直接提及[金徽酒]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-04 16:34",
-      "first_seen": "2026-12-04 16:34",
+      "selected_at": "2026-12-04 20:05",
+      "first_seen": "2026-12-04 20:05",
+      "is_new": true
+    },
+    {
+      "name": "大唐电信",
+      "code": "600198",
+      "keywords": "直接提及[大唐电信]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-04 20:05",
+      "first_seen": "2026-12-04 20:05",
       "is_new": true
     },
     {
@@ -387,9 +468,9 @@
       "keywords": "直接提及[中嘉博创]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-04 16:34",
+      "selected_at": "2026-12-04 20:05",
       "first_seen": "2026-12-04 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "证通电子",
@@ -397,9 +478,9 @@
       "keywords": "直接提及[证通电子]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-04 16:34",
+      "selected_at": "2026-12-04 20:05",
       "first_seen": "2026-12-04 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中京电子",
@@ -407,9 +488,9 @@
       "keywords": "直接提及[中京电子]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-04 16:34",
+      "selected_at": "2026-12-04 20:05",
       "first_seen": "2026-12-04 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "山石网科",
@@ -417,9 +498,9 @@
       "keywords": "直接提及[山石网科]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-04 16:34",
+      "selected_at": "2026-12-04 20:05",
       "first_seen": "2026-12-04 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "华胜天成",
@@ -427,9 +508,9 @@
       "keywords": "直接提及[华胜天成]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-04 16:34",
+      "selected_at": "2026-12-04 20:05",
       "first_seen": "2026-12-04 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "智明达",
@@ -437,39 +518,9 @@
       "keywords": "直接提及[智明达]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-04 16:34",
+      "selected_at": "2026-12-04 20:05",
       "first_seen": "2026-12-04 16:34",
-      "is_new": true
-    },
-    {
-      "name": "华泰证券",
-      "code": "601688",
-      "keywords": "直接提及[华泰证券]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-04 16:34",
-      "first_seen": "2026-12-04 16:34",
-      "is_new": true
-    },
-    {
-      "name": "捷荣技术",
-      "code": "002855",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.96\">涨幅9.96%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.77%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-04 16:34",
-      "first_seen": "2026-12-04 16:34",
-      "is_new": true
-    },
-    {
-      "name": "捷昌驱动",
-      "code": "603583",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.78%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-04 16:34",
-      "first_seen": "2026-12-04 16:34",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
