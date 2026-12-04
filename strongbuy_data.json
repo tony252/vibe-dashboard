@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "yimeng": [
     {
       "code": "000716",
@@ -124,112 +124,113 @@
   ],
   "stocks": [
     {
-      "code": "920304",
-      "name": "迪尔化工",
-      "price": 10.08,
-      "change_pct": 29.9,
-      "turnover": 8.9,
-      "change_5d": 17.9,
-      "volume": 1.176,
-      "tag": "newhigh",
-      "score": 5,
-      "reason": "涨幅榜前列(第1名),飙升29.9%"
-    },
-    {
-      "code": "920319",
-      "name": "N天广实",
-      "price": 71.97,
-      "change_pct": 29.33,
-      "turnover": 59.8,
-      "change_5d": 17.6,
-      "volume": 5.187,
-      "tag": "newhigh",
-      "score": 5,
-      "reason": "涨幅榜前列(第2名),飙升29.3%"
-    },
-    {
-      "code": "300641",
-      "name": "正丹股份",
-      "price": 13.42,
-      "change_pct": 20.04,
-      "turnover": 3.6,
+      "code": "688709",
+      "name": "成都华微",
+      "price": 25.24,
+      "change_pct": 20.02,
+      "turnover": 6.4,
       "change_5d": 12.0,
-      "volume": 2.499,
+      "volume": 3.447,
       "tag": "newhigh",
       "score": 5,
-      "reason": "涨幅榜前列(第3名),飙升20.0%"
+      "reason": "涨幅榜前列(第1名),飙升20.0%"
     },
     {
-      "code": "003029",
-      "name": "吉大正元",
-      "price": 20.49,
-      "change_pct": 9.98,
-      "turnover": 19.4,
-      "change_5d": 6.0,
-      "volume": 6.612,
+      "code": "688081",
+      "name": "兴图新科",
+      "price": 25.22,
+      "change_pct": 19.98,
+      "turnover": 4.9,
+      "change_5d": 12.0,
+      "volume": 1.228,
+      "tag": "newhigh",
+      "score": 5,
+      "reason": "涨幅榜前列(第2名),飙升20.0%"
+    },
+    {
+      "code": "688489",
+      "name": "三未信安",
+      "price": 48.06,
+      "change_pct": 16.25,
+      "turnover": 13.0,
+      "change_5d": 9.8,
+      "volume": 10.574,
+      "tag": "newhigh",
+      "score": 5,
+      "reason": "涨幅榜前列(第3名),飙升16.3%"
+    },
+    {
+      "code": "920564",
+      "name": "天润科技",
+      "price": 17.99,
+      "change_pct": 4.53,
+      "turnover": 13.0,
+      "change_5d": 2.7,
+      "volume": 1.084,
       "tag": "volume",
       "score": 5,
-      "reason": "量价齐升,换手19.4%,成交6.6亿"
+      "reason": "量价齐升,换手13.0%,成交1.1亿"
     },
     {
-      "code": "002388",
-      "name": "新亚制程",
-      "price": 6.18,
-      "change_pct": 9.96,
-      "turnover": 25.2,
-      "change_5d": 6.0,
-      "volume": 7.327,
+      "code": "002578",
+      "name": "闽发铝业",
+      "price": 4.21,
+      "change_pct": 4.47,
+      "turnover": 13.5,
+      "change_5d": 2.7,
+      "volume": 4.943,
       "tag": "volume",
       "score": 5,
-      "reason": "量价齐升,换手25.2%,成交7.3亿"
+      "reason": "量价齐升,换手13.5%,成交4.9亿"
     },
     {
-      "code": "002076",
-      "name": "星光股份",
-      "price": 2.34,
-      "change_pct": 9.86,
-      "turnover": 30.0,
-      "change_5d": 5.9,
-      "volume": 6.865,
+      "code": "002197",
+      "name": "证通电子",
+      "price": 10.16,
+      "change_pct": 4.42,
+      "turnover": 32.8,
+      "change_5d": 2.7,
+      "volume": 17.811,
       "tag": "volume",
       "score": 5,
-      "reason": "量价齐升,换手30.0%,成交6.9亿"
+      "reason": "量价齐升,换手32.8%,成交17.8亿"
     },
     {
-      "code": "601091",
-      "name": "沈鼓集团",
-      "price": 18.13,
-      "change_pct": 2.66,
-      "turnover": 22.1,
+      "code": "002261",
+      "name": "拓维信息",
+      "price": 31.72,
+      "change_pct": 2.72,
+      "turnover": 16.7,
       "change_5d": 1.6,
-      "volume": 8.442,
+      "volume": 59.673,
       "tag": "resilient",
       "score": 4,
-      "reason": "高换手22.1%,成交8.4亿"
+      "reason": "高换手16.7%,成交59.7亿"
     },
     {
-      "code": "300541",
-      "name": "先进数通",
-      "price": 11.62,
-      "change_pct": 2.47,
-      "turnover": 22.2,
-      "change_5d": 1.5,
-      "volume": 10.213,
-      "tag": "resilient",
-      "score": 4,
-      "reason": "高换手22.2%,成交10.2亿"
-    },
-    {
-      "code": "002165",
-      "name": "红 宝 丽",
-      "price": 7.46,
-      "change_pct": 1.91,
-      "turnover": 25.8,
+      "code": "002037",
+      "name": "保利联合",
+      "price": 8.39,
+      "change_pct": 1.82,
+      "turnover": 13.3,
       "change_5d": 1.1,
-      "volume": 14.582,
+      "volume": 5.574,
       "tag": "resilient",
       "score": 4,
-      "reason": "高换手25.8%,成交14.6亿"
+      "reason": "高换手13.3%,成交5.6亿"
+    },
+    {
+      "code": "000034",
+      "name": "神州数码",
+      "price": 28.79,
+      "change_pct": 1.62,
+      "turnover": 17.8,
+      "change_5d": 1.0,
+      "volume": 42.562,
+      "tag": "resilient",
+      "score": 4,
+      "reason": "高换手17.8%,成交42.6亿"
     }
-  ]
+  ],
+  "updated_at": "2026-12-04 10:55:10"
 }
