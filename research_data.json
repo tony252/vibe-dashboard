@@ -1,12 +1,31 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-04 20:02:46",
+  "updated_at": "2026-12-05 12:02:44",
   "stats": {
-    "processed": 22,
+    "processed": 30,
     "alerts": 0,
-    "filtered": 13
+    "filtered": 15
   },
   "events": [
+    {
+      "time": "2026-12-05 10:13",
+      "type": "archive",
+      "title": "A股一周牛股出炉：最牛股已翻倍，常山北明涨超58%",
+      "content": "据21财经雷达，本周（11月30日—12月4日），A股三大指数冲高回落、走势分化。上证指数周涨0.34%，收报3618.69点；深证成指周跌1.04%；创业板指周跌3.68%。",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-05/doc-inkazrvm5226784.shtml",
+      "stocks": [
+        {
+          "name": "常山北明",
+          "code": "000158",
+          "match_reason": "直接提及[常山北明]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-04 19:04",
       "type": "archive",
@@ -24,6 +43,25 @@
           "name": "金徽酒",
           "code": "603919",
           "match_reason": "直接提及[金徽酒]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-04 17:04",
+      "type": "archive",
+      "title": "【数据看盘】沪深300ETF易方达成交额激增超10倍，西大街席位1.15亿元买入中国长城",
+      "content": "①沪深300ETF易方达（510310）成交额环比增长1076%，此外沪深300ETF华泰柏瑞（510300）成交额环比增长547%。\n②中国长城今日强势涨停，获开源证券西安西大街营业部买入1.15亿，同时国泰海通证券上海江苏路营业部买入7777万。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2553264",
+      "stocks": [
+        {
+          "name": "中国长城",
+          "code": "000066",
+          "match_reason": "直接提及[中国长城]（选股推荐）"
         }
       ],
       "verification": {
@@ -369,16 +407,17 @@
     "603583": "2026-12-04 16:34",
     "000568": "2026-12-04 20:05",
     "603919": "2026-12-04 20:05",
-    "600198": "2026-12-04 20:05"
+    "600198": "2026-12-04 20:05",
+    "000066": "2026-12-05 12:05"
   },
   "watchlist": [
     {
       "name": "常山北明",
       "code": "000158",
       "keywords": "直接提及[常山北明]（选股推荐）",
-      "reason": "新闻提及 | 5次",
+      "reason": "新闻提及 | 6次",
       "source": "event",
-      "selected_at": "2026-12-04 20:05",
+      "selected_at": "2026-12-05 12:05",
       "first_seen": "2026-12-04 16:34",
       "is_new": false
     },
@@ -388,7 +427,7 @@
       "keywords": "直接提及[格尔软件]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-04 20:05",
+      "selected_at": "2026-12-05 12:05",
       "first_seen": "2026-12-04 16:34",
       "is_new": false
     },
@@ -398,7 +437,7 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-04 20:05",
+      "selected_at": "2026-12-05 12:05",
       "first_seen": "2026-12-04 16:34",
       "is_new": false
     },
@@ -408,7 +447,7 @@
       "keywords": "直接提及[克来机电]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-04 20:05",
+      "selected_at": "2026-12-05 12:05",
       "first_seen": "2026-12-04 16:34",
       "is_new": false
     },
@@ -418,7 +457,7 @@
       "keywords": "直接提及[光洋股份]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-04 20:05",
+      "selected_at": "2026-12-05 12:05",
       "first_seen": "2026-12-04 16:34",
       "is_new": false
     },
@@ -428,7 +467,7 @@
       "keywords": "直接提及[拓维信息]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-04 20:05",
+      "selected_at": "2026-12-05 12:05",
       "first_seen": "2026-12-04 16:34",
       "is_new": false
     },
@@ -438,9 +477,9 @@
       "keywords": "直接提及[泸州老窖]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-04 20:05",
+      "selected_at": "2026-12-05 12:05",
       "first_seen": "2026-12-04 20:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "金徽酒",
@@ -448,8 +487,18 @@
       "keywords": "直接提及[金徽酒]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-04 20:05",
+      "selected_at": "2026-12-05 12:05",
       "first_seen": "2026-12-04 20:05",
+      "is_new": false
+    },
+    {
+      "name": "中国长城",
+      "code": "000066",
+      "keywords": "直接提及[中国长城]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-05 12:05",
+      "first_seen": "2026-12-05 12:05",
       "is_new": true
     },
     {
@@ -458,9 +507,9 @@
       "keywords": "直接提及[大唐电信]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-04 20:05",
+      "selected_at": "2026-12-05 12:05",
       "first_seen": "2026-12-04 20:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中嘉博创",
@@ -468,7 +517,7 @@
       "keywords": "直接提及[中嘉博创]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-04 20:05",
+      "selected_at": "2026-12-05 12:05",
       "first_seen": "2026-12-04 16:34",
       "is_new": false
     },
@@ -478,7 +527,7 @@
       "keywords": "直接提及[证通电子]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-04 20:05",
+      "selected_at": "2026-12-05 12:05",
       "first_seen": "2026-12-04 16:34",
       "is_new": false
     },
@@ -488,7 +537,7 @@
       "keywords": "直接提及[中京电子]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-04 20:05",
+      "selected_at": "2026-12-05 12:05",
       "first_seen": "2026-12-04 16:34",
       "is_new": false
     },
@@ -498,7 +547,7 @@
       "keywords": "直接提及[山石网科]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-04 20:05",
+      "selected_at": "2026-12-05 12:05",
       "first_seen": "2026-12-04 16:34",
       "is_new": false
     },
@@ -508,17 +557,7 @@
       "keywords": "直接提及[华胜天成]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-04 20:05",
-      "first_seen": "2026-12-04 16:34",
-      "is_new": false
-    },
-    {
-      "name": "智明达",
-      "code": "688636",
-      "keywords": "直接提及[智明达]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-04 20:05",
+      "selected_at": "2026-12-05 12:05",
       "first_seen": "2026-12-04 16:34",
       "is_new": false
     }
