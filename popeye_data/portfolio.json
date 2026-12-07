@@ -3,66 +3,6 @@
   "capital": 100000,
   "positions": [
     {
-      "code": "002286",
-      "name": "保龄宝",
-      "buy_price": 9.41,
-      "buy_date": "2026-12-07",
-      "shares": 1000,
-      "cost": 9410.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 5.849
-    },
-    {
-      "code": "603919",
-      "name": "金徽酒",
-      "buy_price": 18.13,
-      "buy_date": "2026-12-07",
-      "shares": 500,
-      "cost": 9065.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 5.407
-    },
-    {
-      "code": "002191",
-      "name": "劲嘉股份",
-      "buy_price": 3.16,
-      "buy_date": "2026-12-07",
-      "shares": 3100,
-      "cost": 9796.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 5.686
-    },
-    {
-      "code": "002727",
-      "name": "一心堂",
-      "buy_price": 13.84,
-      "buy_date": "2026-12-07",
-      "shares": 700,
-      "cost": 9688.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 5.488
-    },
-    {
-      "code": "300753",
-      "name": "爱朋医疗",
-      "buy_price": 19.6,
-      "buy_date": "2026-12-07",
-      "shares": 500,
-      "cost": 9800.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 5.66
-    },
-    {
-      "code": "603883",
-      "name": "老百姓",
-      "buy_price": 15.72,
-      "buy_date": "2026-12-07",
-      "shares": 600,
-      "cost": 9432.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 5.503
-    },
-    {
       "code": "300050",
       "name": "世纪鼎利",
       "buy_price": 5.83,
@@ -101,7 +41,67 @@
       "cost": 9620.0,
       "reason": "黄金区间3-6%",
       "change_at_buy": 10.069
+    },
+    {
+      "code": "600059",
+      "name": "古越龙山",
+      "buy_price": 8.64,
+      "buy_date": "2026-12-07",
+      "shares": 1100,
+      "cost": 9504.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 10.064
+    },
+    {
+      "code": "000721",
+      "name": "西安饮食",
+      "buy_price": 6.24,
+      "buy_date": "2026-12-07",
+      "shares": 1600,
+      "cost": 9984.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 10.053
+    },
+    {
+      "code": "603708",
+      "name": "家家悦",
+      "buy_price": 11.06,
+      "buy_date": "2026-12-07",
+      "shares": 900,
+      "cost": 9954.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 10.05
+    },
+    {
+      "code": "601778",
+      "name": "晶科科技",
+      "buy_price": 2.96,
+      "buy_date": "2026-12-07",
+      "shares": 3300,
+      "cost": 9768.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 10.037
+    },
+    {
+      "code": "600280",
+      "name": "中央商场",
+      "buy_price": 3.18,
+      "buy_date": "2026-12-07",
+      "shares": 3100,
+      "cost": 9858.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 10.035
+    },
+    {
+      "code": "000555",
+      "name": "神州信息",
+      "buy_price": 12.98,
+      "buy_date": "2026-12-07",
+      "shares": 700,
+      "cost": 9086.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 10.0
     }
   ],
-  "total_cost": 95975.0
+  "total_cost": 96938.0
 }
