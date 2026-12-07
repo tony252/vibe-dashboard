@@ -440887,5 +440887,112 @@
         }
       ]
     }
+  },
+  "2026-12-07": {
+    "高欣资金净流入": {
+      "time": "08:34",
+      "picks": [
+        {
+          "code": "600016",
+          "name": "民生银行",
+          "net_amount_5d": 29052.0,
+          "net_ratio_avg": 4.98,
+          "positive_days": 3,
+          "change_pct": -0.29,
+          "price": 3.42,
+          "score": 41.31
+        },
+        {
+          "code": "600028",
+          "name": "中国石化",
+          "net_amount_5d": 22409.0,
+          "net_ratio_avg": 2.19,
+          "positive_days": 3,
+          "change_pct": -1.04,
+          "price": 5.73,
+          "score": 34.55
+        },
+        {
+          "code": "600009",
+          "name": "上海机场",
+          "net_amount_5d": 6281.0,
+          "net_ratio_avg": 5.04,
+          "positive_days": 5,
+          "change_pct": 1.97,
+          "price": 23.8,
+          "score": 34.52
+        },
+        {
+          "code": "600019",
+          "name": "宝钢股份",
+          "net_amount_5d": 13901.0,
+          "net_ratio_avg": 4.22,
+          "positive_days": 4,
+          "change_pct": 0.33,
+          "price": 6.09,
+          "score": 33.9
+        },
+        {
+          "code": "600690",
+          "name": "海尔智家",
+          "net_amount_5d": 18141.0,
+          "net_ratio_avg": 3.85,
+          "positive_days": 3,
+          "change_pct": 2.52,
+          "price": 22.36,
+          "score": 33.71
+        },
+        {
+          "code": "600150",
+          "name": "中国船舶",
+          "net_amount_5d": 14166.0,
+          "net_ratio_avg": -0.58,
+          "positive_days": 2,
+          "change_pct": 0.8,
+          "price": 35.45,
+          "score": 21.93
+        },
+        {
+          "code": "600436",
+          "name": "片仔癀",
+          "net_amount_5d": -4229.0,
+          "net_ratio_avg": -1.85,
+          "positive_days": 2,
+          "change_pct": 1.49,
+          "price": 130.0,
+          "score": 17.28
+        },
+        {
+          "code": "000961",
+          "name": "中南建设",
+          "net_amount_5d": -305147.0,
+          "net_ratio_avg": -1.1,
+          "positive_days": 3,
+          "change_pct": -3.08,
+          "price": 4039.72,
+          "score": 15.92
+        },
+        {
+          "code": "000066",
+          "name": "中国长城",
+          "net_amount_5d": -256419.0,
+          "net_ratio_avg": -1.06,
+          "positive_days": 3,
+          "change_pct": -3.04,
+          "price": 3040.14,
+          "score": 15.91
+        },
+        {
+          "code": "600048",
+          "name": "保利发展",
+          "net_amount_5d": -4402.0,
+          "net_ratio_avg": -3.8,
+          "positive_days": 2,
+          "change_pct": -1.55,
+          "price": 5.08,
+          "score": 15.25
+        }
+      ]
+    }
   }
 }
