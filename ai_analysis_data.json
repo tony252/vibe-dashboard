@@ -214,6 +214,13 @@
         "net_inflow_yi": 0
       },
       {
+        "name": "化学原料制品业",
+        "code": "ZC26",
+        "pct": 3.02,
+        "amount_yi": 669.1,
+        "net_inflow_yi": 0
+      },
+      {
         "name": "木材加工业",
         "code": "ZC20",
         "pct": 2.94,
@@ -225,13 +232,6 @@
         "code": "ZC29",
         "pct": 2.9,
         "amount_yi": 159.8,
-        "net_inflow_yi": 0
-      },
-      {
-        "name": "化学纤维制造业",
-        "code": "ZC28",
-        "pct": 2.76,
-        "amount_yi": 49.4,
         "net_inflow_yi": 0
       }
     ],
@@ -586,5 +586,5 @@
       }
     ]
   },
-  "timestamp": "2026-12-08T15:08:59"
+  "timestamp": "2026-12-08T15:23:55"
 }
