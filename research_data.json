@@ -1,12 +1,74 @@
 {
   "date": "2026-12-08",
-  "updated_at": "2026-12-08 17:18:03",
+  "updated_at": "2026-12-08 20:02:51",
   "stats": {
-    "processed": 6,
+    "processed": 13,
     "alerts": 0,
-    "filtered": 6
+    "filtered": 9
   },
   "events": [
+    {
+      "time": "2026-12-08 19:41",
+      "type": "archive",
+      "title": "浦发银行：核定多笔关联交易额度，中国移动集团额度达1740亿元",
+      "content": "12月8日金融一线消息，浦发银行公告称，公司核定中国移动通信集团有限公司及其子公司（以下简称“中国移动集团”）关联交易额度人民币1...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/jryx/bank/2026-12-08/doc-inkcmqtf3052340.shtml",
+      "stocks": [
+        {
+          "name": "中国移动",
+          "code": "600941",
+          "match_reason": "直接提及[中国移动]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-08 19:30",
+      "type": "archive",
+      "title": "上海银行：董事会批准多项关联存款交易",
+      "content": "12月8日金融一线消息，上海银行公告称，经公司董事会 2026 年第十一次会议审议通过，同意吸收中国船舶集团有限公司（以下简称“中船集团”）及相关企业存款...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/jryx/bank/2026-12-08/doc-inkcmqtk6024664.shtml",
+      "stocks": [
+        {
+          "name": "中国船舶",
+          "code": "600150",
+          "match_reason": "直接提及[中国船舶]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-08 12:18",
+      "type": "archive",
+      "title": "【午报】创业板震荡走高涨近2%，全市场超5100股飘红，半导体产业链集体走强",
+      "content": "①今日早盘探底回升，三大指数全线上涨，创业板指涨近2%，全市场超5100股飘红，半导体产业集体走强；\n②个股层面，早盘涨停数量为85家，封板率为88%，连板股数量为11家，长虹美菱、华立股份、捷荣技术3连板。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2555840",
+      "stocks": [
+        {
+          "name": "捷荣技术",
+          "code": "002855",
+          "match_reason": "直接提及[捷荣技术]（选股推荐）"
+        },
+        {
+          "name": "长虹美菱",
+          "code": "000521",
+          "match_reason": "直接提及[长虹美菱]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-08 08:23",
       "type": "archive",
@@ -191,7 +253,7 @@
       "现金管理"
     ]
   },
-  "mode": "report",
+  "mode": "scan",
   "week": 50,
   "stock_meta": {
     "601688": "2026-12-08 17:18",
@@ -208,7 +270,11 @@
     "601579": "2026-12-08 17:18",
     "605338": "2026-12-08 17:18",
     "603118": "2026-12-08 17:18",
-    "603080": "2026-12-08 17:18"
+    "603080": "2026-12-08 17:18",
+    "600941": "2026-12-08 20:05",
+    "600150": "2026-12-08 20:05",
+    "002855": "2026-12-08 20:05",
+    "000521": "2026-12-08 20:05"
   },
   "watchlist": [
     {
@@ -217,9 +283,9 @@
       "keywords": "直接提及[华泰证券]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-08 17:18",
+      "selected_at": "2026-12-08 20:05",
       "first_seen": "2026-12-08 17:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "格尔软件",
@@ -227,8 +293,48 @@
       "keywords": "直接提及[格尔软件]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-08 17:18",
+      "selected_at": "2026-12-08 20:05",
       "first_seen": "2026-12-08 17:18",
+      "is_new": false
+    },
+    {
+      "name": "中国移动",
+      "code": "600941",
+      "keywords": "直接提及[中国移动]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-08 20:05",
+      "first_seen": "2026-12-08 20:05",
+      "is_new": true
+    },
+    {
+      "name": "中国船舶",
+      "code": "600150",
+      "keywords": "直接提及[中国船舶]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-08 20:05",
+      "first_seen": "2026-12-08 20:05",
+      "is_new": true
+    },
+    {
+      "name": "捷荣技术",
+      "code": "002855",
+      "keywords": "直接提及[捷荣技术]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-08 20:05",
+      "first_seen": "2026-12-08 20:05",
+      "is_new": true
+    },
+    {
+      "name": "长虹美菱",
+      "code": "000521",
+      "keywords": "直接提及[长虹美菱]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-08 20:05",
+      "first_seen": "2026-12-08 20:05",
       "is_new": true
     },
     {
@@ -237,9 +343,9 @@
       "keywords": "直接提及[深圳华强]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-08 17:18",
+      "selected_at": "2026-12-08 20:05",
       "first_seen": "2026-12-08 17:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "泸州老窖",
@@ -247,9 +353,9 @@
       "keywords": "直接提及[泸州老窖]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-08 17:18",
+      "selected_at": "2026-12-08 20:05",
       "first_seen": "2026-12-08 17:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中京电子",
@@ -257,9 +363,9 @@
       "keywords": "直接提及[中京电子]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-08 17:18",
+      "selected_at": "2026-12-08 20:05",
       "first_seen": "2026-12-08 17:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "克来机电",
@@ -267,9 +373,9 @@
       "keywords": "直接提及[克来机电]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-08 17:18",
+      "selected_at": "2026-12-08 20:05",
       "first_seen": "2026-12-08 17:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "金徽酒",
@@ -277,9 +383,9 @@
       "keywords": "直接提及[金徽酒]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-08 17:18",
+      "selected_at": "2026-12-08 20:05",
       "first_seen": "2026-12-08 17:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "山西汾酒",
@@ -287,9 +393,9 @@
       "keywords": "直接提及[山西汾酒]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-08 17:18",
+      "selected_at": "2026-12-08 20:05",
       "first_seen": "2026-12-08 17:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "贵州茅台",
@@ -297,9 +403,9 @@
       "keywords": "直接提及[贵州茅台]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-08 17:18",
+      "selected_at": "2026-12-08 20:05",
       "first_seen": "2026-12-08 17:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "华映科技",
@@ -307,9 +413,9 @@
       "keywords": "直接提及[华映科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-08 17:18",
+      "selected_at": "2026-12-08 20:05",
       "first_seen": "2026-12-08 17:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "大唐电信",
@@ -317,49 +423,9 @@
       "keywords": "直接提及[大唐电信]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-08 17:18",
+      "selected_at": "2026-12-08 20:05",
       "first_seen": "2026-12-08 17:18",
-      "is_new": true
-    },
-    {
-      "name": "会稽山",
-      "code": "601579",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.95%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-08 17:18",
-      "first_seen": "2026-12-08 17:18",
-      "is_new": true
-    },
-    {
-      "name": "巴比食品",
-      "code": "605338",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.61%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-08 17:18",
-      "first_seen": "2026-12-08 17:18",
-      "is_new": true
-    },
-    {
-      "name": "共进股份",
-      "code": "603118",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.28%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-08 17:18",
-      "first_seen": "2026-12-08 17:18",
-      "is_new": true
-    },
-    {
-      "name": "新疆火炬",
-      "code": "603080",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.36%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-08 17:18",
-      "first_seen": "2026-12-08 17:18",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
