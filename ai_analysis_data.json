@@ -346,39 +346,18 @@
     ],
     "yimeng_stocks": [
       {
+        "name": "格尔软件",
+        "code": "603232",
+        "price": 21.86,
+        "change_pct": 2.58,
+        "turnover": 37.2
+      },
+      {
         "name": "证通电子",
         "code": "002197",
-        "price": 10.89,
-        "change_pct": 7.61,
-        "turnover": 44.64
-      },
-      {
-        "name": "东方海洋",
-        "code": "002086",
-        "price": 5.31,
-        "change_pct": 8.15,
-        "turnover": 55.27
-      },
-      {
-        "name": "皇台酒业",
-        "code": "000995",
-        "price": 18.2,
-        "change_pct": 7.44,
-        "turnover": 33.21
-      },
-      {
-        "name": "华胜天成",
-        "code": "600410",
-        "price": 28.49,
-        "change_pct": 3.6,
-        "turnover": 41.36
-      },
-      {
-        "name": "真视通",
-        "code": "002771",
-        "price": 16.19,
-        "change_pct": 4.86,
-        "turnover": 35.52
+        "price": 11.36,
+        "change_pct": 4.32,
+        "turnover": 41.77
       }
     ],
     "slowrise": [
@@ -586,5 +565,5 @@
       }
     ]
   },
-  "timestamp": "2026-12-08T16:38:08"
+  "timestamp": "2026-12-08T16:57:27"
 }
