@@ -450831,5 +450831,112 @@
         }
       ]
     }
+  },
+  "2026-12-08": {
+    "高欣资金净流入": {
+      "time": "08:34",
+      "picks": [
+        {
+          "code": "600887",
+          "name": "伊利股份",
+          "net_amount_5d": 74986.0,
+          "net_ratio_avg": 6.13,
+          "positive_days": 4,
+          "change_pct": 4.67,
+          "price": 34.95,
+          "score": 67.18
+        },
+        {
+          "code": "601006",
+          "name": "大秦铁路",
+          "net_amount_5d": 39911.0,
+          "net_ratio_avg": 10.5,
+          "positive_days": 5,
+          "change_pct": 1.27,
+          "price": 4.77,
+          "score": 64.18
+        },
+        {
+          "code": "600900",
+          "name": "长江电力",
+          "net_amount_5d": 51320.0,
+          "net_ratio_avg": 3.31,
+          "positive_days": 4,
+          "change_pct": 0.0,
+          "price": 31.15,
+          "score": 61.99
+        },
+        {
+          "code": "600809",
+          "name": "山西汾酒",
+          "net_amount_5d": 32127.0,
+          "net_ratio_avg": 3.38,
+          "positive_days": 4,
+          "change_pct": 8.54,
+          "price": 159.83,
+          "score": 54.13
+        },
+        {
+          "code": "600690",
+          "name": "海尔智家",
+          "net_amount_5d": 33892.0,
+          "net_ratio_avg": 6.19,
+          "positive_days": 4,
+          "change_pct": 1.97,
+          "price": 22.8,
+          "score": 52.3
+        },
+        {
+          "code": "600519",
+          "name": "贵州茅台",
+          "net_amount_5d": 49621.0,
+          "net_ratio_avg": 0.6,
+          "positive_days": 2,
+          "change_pct": 1.31,
+          "price": 1532.88,
+          "score": 51.04
+        },
+        {
+          "code": "600941",
+          "name": "中国移动",
+          "net_amount_5d": 32950.0,
+          "net_ratio_avg": 3.8,
+          "positive_days": 4,
+          "change_pct": 1.73,
+          "price": 105.3,
+          "score": 49.94
+        },
+        {
+          "code": "601021",
+          "name": "春秋航空",
+          "net_amount_5d": -442.0,
+          "net_ratio_avg": -0.68,
+          "positive_days": 2,
+          "change_pct": 1.78,
+          "price": 44.65,
+          "score": 47.8
+        },
+        {
+          "code": "600048",
+          "name": "保利发展",
+          "net_amount_5d": -1615.0,
+          "net_ratio_avg": -3.0,
+          "positive_days": 3,
+          "change_pct": 3.35,
+          "price": 5.25,
+          "score": 44.59
+        },
+        {
+          "code": "600009",
+          "name": "上海机场",
+          "net_amount_5d": 10383.0,
+          "net_ratio_avg": 6.49,
+          "positive_days": 5,
+          "change_pct": 4.16,
+          "price": 24.79,
+          "score": 40.32
+        }
+      ]
+    }
   }
 }
