@@ -460734,5 +460734,112 @@
         }
       ]
     }
+  },
+  "2026-12-09": {
+    "高欣资金净流入": {
+      "time": "08:34",
+      "picks": [
+        {
+          "code": "601766",
+          "name": "中国中车",
+          "net_amount_5d": 50979.0,
+          "net_ratio_avg": 9.57,
+          "positive_days": 4,
+          "change_pct": -0.58,
+          "price": 6.87,
+          "score": 65.91
+        },
+        {
+          "code": "601236",
+          "name": "红塔证券",
+          "net_amount_5d": -494.0,
+          "net_ratio_avg": -1.0,
+          "positive_days": 3,
+          "change_pct": 0.96,
+          "price": 6.31,
+          "score": 51.77
+        },
+        {
+          "code": "601088",
+          "name": "中国神华",
+          "net_amount_5d": -931.0,
+          "net_ratio_avg": 0.08,
+          "positive_days": 3,
+          "change_pct": -0.8,
+          "price": 49.5,
+          "score": 47.84
+        },
+        {
+          "code": "600941",
+          "name": "中国移动",
+          "net_amount_5d": 26557.0,
+          "net_ratio_avg": 3.18,
+          "positive_days": 4,
+          "change_pct": -0.15,
+          "price": 105.14,
+          "score": 43.2
+        },
+        {
+          "code": "601006",
+          "name": "大秦铁路",
+          "net_amount_5d": 22312.0,
+          "net_ratio_avg": 6.53,
+          "positive_days": 4,
+          "change_pct": -1.26,
+          "price": 4.71,
+          "score": 42.15
+        },
+        {
+          "code": "600905",
+          "name": "三峡能源",
+          "net_amount_5d": -1309.0,
+          "net_ratio_avg": -1.31,
+          "positive_days": 1,
+          "change_pct": 0.0,
+          "price": 3.12,
+          "score": 34.53
+        },
+        {
+          "code": "601118",
+          "name": "海南橡胶",
+          "net_amount_5d": -3375.0,
+          "net_ratio_avg": -2.5,
+          "positive_days": 3,
+          "change_pct": 2.87,
+          "price": 5.73,
+          "score": 30.15
+        },
+        {
+          "code": "601601",
+          "name": "中国太保",
+          "net_amount_5d": 10662.0,
+          "net_ratio_avg": 3.09,
+          "positive_days": 3,
+          "change_pct": -0.42,
+          "price": 33.46,
+          "score": 25.51
+        },
+        {
+          "code": "601668",
+          "name": "中国建筑",
+          "net_amount_5d": 9824.0,
+          "net_ratio_avg": 1.96,
+          "positive_days": 3,
+          "change_pct": -1.07,
+          "price": 4.63,
+          "score": 24.36
+        },
+        {
+          "code": "601390",
+          "name": "中国中铁",
+          "net_amount_5d": 6237.0,
+          "net_ratio_avg": 3.41,
+          "positive_days": 3,
+          "change_pct": 0.95,
+          "price": 4.24,
+          "score": 22.75
+        }
+      ]
+    }
   }
 }
