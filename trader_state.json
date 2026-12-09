@@ -10,7 +10,7 @@
     "strongbuy": 0.25,
     "daily_picks": 0.2
    },
-   "cash": 47411.539899999974,
+   "cash": 47685.81317499998,
    "positions": [
     {
      "code": "000890",
@@ -107,7 +107,7 @@
      "name": "南山控股",
      "qty": 100,
      "avg": 1.834,
-     "last": 1.78,
+     "last": 1.83,
      "strategy": "strong",
      "open_date": "2026-11-24"
     },
@@ -125,7 +125,7 @@
      "name": "光大嘉宝",
      "qty": 100,
      "avg": 1.844,
-     "last": 1.84,
+     "last": 1.87,
      "strategy": "strong",
      "open_date": "2026-12-01"
     },
@@ -143,25 +143,16 @@
      "name": "星光股份",
      "qty": 100,
      "avg": 2.346,
-     "last": 2.34,
+     "last": 2.29,
      "strategy": "strongbuy",
      "open_date": "2026-12-03"
-    },
-    {
-     "code": "603665",
-     "name": "康隆达",
-     "qty": 100,
-     "avg": 19.434,
-     "last": 20.77,
-     "strategy": "strong",
-     "open_date": "2026-12-08"
     },
     {
      "code": "002197",
      "name": "证通电子",
      "qty": 700,
      "avg": 10.915,
-     "last": 10.89,
+     "last": 11.52,
      "strategy": "strongbuy",
      "open_date": "2026-12-08"
     },
@@ -188,12 +179,30 @@
      "name": "华映科技",
      "qty": 100,
      "avg": 4.5,
-     "last": 4.49,
+     "last": 4.64,
      "strategy": "strongbuy",
      "open_date": "2026-12-09"
+    },
+    {
+     "code": "300410",
+     "name": "正业科技",
+     "qty": 200,
+     "avg": 6.745,
+     "last": 6.73,
+     "strategy": "strong",
+     "open_date": "2026-12-10"
+    },
+    {
+     "code": "002131",
+     "name": "利欧股份",
+     "qty": 100,
+     "avg": 4.71,
+     "last": 4.7,
+     "strategy": "strongbuy",
+     "open_date": "2026-12-10"
     }
    ],
-   "realized": 21144.623675
+   "realized": 21295.451825
   },
   {
    "id": "cloud-sat-B",
@@ -202,7 +211,7 @@
     "strong": 0.3,
     "strongbuy": 0.2
    },
-   "cash": 28888.40434999996,
+   "cash": 28641.842724999962,
    "positions": [
     {
      "code": "000890",
@@ -245,7 +254,7 @@
      "name": "吉华集团",
      "qty": 100,
      "avg": 6.886,
-     "last": 7.05,
+     "last": 7.22,
      "strategy": "strong",
      "open_date": "2026-12-08"
     },
@@ -254,7 +263,7 @@
      "name": "荣盛发展",
      "qty": 300,
      "avg": 0.942,
-     "last": 1.0,
+     "last": 0.97,
      "strategy": "strong",
      "open_date": "2026-12-08"
     },
@@ -263,7 +272,7 @@
      "name": "证通电子",
      "qty": 100,
      "avg": 10.915,
-     "last": 10.89,
+     "last": 11.52,
      "strategy": "strongbuy",
      "open_date": "2026-12-08"
     },
@@ -284,6 +293,15 @@
      "last": 5.84,
      "strategy": "strongbuy",
      "open_date": "2026-12-09"
+    },
+    {
+     "code": "002076",
+     "name": "星光股份",
+     "qty": 100,
+     "avg": 2.466,
+     "last": 2.46,
+     "strategy": "strongbuy",
+     "open_date": "2026-12-10"
     }
    ],
    "realized": 3301.7780500000044
@@ -473,53 +491,13 @@
   {
    "ts": "2026-12-09 03:41",
    "equity": 175702.94
+  },
+  {
+   "ts": "2026-12-10 06:41",
+   "equity": 176245.66
   }
  ],
  "trades": [
-  {
-   "date": "2026-10-13",
-   "ts": "2026-10-13 00:53",
-   "code": "603725",
-   "name": "天安新材",
-   "side": "SELL",
-   "qty": 600,
-   "price": 12.106,
-   "reason": "持有14天轮出",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-10-13",
-   "ts": "2026-10-13 00:53",
-   "code": "300291",
-   "name": "百纳千成",
-   "side": "SELL",
-   "qty": 200,
-   "price": 5.309,
-   "reason": "持有14天轮出",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-10-13",
-   "ts": "2026-10-13 00:53",
-   "code": "920627",
-   "name": "力王股份",
-   "side": "SELL",
-   "qty": 100,
-   "price": 23.124,
-   "reason": "止盈 +29.7%",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-10-13",
-   "ts": "2026-10-13 00:53",
-   "code": "300333",
-   "name": "兆日科技",
-   "side": "BUY",
-   "qty": 100,
-   "price": 12.695,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-sat-B"
-  },
   {
    "date": "2026-10-13",
    "ts": "2026-10-13 23:11",
@@ -3775,7 +3753,51 @@
    "price": 5.852,
    "reason": "strongbuy 信号买入",
    "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-10",
+   "ts": "2026-12-10 06:41",
+   "code": "603665",
+   "name": "康隆达",
+   "side": "SELL",
+   "qty": 100,
+   "price": 20.958,
+   "reason": "止盈 +8.1%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-10",
+   "ts": "2026-12-10 06:41",
+   "code": "300410",
+   "name": "正业科技",
+   "side": "BUY",
+   "qty": 200,
+   "price": 6.743,
+   "reason": "strong 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-10",
+   "ts": "2026-12-10 06:41",
+   "code": "002131",
+   "name": "利欧股份",
+   "side": "BUY",
+   "qty": 100,
+   "price": 4.709,
+   "reason": "strongbuy 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-10",
+   "ts": "2026-12-10 06:41",
+   "code": "002076",
+   "name": "星光股份",
+   "side": "BUY",
+   "qty": 100,
+   "price": 2.465,
+   "reason": "strongbuy 信号买入",
+   "account": "cloud-sat-B"
   }
  ],
- "last_run_date": "2026-12-09"
+ "last_run_date": "2026-12-10"
 }
