@@ -1,12 +1,69 @@
 {
   "date": "2026-12-09",
-  "updated_at": "2026-12-09 16:33:01",
+  "updated_at": "2026-12-09 20:02:52",
   "stats": {
-    "processed": 7,
+    "processed": 13,
     "alerts": 0,
-    "filtered": 7
+    "filtered": 10
   },
   "events": [
+    {
+      "time": "2026-12-09 19:52",
+      "type": "archive",
+      "title": "民生银行1.26亿股权司法拍卖落槌！东方集团27年持股近乎清零，刘永好3.9亿折价接盘",
+      "content": "来源：时代周报-时代在线 图源：图虫创意 12月8日，东方集团所持民生银行1.26亿股股权司法拍卖全部成交。京东资产交易平台信息显示，该笔股权被拆分为26个资产包...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcptti0142030.shtml",
+      "stocks": [
+        {
+          "name": "民生银行",
+          "code": "600016",
+          "match_reason": "直接提及[民生银行]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-09 19:50",
+      "type": "archive",
+      "title": "8天6板大牛股紧急提示！存在上涨过快引发的下跌风险",
+      "content": "连续涨停，电科网安紧急公告。 12月9日晚间，电科网安（002268）发布公告称，公司股票交易价格于2026年12月7日、12月8日、12月9日连续三个交易日内收盘价格涨幅偏离值累计...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/zqgd/2026-12-09/doc-inkcpttk6926181.shtml",
+      "stocks": [
+        {
+          "name": "电科网安",
+          "code": "002268",
+          "match_reason": "直接提及[电科网安]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-09 19:21",
+      "type": "archive",
+      "title": "油轮爆炸搅动霍尔木兹！石油石化逆市拉升，石油ETF华宝（159019）标的指数盘中涨超1%！",
+      "content": "石油石化板块今日（12月9日）逆市拉升。截至收盘，海油工程涨超5%，杰瑞股份涨超3%，海油发展、中国石油、广汇能源等涨超2%，石油ETF华宝（159019）标的指数国证油气指数盘...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/money/fund/etf/2026-12-09/doc-inkcpttk6914881.shtml",
+      "stocks": [
+        {
+          "name": "海油工程",
+          "code": "600583",
+          "match_reason": "直接提及[海油工程]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-09 16:23",
       "type": "archive",
@@ -215,7 +272,7 @@
       "现金管理"
     ]
   },
-  "mode": "report",
+  "mode": "scan",
   "week": 50,
   "stock_meta": {
     "002131": "2026-12-09 16:33",
@@ -232,17 +289,49 @@
     "002065": "2026-12-09 16:33",
     "000521": "2026-12-09 16:33",
     "002855": "2026-12-09 16:33",
-    "605338": "2026-12-09 16:33"
+    "605338": "2026-12-09 16:33",
+    "002268": "2026-12-09 20:05",
+    "600583": "2026-12-09 20:05"
   },
   "watchlist": [
+    {
+      "name": "民生银行",
+      "code": "600016",
+      "keywords": "直接提及[民生银行]（选股推荐）",
+      "reason": "新闻提及 | 2次",
+      "source": "event",
+      "selected_at": "2026-12-09 20:05",
+      "first_seen": "2026-12-09 16:33",
+      "is_new": false
+    },
     {
       "name": "利欧股份",
       "code": "002131",
       "keywords": "直接提及[利欧股份]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-09 16:33",
+      "selected_at": "2026-12-09 20:05",
       "first_seen": "2026-12-09 16:33",
+      "is_new": false
+    },
+    {
+      "name": "电科网安",
+      "code": "002268",
+      "keywords": "直接提及[电科网安]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-09 20:05",
+      "first_seen": "2026-12-09 20:05",
+      "is_new": true
+    },
+    {
+      "name": "海油工程",
+      "code": "600583",
+      "keywords": "直接提及[海油工程]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-09 20:05",
+      "first_seen": "2026-12-09 20:05",
       "is_new": true
     },
     {
@@ -251,19 +340,9 @@
       "keywords": "直接提及[会稽山]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-09 16:33",
+      "selected_at": "2026-12-09 20:05",
       "first_seen": "2026-12-09 16:33",
-      "is_new": true
-    },
-    {
-      "name": "民生银行",
-      "code": "600016",
-      "keywords": "直接提及[民生银行]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-09 16:33",
-      "first_seen": "2026-12-09 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "新亚制程",
@@ -271,9 +350,9 @@
       "keywords": "直接提及[新亚制程]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-09 16:33",
+      "selected_at": "2026-12-09 20:05",
       "first_seen": "2026-12-09 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "拓维信息",
@@ -281,9 +360,9 @@
       "keywords": "直接提及[拓维信息]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-09 16:33",
+      "selected_at": "2026-12-09 20:05",
       "first_seen": "2026-12-09 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "云鼎科技",
@@ -291,9 +370,9 @@
       "keywords": "直接提及[云鼎科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-09 16:33",
+      "selected_at": "2026-12-09 20:05",
       "first_seen": "2026-12-09 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "红太阳",
@@ -301,9 +380,9 @@
       "keywords": "直接提及[红太阳]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-09 16:33",
+      "selected_at": "2026-12-09 20:05",
       "first_seen": "2026-12-09 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "克来机电",
@@ -311,9 +390,9 @@
       "keywords": "直接提及[克来机电]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-09 16:33",
+      "selected_at": "2026-12-09 20:05",
       "first_seen": "2026-12-09 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "东方海洋",
@@ -321,9 +400,9 @@
       "keywords": "直接提及[东方海洋]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-09 16:33",
+      "selected_at": "2026-12-09 20:05",
       "first_seen": "2026-12-09 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "常山北明",
@@ -331,9 +410,9 @@
       "keywords": "直接提及[常山北明]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-09 16:33",
+      "selected_at": "2026-12-09 20:05",
       "first_seen": "2026-12-09 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "北纬科技",
@@ -341,9 +420,9 @@
       "keywords": "直接提及[北纬科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-09 16:33",
+      "selected_at": "2026-12-09 20:05",
       "first_seen": "2026-12-09 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "东华软件",
@@ -351,9 +430,9 @@
       "keywords": "直接提及[东华软件]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-09 16:33",
+      "selected_at": "2026-12-09 20:05",
       "first_seen": "2026-12-09 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "长虹美菱",
@@ -361,29 +440,9 @@
       "keywords": "直接提及[长虹美菱]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-09 16:33",
+      "selected_at": "2026-12-09 20:05",
       "first_seen": "2026-12-09 16:33",
-      "is_new": true
-    },
-    {
-      "name": "捷荣技术",
-      "code": "002855",
-      "keywords": "直接提及[捷荣技术]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-09 16:33",
-      "first_seen": "2026-12-09 16:33",
-      "is_new": true
-    },
-    {
-      "name": "巴比食品",
-      "code": "605338",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.61%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-09 16:33",
-      "first_seen": "2026-12-09 16:33",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
