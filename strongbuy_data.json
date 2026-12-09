@@ -176,40 +176,76 @@
   ],
   "stocks": [
     {
-      "code": "300386",
-      "name": "飞天诚信",
-      "price": 14.12,
-      "change_pct": 19.97,
-      "turnover": 24.7,
+      "code": "688698",
+      "name": "伟创电气",
+      "price": 43.92,
+      "change_pct": 20.0,
+      "turnover": 11.7,
       "change_5d": 12.0,
-      "volume": 8.168,
-      "tag": "volume",
+      "volume": 10.706,
+      "tag": "newhigh",
       "score": 5,
-      "reason": "量价齐升,换手24.7%,成交8.2亿"
+      "reason": "涨幅榜前列(第1名),飙升20.0%"
     },
     {
-      "code": "301596",
-      "name": "瑞迪智驱",
-      "price": 52.87,
-      "change_pct": 12.13,
+      "code": "300215",
+      "name": "电科院",
+      "price": 6.0,
+      "change_pct": 20.0,
+      "turnover": 9.5,
+      "change_5d": 12.0,
+      "volume": 4.163,
+      "tag": "newhigh",
+      "score": 5,
+      "reason": "涨幅榜前列(第2名),飙升20.0%"
+    },
+    {
+      "code": "301252",
+      "name": "同星科技",
+      "price": 52.63,
+      "change_pct": 20.0,
+      "turnover": 10.9,
+      "change_5d": 12.0,
+      "volume": 7.496,
+      "tag": "newhigh",
+      "score": 5,
+      "reason": "涨幅榜前列(第3名),飙升20.0%"
+    },
+    {
+      "code": "300311",
+      "name": "任子行",
+      "price": 5.24,
+      "change_pct": 7.16,
+      "turnover": 21.1,
+      "change_5d": 4.3,
+      "volume": 6.099,
+      "tag": "volume",
+      "score": 5,
+      "reason": "量价齐升,换手21.1%,成交6.1亿"
+    },
+    {
+      "code": "002520",
+      "name": "日发精机",
+      "price": 7.1,
+      "change_pct": 6.61,
       "turnover": 19.6,
-      "change_5d": 7.3,
-      "volume": 4.361,
+      "change_5d": 4.0,
+      "volume": 9.864,
       "tag": "volume",
       "score": 5,
-      "reason": "量价齐升,换手19.6%,成交4.4亿"
+      "reason": "量价齐升,换手19.6%,成交9.9亿"
     },
     {
-      "code": "300302",
-      "name": "同有科技",
-      "price": 24.6,
-      "change_pct": 12.02,
-      "turnover": 19.4,
-      "change_5d": 7.2,
-      "volume": 17.104,
+      "code": "600802",
+      "name": "福建水泥",
+      "price": 5.18,
+      "change_pct": 6.58,
+      "turnover": 25.3,
+      "change_5d": 4.0,
+      "volume": 5.936,
       "tag": "volume",
       "score": 5,
-      "reason": "量价齐升,换手19.4%,成交17.1亿"
+      "reason": "量价齐升,换手25.3%,成交5.9亿"
     },
     {
       "code": "002104",
@@ -248,5 +284,5 @@
       "reason": "高换手18.1%,成交18.5亿"
     }
   ],
-  "updated_at": "2026-12-09 15:55:43"
+  "updated_at": "2026-12-09 16:18:44"
 }
