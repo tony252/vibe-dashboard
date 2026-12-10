@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10 18:17:56",
+  "updated_at": "2026-12-10 18:32:52",
   "stats": {
-    "processed": 8,
+    "processed": 17,
     "alerts": 0,
-    "filtered": 8
+    "filtered": 9
   },
   "events": [
     {
@@ -19,6 +19,25 @@
           "name": "百傲化学",
           "code": "603360",
           "match_reason": "直接提及[百傲化学]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-10 12:22",
+      "type": "archive",
+      "title": "【午报】科创50指数涨超4%，半导体芯片产业链全线爆发，大消费方向持续活跃",
+      "content": "①今日市场早盘震荡反弹，科创50指数涨超4%，创业板指涨超3%，其中芯片产业链走强，半导体设备方向领涨，旅游、食品饮料等大消费板块持续活跃；\n②个股层面，早盘涨停数量为57家，连板股数量为13家，西安饮食4连板。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2558340",
+      "stocks": [
+        {
+          "name": "西安饮食",
+          "code": "000721",
+          "match_reason": "直接提及[西安饮食]（选股推荐）"
         }
       ],
       "verification": {
@@ -219,7 +238,7 @@
       "现金管理"
     ]
   },
-  "mode": "report",
+  "mode": "scan",
   "week": 50,
   "stock_meta": {
     "002268": "2026-12-10 18:17",
@@ -240,14 +259,24 @@
   },
   "watchlist": [
     {
+      "name": "西安饮食",
+      "code": "000721",
+      "keywords": "直接提及[西安饮食]（选股推荐）",
+      "reason": "新闻提及 | 2次",
+      "source": "event",
+      "selected_at": "2026-12-10 18:35",
+      "first_seen": "2026-12-10 18:17",
+      "is_new": false
+    },
+    {
       "name": "电科网安",
       "code": "002268",
       "keywords": "直接提及[电科网安]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-10 18:17",
+      "selected_at": "2026-12-10 18:35",
       "first_seen": "2026-12-10 18:17",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中信证券",
@@ -255,9 +284,9 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-10 18:17",
+      "selected_at": "2026-12-10 18:35",
       "first_seen": "2026-12-10 18:17",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "四川长虹",
@@ -265,9 +294,9 @@
       "keywords": "直接提及[四川长虹]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-10 18:17",
+      "selected_at": "2026-12-10 18:35",
       "first_seen": "2026-12-10 18:17",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "百傲化学",
@@ -275,9 +304,9 @@
       "keywords": "直接提及[百傲化学]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 18:17",
+      "selected_at": "2026-12-10 18:35",
       "first_seen": "2026-12-10 18:17",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "神州信息",
@@ -285,9 +314,9 @@
       "keywords": "直接提及[神州信息]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 18:17",
+      "selected_at": "2026-12-10 18:35",
       "first_seen": "2026-12-10 18:17",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "华泰证券",
@@ -295,9 +324,9 @@
       "keywords": "直接提及[华泰证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 18:17",
+      "selected_at": "2026-12-10 18:35",
       "first_seen": "2026-12-10 18:17",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "深圳华强",
@@ -305,9 +334,9 @@
       "keywords": "直接提及[深圳华强]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 18:17",
+      "selected_at": "2026-12-10 18:35",
       "first_seen": "2026-12-10 18:17",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中国神华",
@@ -315,9 +344,9 @@
       "keywords": "直接提及[中国神华]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 18:17",
+      "selected_at": "2026-12-10 18:35",
       "first_seen": "2026-12-10 18:17",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "华映科技",
@@ -325,19 +354,9 @@
       "keywords": "直接提及[华映科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 18:17",
+      "selected_at": "2026-12-10 18:35",
       "first_seen": "2026-12-10 18:17",
-      "is_new": true
-    },
-    {
-      "name": "西安饮食",
-      "code": "000721",
-      "keywords": "直接提及[西安饮食]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-10 18:17",
-      "first_seen": "2026-12-10 18:17",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "荣丰控股",
@@ -345,9 +364,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.48%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-10 18:17",
+      "selected_at": "2026-12-10 18:35",
       "first_seen": "2026-12-10 18:17",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "福达股份",
@@ -355,9 +374,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.97\">涨幅9.97%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.52%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-10 18:17",
+      "selected_at": "2026-12-10 18:35",
       "first_seen": "2026-12-10 18:17",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "会稽山",
@@ -365,9 +384,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.95%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-10 18:17",
+      "selected_at": "2026-12-10 18:35",
       "first_seen": "2026-12-10 18:17",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "巴比食品",
@@ -375,9 +394,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.61%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-10 18:17",
+      "selected_at": "2026-12-10 18:35",
       "first_seen": "2026-12-10 18:17",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "共进股份",
@@ -385,9 +404,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.28%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-10 18:17",
+      "selected_at": "2026-12-10 18:35",
       "first_seen": "2026-12-10 18:17",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
