@@ -3,236 +3,236 @@
     "indices": [
       {
         "name": "上证指数",
-        "current": 3635.07,
-        "pct": -0.12
+        "current": 3651.92,
+        "pct": 0.46
       },
       {
         "name": "深证成指",
-        "current": 10667.45,
-        "pct": -0.94
+        "current": 10834.88,
+        "pct": 1.57
       },
       {
         "name": "创业板指",
-        "current": 2304.29,
-        "pct": -1.35
+        "current": 2358.5,
+        "pct": 2.35
       },
       {
         "name": "沪深300",
-        "current": 3995.85,
-        "pct": -0.45
+        "current": 4025.04,
+        "pct": 0.73
       },
       {
         "name": "科创50",
-        "current": 1381.0,
-        "pct": 1.09
+        "current": 1405.63,
+        "pct": 1.78
       },
       {
         "name": "上证50",
-        "current": 2823.69,
-        "pct": 0.12
+        "current": 2829.19,
+        "pct": 0.19
       },
       {
         "name": "中证500",
-        "current": 6494.16,
-        "pct": -0.45
+        "current": 6596.09,
+        "pct": 1.57
       },
       {
         "name": "中证1000",
-        "current": 6115.92,
-        "pct": -0.96
+        "current": 6204.62,
+        "pct": 1.45
       }
     ],
     "top_gainers": [
       {
         "name": "*ST启环",
         "code": "000826",
-        "price": 0.65,
-        "change_pct": 10.17,
-        "turnover": 15.59
+        "price": 0.72,
+        "change_pct": 10.77,
+        "turnover": 4.9
+      },
+      {
+        "name": "陕西金叶",
+        "code": "000812",
+        "price": 3.7,
+        "change_pct": 10.12,
+        "turnover": 4.13
+      },
+      {
+        "name": "*ST中岩",
+        "code": "002542",
+        "price": 1.53,
+        "change_pct": 10.07,
+        "turnover": 1.5
       },
       {
         "name": "西安饮食",
         "code": "000721",
-        "price": 7.55,
+        "price": 8.31,
+        "change_pct": 10.07,
+        "turnover": 12.54
+      },
+      {
+        "name": "远东传动",
+        "code": "002406",
+        "price": 6.89,
         "change_pct": 10.06,
-        "turnover": 2.4
+        "turnover": 7.28
       },
       {
-        "name": "积成电子",
-        "code": "002339",
-        "price": 6.46,
-        "change_pct": 10.05,
-        "turnover": 3.49
+        "name": "二六三",
+        "code": "002467",
+        "price": 5.58,
+        "change_pct": 10.06,
+        "turnover": 15.33
       },
       {
-        "name": "长虹美菱",
-        "code": "000521",
-        "price": 6.68,
+        "name": "北纬科技",
+        "code": "002148",
+        "price": 8.87,
         "change_pct": 10.05,
-        "turnover": 35.15
+        "turnover": 28.12
+      },
+      {
+        "name": "桂林旅游",
+        "code": "000978",
+        "price": 6.79,
+        "change_pct": 10.05,
+        "turnover": 14.29
+      },
+      {
+        "name": "冰山冷热",
+        "code": "000530",
+        "price": 11.72,
+        "change_pct": 10.05,
+        "turnover": 23.4
       },
       {
         "name": "东信和平",
         "code": "002017",
-        "price": 14.36,
-        "change_pct": 10.04,
-        "turnover": 9.74
-      },
-      {
-        "name": "欧菲光",
-        "code": "002456",
-        "price": 6.36,
+        "price": 15.8,
         "change_pct": 10.03,
-        "turnover": 10.9
+        "turnover": 6.48
       },
       {
-        "name": "电科网安",
-        "code": "002268",
-        "price": 22.51,
+        "name": "德尔未来",
+        "code": "002631",
+        "price": 8.56,
+        "change_pct": 10.03,
+        "turnover": 1.31
+      },
+      {
+        "name": "酒鬼酒",
+        "code": "000799",
+        "price": 35.04,
         "change_pct": 10.02,
-        "turnover": 21.82
+        "turnover": 5.04
       },
       {
-        "name": "平潭发展",
-        "code": "000592",
-        "price": 6.59,
+        "name": "天娱数科",
+        "code": "002354",
+        "price": 7.14,
         "change_pct": 10.02,
-        "turnover": 15.04
+        "turnover": 14.86
       },
       {
-        "name": "中国长城",
-        "code": "000066",
-        "price": 14.61,
-        "change_pct": 10.02,
-        "turnover": 11.92
-      },
-      {
-        "name": "厦门港务",
-        "code": "000905",
-        "price": 8.46,
+        "name": "梦网科技",
+        "code": "002123",
+        "price": 8.13,
         "change_pct": 10.01,
-        "turnover": 6.38
+        "turnover": 2.73
       },
       {
-        "name": "海洋王",
-        "code": "002724",
-        "price": 10.44,
+        "name": "中京电子",
+        "code": "002579",
+        "price": 16.82,
         "change_pct": 10.01,
-        "turnover": 17.95
-      },
-      {
-        "name": "宁波东力",
-        "code": "002164",
-        "price": 27.59,
-        "change_pct": 10.01,
-        "turnover": 17.68
-      },
-      {
-        "name": "奥普光电",
-        "code": "002338",
-        "price": 44.85,
-        "change_pct": 10.01,
-        "turnover": 3.75
-      },
-      {
-        "name": "银宝山新",
-        "code": "002786",
-        "price": 7.04,
-        "change_pct": 10.0,
-        "turnover": 1.07
-      },
-      {
-        "name": "中科金财",
-        "code": "002657",
-        "price": 15.4,
-        "change_pct": 10.0,
-        "turnover": 4.64
+        "turnover": 22.84
       }
     ],
     "sectors": [
       {
+        "name": "其他医疗服务",
+        "code": "BK1599",
+        "pct": 6.99,
+        "amount_yi": 6.3,
+        "net_inflow_yi": 0.7
+      },
+      {
         "name": "自然景区",
         "code": "BK1563",
-        "pct": 2.86,
-        "amount_yi": 28.9,
-        "net_inflow_yi": 1.7
+        "pct": 6.25,
+        "amount_yi": 29.1,
+        "net_inflow_yi": 2.6
       },
       {
-        "name": "院线",
-        "code": "BK1300",
-        "pct": 2.69,
-        "amount_yi": 13.3,
-        "net_inflow_yi": 1.4
+        "name": "旅游零售Ⅲ",
+        "code": "BK1549",
+        "pct": 6.09,
+        "amount_yi": 12.4,
+        "net_inflow_yi": 1.3
       },
       {
-        "name": "林业Ⅲ",
-        "code": "BK1502",
-        "pct": 2.1,
-        "amount_yi": 20.5,
-        "net_inflow_yi": 5.4
+        "name": "旅游零售Ⅱ",
+        "code": "BK1269",
+        "pct": 6.09,
+        "amount_yi": 12.4,
+        "net_inflow_yi": 1.3
       },
       {
-        "name": "林业Ⅱ",
-        "code": "BK1255",
-        "pct": 2.1,
-        "amount_yi": 20.5,
-        "net_inflow_yi": 5.4
+        "name": "人工景区",
+        "code": "BK1562",
+        "pct": 5.75,
+        "amount_yi": 11.7,
+        "net_inflow_yi": 1.1
       },
       {
-        "name": "酒店",
-        "code": "BK1560",
-        "pct": 1.79,
-        "amount_yi": 10.6,
-        "net_inflow_yi": 0.1
+        "name": "教育运营及其他",
+        "code": "BK1556",
+        "pct": 5.59,
+        "amount_yi": 1.7,
+        "net_inflow_yi": 0.0
       },
       {
         "name": "旅游及景区",
         "code": "BK1272",
-        "pct": 1.66,
-        "amount_yi": 48.4,
-        "net_inflow_yi": 1.7
+        "pct": 5.34,
+        "amount_yi": 49.9,
+        "net_inflow_yi": 4.3
       },
       {
-        "name": "酒店餐饮",
-        "code": "BK1271",
-        "pct": 1.62,
-        "amount_yi": 13.7,
-        "net_inflow_yi": 0.4
+        "name": "保健品",
+        "code": "BK1579",
+        "pct": 4.44,
+        "amount_yi": 4.6,
+        "net_inflow_yi": 0.7
       },
       {
-        "name": "电机Ⅲ",
-        "code": "BK1307",
-        "pct": 1.53,
-        "amount_yi": 50.7,
-        "net_inflow_yi": 2.4
+        "name": "宠物食品",
+        "code": "BK1507",
+        "pct": 4.36,
+        "amount_yi": 1.9,
+        "net_inflow_yi": 0.1
       },
       {
-        "name": "电机Ⅱ",
-        "code": "BK1030",
-        "pct": 1.53,
-        "amount_yi": 50.7,
-        "net_inflow_yi": 2.4
+        "name": "白酒Ⅲ",
+        "code": "BK1575",
+        "pct": 4.35,
+        "amount_yi": 108.1,
+        "net_inflow_yi": 8.7
       },
       {
-        "name": "涂料",
-        "code": "BK1469",
-        "pct": 1.49,
-        "amount_yi": 2.2,
-        "net_inflow_yi": 0.0
+        "name": "白酒Ⅱ",
+        "code": "BK1277",
+        "pct": 4.35,
+        "amount_yi": 108.1,
+        "net_inflow_yi": 8.7
       },
       {
         "name": "餐饮",
         "code": "BK1559",
-        "pct": 1.36,
-        "amount_yi": 3.1,
-        "net_inflow_yi": 0.4
-      },
-      {
-        "name": "油气及炼化工程",
-        "code": "BK1572",
-        "pct": 1.34,
-        "amount_yi": 10.4,
-        "net_inflow_yi": -0.2
+        "pct": 4.34,
+        "amount_yi": 6.8,
+        "net_inflow_yi": 0.7
       }
     ],
     "us_stocks": [],
@@ -241,107 +241,107 @@
       {
         "name": "*ST启环",
         "code": "000826",
-        "price": 0.65,
-        "change_pct": 10.17,
-        "turnover": 15.59
+        "price": 0.72,
+        "change_pct": 10.77,
+        "turnover": 4.9
+      },
+      {
+        "name": "陕西金叶",
+        "code": "000812",
+        "price": 3.7,
+        "change_pct": 10.12,
+        "turnover": 4.13
+      },
+      {
+        "name": "*ST中岩",
+        "code": "002542",
+        "price": 1.53,
+        "change_pct": 10.07,
+        "turnover": 1.5
       },
       {
         "name": "西安饮食",
         "code": "000721",
-        "price": 7.55,
+        "price": 8.31,
+        "change_pct": 10.07,
+        "turnover": 12.54
+      },
+      {
+        "name": "远东传动",
+        "code": "002406",
+        "price": 6.89,
         "change_pct": 10.06,
-        "turnover": 2.4
+        "turnover": 7.28
       },
       {
-        "name": "积成电子",
-        "code": "002339",
-        "price": 6.46,
-        "change_pct": 10.05,
-        "turnover": 3.49
+        "name": "二六三",
+        "code": "002467",
+        "price": 5.58,
+        "change_pct": 10.06,
+        "turnover": 15.33
       },
       {
-        "name": "长虹美菱",
-        "code": "000521",
-        "price": 6.68,
+        "name": "北纬科技",
+        "code": "002148",
+        "price": 8.87,
         "change_pct": 10.05,
-        "turnover": 35.15
+        "turnover": 28.12
+      },
+      {
+        "name": "桂林旅游",
+        "code": "000978",
+        "price": 6.79,
+        "change_pct": 10.05,
+        "turnover": 14.29
+      },
+      {
+        "name": "冰山冷热",
+        "code": "000530",
+        "price": 11.72,
+        "change_pct": 10.05,
+        "turnover": 23.4
       },
       {
         "name": "东信和平",
         "code": "002017",
-        "price": 14.36,
-        "change_pct": 10.04,
-        "turnover": 9.74
-      },
-      {
-        "name": "欧菲光",
-        "code": "002456",
-        "price": 6.36,
+        "price": 15.8,
         "change_pct": 10.03,
-        "turnover": 10.9
+        "turnover": 6.48
       },
       {
-        "name": "电科网安",
-        "code": "002268",
-        "price": 22.51,
+        "name": "德尔未来",
+        "code": "002631",
+        "price": 8.56,
+        "change_pct": 10.03,
+        "turnover": 1.31
+      },
+      {
+        "name": "酒鬼酒",
+        "code": "000799",
+        "price": 35.04,
         "change_pct": 10.02,
-        "turnover": 21.82
+        "turnover": 5.04
       },
       {
-        "name": "平潭发展",
-        "code": "000592",
-        "price": 6.59,
+        "name": "天娱数科",
+        "code": "002354",
+        "price": 7.14,
         "change_pct": 10.02,
-        "turnover": 15.04
+        "turnover": 14.86
       },
       {
-        "name": "中国长城",
-        "code": "000066",
-        "price": 14.61,
-        "change_pct": 10.02,
-        "turnover": 11.92
-      },
-      {
-        "name": "厦门港务",
-        "code": "000905",
-        "price": 8.46,
+        "name": "梦网科技",
+        "code": "002123",
+        "price": 8.13,
         "change_pct": 10.01,
-        "turnover": 6.38
+        "turnover": 2.73
       },
       {
-        "name": "海洋王",
-        "code": "002724",
-        "price": 10.44,
+        "name": "中京电子",
+        "code": "002579",
+        "price": 16.82,
         "change_pct": 10.01,
-        "turnover": 17.95
-      },
-      {
-        "name": "宁波东力",
-        "code": "002164",
-        "price": 27.59,
-        "change_pct": 10.01,
-        "turnover": 17.68
-      },
-      {
-        "name": "奥普光电",
-        "code": "002338",
-        "price": 44.85,
-        "change_pct": 10.01,
-        "turnover": 3.75
-      },
-      {
-        "name": "银宝山新",
-        "code": "002786",
-        "price": 7.04,
-        "change_pct": 10.0,
-        "turnover": 1.07
-      },
-      {
-        "name": "中科金财",
-        "code": "002657",
-        "price": 15.4,
-        "change_pct": 10.0,
-        "turnover": 4.64
+        "turnover": 22.84
       }
     ],
     "yimeng_stocks": [
@@ -614,5 +614,5 @@
       }
     ]
   },
-  "timestamp": "2026-12-10T07:41:32"
+  "timestamp": "2026-12-10T10:35:31"
 }
