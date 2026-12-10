@@ -1,12 +1,56 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10 18:32:52",
+  "updated_at": "2026-12-10 20:02:56",
   "stats": {
-    "processed": 17,
+    "processed": 26,
     "alerts": 0,
-    "filtered": 9
+    "filtered": 10
   },
   "events": [
+    {
+      "time": "2026-12-10 19:25",
+      "type": "archive",
+      "title": "五粮液会员店APP上线！吃喝板块掀涨停潮，食品饮料ETF华宝（515710）标的指数收涨超2%",
+      "content": "吃喝板块今日（12月10日）继续猛攻！截至收盘，千禾味业、酒鬼酒、一鸣食品、舍得酒业、会稽山涨停，贵州茅台、五粮液、泸州老窖、山西汾酒、洋河股份等集体上攻。",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/money/fund/etf/2026-12-10/doc-inkcsayc3698713.shtml",
+      "stocks": [
+        {
+          "name": "泸州老窖",
+          "code": "000568",
+          "match_reason": "直接提及[泸州老窖]（选股推荐）"
+        },
+        {
+          "name": "山西汾酒",
+          "code": "600809",
+          "match_reason": "直接提及[山西汾酒]（选股推荐）"
+        },
+        {
+          "name": "贵州茅台",
+          "code": "600519",
+          "match_reason": "直接提及[贵州茅台]（选股推荐）"
+        },
+        {
+          "name": "会稽山",
+          "code": "601579",
+          "match_reason": "直接提及[会稽山]（选股推荐）"
+        },
+        {
+          "name": "千禾味业",
+          "code": "603027",
+          "match_reason": "直接提及[千禾味业]（选股推荐）"
+        },
+        {
+          "name": "酒鬼酒",
+          "code": "000799",
+          "match_reason": "直接提及[酒鬼酒]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-10 17:35",
       "type": "archive",
@@ -255,7 +299,12 @@
     "603166": "2026-12-10 18:17",
     "601579": "2026-12-10 18:17",
     "605338": "2026-12-10 18:17",
-    "603118": "2026-12-10 18:17"
+    "603118": "2026-12-10 18:17",
+    "000568": "2026-12-10 20:05",
+    "600809": "2026-12-10 20:05",
+    "600519": "2026-12-10 20:05",
+    "603027": "2026-12-10 20:05",
+    "000799": "2026-12-10 20:05"
   },
   "watchlist": [
     {
@@ -264,7 +313,7 @@
       "keywords": "直接提及[西安饮食]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-10 18:35",
+      "selected_at": "2026-12-10 20:05",
       "first_seen": "2026-12-10 18:17",
       "is_new": false
     },
@@ -274,7 +323,7 @@
       "keywords": "直接提及[电科网安]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-10 18:35",
+      "selected_at": "2026-12-10 20:05",
       "first_seen": "2026-12-10 18:17",
       "is_new": false
     },
@@ -284,7 +333,7 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-10 18:35",
+      "selected_at": "2026-12-10 20:05",
       "first_seen": "2026-12-10 18:17",
       "is_new": false
     },
@@ -294,9 +343,69 @@
       "keywords": "直接提及[四川长虹]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-10 18:35",
+      "selected_at": "2026-12-10 20:05",
       "first_seen": "2026-12-10 18:17",
       "is_new": false
+    },
+    {
+      "name": "泸州老窖",
+      "code": "000568",
+      "keywords": "直接提及[泸州老窖]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-10 20:05",
+      "first_seen": "2026-12-10 20:05",
+      "is_new": true
+    },
+    {
+      "name": "山西汾酒",
+      "code": "600809",
+      "keywords": "直接提及[山西汾酒]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-10 20:05",
+      "first_seen": "2026-12-10 20:05",
+      "is_new": true
+    },
+    {
+      "name": "贵州茅台",
+      "code": "600519",
+      "keywords": "直接提及[贵州茅台]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-10 20:05",
+      "first_seen": "2026-12-10 20:05",
+      "is_new": true
+    },
+    {
+      "name": "会稽山",
+      "code": "601579",
+      "keywords": "直接提及[会稽山]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-10 20:05",
+      "first_seen": "2026-12-10 18:17",
+      "is_new": false
+    },
+    {
+      "name": "千禾味业",
+      "code": "603027",
+      "keywords": "直接提及[千禾味业]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-10 20:05",
+      "first_seen": "2026-12-10 20:05",
+      "is_new": true
+    },
+    {
+      "name": "酒鬼酒",
+      "code": "000799",
+      "keywords": "直接提及[酒鬼酒]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-10 20:05",
+      "first_seen": "2026-12-10 20:05",
+      "is_new": true
     },
     {
       "name": "百傲化学",
@@ -304,7 +413,7 @@
       "keywords": "直接提及[百傲化学]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 18:35",
+      "selected_at": "2026-12-10 20:05",
       "first_seen": "2026-12-10 18:17",
       "is_new": false
     },
@@ -314,7 +423,7 @@
       "keywords": "直接提及[神州信息]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 18:35",
+      "selected_at": "2026-12-10 20:05",
       "first_seen": "2026-12-10 18:17",
       "is_new": false
     },
@@ -324,7 +433,7 @@
       "keywords": "直接提及[华泰证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 18:35",
+      "selected_at": "2026-12-10 20:05",
       "first_seen": "2026-12-10 18:17",
       "is_new": false
     },
@@ -334,7 +443,7 @@
       "keywords": "直接提及[深圳华强]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 18:35",
+      "selected_at": "2026-12-10 20:05",
       "first_seen": "2026-12-10 18:17",
       "is_new": false
     },
@@ -344,67 +453,7 @@
       "keywords": "直接提及[中国神华]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 18:35",
-      "first_seen": "2026-12-10 18:17",
-      "is_new": false
-    },
-    {
-      "name": "华映科技",
-      "code": "000536",
-      "keywords": "直接提及[华映科技]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-10 18:35",
-      "first_seen": "2026-12-10 18:17",
-      "is_new": false
-    },
-    {
-      "name": "荣丰控股",
-      "code": "000668",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.48%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-10 18:35",
-      "first_seen": "2026-12-10 18:17",
-      "is_new": false
-    },
-    {
-      "name": "福达股份",
-      "code": "603166",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.97\">涨幅9.97%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.52%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-10 18:35",
-      "first_seen": "2026-12-10 18:17",
-      "is_new": false
-    },
-    {
-      "name": "会稽山",
-      "code": "601579",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.95%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-10 18:35",
-      "first_seen": "2026-12-10 18:17",
-      "is_new": false
-    },
-    {
-      "name": "巴比食品",
-      "code": "605338",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.61%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-10 18:35",
-      "first_seen": "2026-12-10 18:17",
-      "is_new": false
-    },
-    {
-      "name": "共进股份",
-      "code": "603118",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.28%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-10 18:35",
+      "selected_at": "2026-12-10 20:05",
       "first_seen": "2026-12-10 18:17",
       "is_new": false
     }
