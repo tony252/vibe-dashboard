@@ -10,7 +10,7 @@
     "strongbuy": 0.25,
     "daily_picks": 0.2
    },
-   "cash": 47685.81317499998,
+   "cash": 47994.49629999998,
    "positions": [
     {
      "code": "000890",
@@ -121,20 +121,11 @@
      "open_date": "2026-11-27"
     },
     {
-     "code": "600622",
-     "name": "光大嘉宝",
-     "qty": 100,
-     "avg": 1.844,
-     "last": 1.87,
-     "strategy": "strong",
-     "open_date": "2026-12-01"
-    },
-    {
      "code": "600325",
      "name": "华发股份",
      "qty": 9000,
      "avg": 1.774,
-     "last": 1.87,
+     "last": 1.86,
      "strategy": "strong",
      "open_date": "2026-12-03"
     },
@@ -143,43 +134,16 @@
      "name": "星光股份",
      "qty": 100,
      "avg": 2.346,
-     "last": 2.29,
+     "last": 2.46,
      "strategy": "strongbuy",
      "open_date": "2026-12-03"
-    },
-    {
-     "code": "002197",
-     "name": "证通电子",
-     "qty": 700,
-     "avg": 10.915,
-     "last": 11.52,
-     "strategy": "strongbuy",
-     "open_date": "2026-12-08"
-    },
-    {
-     "code": "300809",
-     "name": "华辰装备",
-     "qty": 100,
-     "avg": 21.398,
-     "last": 21.35,
-     "strategy": "strongbuy",
-     "open_date": "2026-12-09"
-    },
-    {
-     "code": "002086",
-     "name": "东方海洋",
-     "qty": 100,
-     "avg": 5.853,
-     "last": 5.84,
-     "strategy": "strongbuy",
-     "open_date": "2026-12-09"
     },
     {
      "code": "000536",
      "name": "华映科技",
      "qty": 100,
      "avg": 4.5,
-     "last": 4.64,
+     "last": 4.38,
      "strategy": "strongbuy",
      "open_date": "2026-12-09"
     },
@@ -193,16 +157,34 @@
      "open_date": "2026-12-10"
     },
     {
-     "code": "002131",
-     "name": "利欧股份",
+     "code": "600758",
+     "name": "辽宁能源",
      "qty": 100,
-     "avg": 4.71,
-     "last": 4.7,
+     "avg": 2.787,
+     "last": 2.78,
+     "strategy": "strong",
+     "open_date": "2026-12-11"
+    },
+    {
+     "code": "920670",
+     "name": "数字人",
+     "qty": 900,
+     "avg": 12.408,
+     "last": 12.38,
      "strategy": "strongbuy",
-     "open_date": "2026-12-10"
+     "open_date": "2026-12-11"
+    },
+    {
+     "code": "600802",
+     "name": "福建水泥",
+     "qty": 100,
+     "avg": 5.332,
+     "last": 5.32,
+     "strategy": "strongbuy",
+     "open_date": "2026-12-11"
     }
    ],
-   "realized": 21295.451825
+   "realized": 22562.328999999998
   },
   {
    "id": "cloud-sat-B",
@@ -211,7 +193,7 @@
     "strong": 0.3,
     "strongbuy": 0.2
    },
-   "cash": 28641.842724999962,
+   "cash": 29408.693224999966,
    "positions": [
     {
      "code": "000890",
@@ -245,7 +227,7 @@
      "name": "华发股份",
      "qty": 4100,
      "avg": 1.774,
-     "last": 1.87,
+     "last": 1.86,
      "strategy": "strong",
      "open_date": "2026-12-03"
     },
@@ -254,7 +236,7 @@
      "name": "吉华集团",
      "qty": 100,
      "avg": 6.886,
-     "last": 7.22,
+     "last": 7.16,
      "strategy": "strong",
      "open_date": "2026-12-08"
     },
@@ -263,36 +245,9 @@
      "name": "荣盛发展",
      "qty": 300,
      "avg": 0.942,
-     "last": 0.97,
+     "last": 0.95,
      "strategy": "strong",
      "open_date": "2026-12-08"
-    },
-    {
-     "code": "002197",
-     "name": "证通电子",
-     "qty": 100,
-     "avg": 10.915,
-     "last": 11.52,
-     "strategy": "strongbuy",
-     "open_date": "2026-12-08"
-    },
-    {
-     "code": "300809",
-     "name": "华辰装备",
-     "qty": 200,
-     "avg": 21.398,
-     "last": 21.35,
-     "strategy": "strongbuy",
-     "open_date": "2026-12-09"
-    },
-    {
-     "code": "002086",
-     "name": "东方海洋",
-     "qty": 100,
-     "avg": 5.853,
-     "last": 5.84,
-     "strategy": "strongbuy",
-     "open_date": "2026-12-09"
     },
     {
      "code": "002076",
@@ -302,9 +257,27 @@
      "last": 2.46,
      "strategy": "strongbuy",
      "open_date": "2026-12-10"
+    },
+    {
+     "code": "920670",
+     "name": "数字人",
+     "qty": 400,
+     "avg": 12.408,
+     "last": 12.38,
+     "strategy": "strongbuy",
+     "open_date": "2026-12-11"
+    },
+    {
+     "code": "002331",
+     "name": "皖通科技",
+     "qty": 100,
+     "avg": 8.078,
+     "last": 8.06,
+     "strategy": "strongbuy",
+     "open_date": "2026-12-11"
     }
    ],
-   "realized": 3301.7780500000044
+   "realized": 3883.2709500000046
   }
  ],
  "history": [
@@ -495,152 +468,13 @@
   {
    "ts": "2026-12-10 06:41",
    "equity": 176245.66
+  },
+  {
+   "ts": "2026-12-11 08:31",
+   "equity": 177433.19
   }
  ],
  "trades": [
-  {
-   "date": "2026-10-13",
-   "ts": "2026-10-13 23:11",
-   "code": "000892",
-   "name": "欢瑞世纪",
-   "side": "SELL",
-   "qty": 100,
-   "price": 5.329,
-   "reason": "止盈 +9.9%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-13",
-   "ts": "2026-10-13 23:11",
-   "code": "920021",
-   "name": "流金科技",
-   "side": "SELL",
-   "qty": 400,
-   "price": 9.451,
-   "reason": "止盈 +7.0%",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-10-14",
-   "ts": "2026-10-14 20:58",
-   "code": "301052",
-   "name": "果麦文化",
-   "side": "SELL",
-   "qty": 500,
-   "price": 33.732,
-   "reason": "止盈 +10.7%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-14",
-   "ts": "2026-10-14 20:58",
-   "code": "688156",
-   "name": "路德科技",
-   "side": "BUY",
-   "qty": 500,
-   "price": 27.685,
-   "reason": "strong 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-14",
-   "ts": "2026-10-14 20:58",
-   "code": "002712",
-   "name": "思美传媒",
-   "side": "BUY",
-   "qty": 400,
-   "price": 5.481,
-   "reason": "strong 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-14",
-   "ts": "2026-10-14 20:58",
-   "code": "300299",
-   "name": "富春股份",
-   "side": "BUY",
-   "qty": 1900,
-   "price": 6.894,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-14",
-   "ts": "2026-10-14 20:58",
-   "code": "688156",
-   "name": "路德科技",
-   "side": "BUY",
-   "qty": 200,
-   "price": 27.685,
-   "reason": "strong 信号买入",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-10-14",
-   "ts": "2026-10-14 20:58",
-   "code": "603110",
-   "name": "东方材料",
-   "side": "BUY",
-   "qty": 100,
-   "price": 24.749,
-   "reason": "strong 信号买入",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-10-14",
-   "ts": "2026-10-14 20:58",
-   "code": "600622",
-   "name": "光大嘉宝",
-   "side": "BUY",
-   "qty": 100,
-   "price": 2.425,
-   "reason": "strong 信号买入",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-10-14",
-   "ts": "2026-10-14 20:58",
-   "code": "300299",
-   "name": "富春股份",
-   "side": "BUY",
-   "qty": 600,
-   "price": 6.894,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-10-15",
-   "ts": "2026-10-15 20:45",
-   "code": "300333",
-   "name": "兆日科技",
-   "side": "SELL",
-   "qty": 100,
-   "price": 14.471,
-   "reason": "止盈 +14.2%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-15",
-   "ts": "2026-10-15 20:45",
-   "code": "300111",
-   "name": "向日葵",
-   "side": "BUY",
-   "qty": 300,
-   "price": 3.717,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-15",
-   "ts": "2026-10-15 20:45",
-   "code": "300333",
-   "name": "兆日科技",
-   "side": "SELL",
-   "qty": 100,
-   "price": 14.471,
-   "reason": "止盈 +14.2%",
-   "account": "cloud-sat-B"
-  },
   {
    "date": "2026-10-15",
    "ts": "2026-10-15 20:45",
@@ -3797,7 +3631,150 @@
    "price": 2.465,
    "reason": "strongbuy 信号买入",
    "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 08:31",
+   "code": "600622",
+   "name": "光大嘉宝",
+   "side": "SELL",
+   "qty": 100,
+   "price": 1.866,
+   "reason": "持有10天轮出",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 08:31",
+   "code": "002197",
+   "name": "证通电子",
+   "side": "SELL",
+   "qty": 700,
+   "price": 12.335,
+   "reason": "止盈 +13.2%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 08:31",
+   "code": "300809",
+   "name": "华辰装备",
+   "side": "SELL",
+   "qty": 100,
+   "price": 23.413,
+   "reason": "止盈 +9.6%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 08:31",
+   "code": "002086",
+   "name": "东方海洋",
+   "side": "SELL",
+   "qty": 100,
+   "price": 6.267,
+   "reason": "止盈 +7.3%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 08:31",
+   "code": "002131",
+   "name": "利欧股份",
+   "side": "SELL",
+   "qty": 100,
+   "price": 5.08,
+   "reason": "止盈 +8.1%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 08:31",
+   "code": "600758",
+   "name": "辽宁能源",
+   "side": "BUY",
+   "qty": 100,
+   "price": 2.786,
+   "reason": "strong 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 08:31",
+   "code": "920670",
+   "name": "数字人",
+   "side": "BUY",
+   "qty": 900,
+   "price": 12.405,
+   "reason": "strongbuy 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 08:31",
+   "code": "600802",
+   "name": "福建水泥",
+   "side": "BUY",
+   "qty": 100,
+   "price": 5.331,
+   "reason": "strongbuy 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 08:31",
+   "code": "002197",
+   "name": "证通电子",
+   "side": "SELL",
+   "qty": 100,
+   "price": 12.335,
+   "reason": "止盈 +13.2%",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 08:31",
+   "code": "300809",
+   "name": "华辰装备",
+   "side": "SELL",
+   "qty": 200,
+   "price": 23.413,
+   "reason": "止盈 +9.6%",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 08:31",
+   "code": "002086",
+   "name": "东方海洋",
+   "side": "SELL",
+   "qty": 100,
+   "price": 6.267,
+   "reason": "止盈 +7.3%",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 08:31",
+   "code": "920670",
+   "name": "数字人",
+   "side": "BUY",
+   "qty": 400,
+   "price": 12.405,
+   "reason": "strongbuy 信号买入",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-11",
+   "ts": "2026-12-11 08:31",
+   "code": "002331",
+   "name": "皖通科技",
+   "side": "BUY",
+   "qty": 100,
+   "price": 8.076,
+   "reason": "strongbuy 信号买入",
+   "account": "cloud-sat-B"
   }
  ],
- "last_run_date": "2026-12-10"
+ "last_run_date": "2026-12-11"
 }
