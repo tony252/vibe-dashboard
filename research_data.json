@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-10",
-  "updated_at": "2026-12-11 12:03:07",
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11 16:33:50",
   "stats": {
-    "processed": 37,
+    "processed": 7,
     "alerts": 0,
-    "filtered": 15
+    "filtered": 7
   },
   "events": [
     {
-      "time": "2026-12-11 11:56",
+      "time": "2026-12-11 08:31",
       "type": "archive",
-      "title": "000530，2连板！刚扛完一轮跌停潮，行情大反转，股民：“开门，我还没上车啊”",
-      "content": "来源：华夏时报 12月11日，冰山冷热（000530）开盘不久便强势封上涨停，收获2连板，截至发稿，报12.89元，涨幅9.98%，成交额超13亿元。",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkctqzt5016168.shtml",
+      "title": "12月11日投资避雷针：美股三大指数均大跌约3% 科技股抛售加剧",
+      "content": "①中汽协发布数据显示，11月燃油车市场同比跌幅超五成；\n②6天3板东信和平表示，截至目前尚未产生后量子密码领域相关收入；\n③美股三大指数均大跌约3%，科技股抛售加剧，英伟达逼近年内低点。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2559244",
       "stocks": [
         {
-          "name": "冰山冷热",
-          "code": "000530",
-          "match_reason": "直接提及[冰山冷热]（选股推荐）"
+          "name": "东信和平",
+          "code": "002017",
+          "match_reason": "直接提及[东信和平]（选股推荐）"
         }
       ],
       "verification": {
@@ -27,80 +27,17 @@
       }
     },
     {
-      "time": "2026-12-11 11:55",
+      "time": "2026-12-11 08:24",
       "type": "archive",
-      "title": "光大期货：12月11日有色金属日报",
-      "content": "铜： （展大鹏，从业资格号：F3013795；交易咨询资格号：Z0013582） 隔夜内外铜价震荡走弱，国内现货铜进口窗口持续打开，Comex-LME铜价差将至0美元/吨附近。",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-11/doc-inkctqzm3395164.shtml",
+      "title": "券商晨会精华：关注食品饮料龙头盈利韧性",
+      "content": "中信证券认为，关注食品饮料龙头盈利韧性；中信建投认为，医美服务市场仍有很大空间；华西证券认为，把握国产算力替代机遇。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2559245",
       "stocks": [
         {
-          "name": "天山电子",
-          "code": "301379",
-          "match_reason": "直接提及[天山电子]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-11 11:07",
-      "type": "archive",
-      "title": "家电股今早普遍上涨 海尔智家及海信家电均涨逾3%",
-      "content": "家电股今早普遍上涨 ，截至发稿，海尔智家（06690）上涨3.06%，报22.24港元；海信家电（00921）上涨2.50%，报18.85港元；TCL电子（01070）上涨2.47%，报15...",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-11/doc-inkctqzt4980629.shtml",
-      "stocks": [
-        {
-          "name": "海尔智家",
-          "code": "600690",
-          "match_reason": "直接提及[海尔智家]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-10 19:25",
-      "type": "archive",
-      "title": "五粮液会员店APP上线！吃喝板块掀涨停潮，食品饮料ETF华宝（515710）标的指数收涨超2%",
-      "content": "吃喝板块今日（12月10日）继续猛攻！截至收盘，千禾味业、酒鬼酒、一鸣食品、舍得酒业、会稽山涨停，贵州茅台、五粮液、泸州老窖、山西汾酒、洋河股份等集体上攻。",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/money/fund/etf/2026-12-10/doc-inkcsayc3698713.shtml",
-      "stocks": [
-        {
-          "name": "泸州老窖",
-          "code": "000568",
-          "match_reason": "直接提及[泸州老窖]（选股推荐）"
-        },
-        {
-          "name": "山西汾酒",
-          "code": "600809",
-          "match_reason": "直接提及[山西汾酒]（选股推荐）"
-        },
-        {
-          "name": "贵州茅台",
-          "code": "600519",
-          "match_reason": "直接提及[贵州茅台]（选股推荐）"
-        },
-        {
-          "name": "会稽山",
-          "code": "601579",
-          "match_reason": "直接提及[会稽山]（选股推荐）"
-        },
-        {
-          "name": "千禾味业",
-          "code": "603027",
-          "match_reason": "直接提及[千禾味业]（选股推荐）"
-        },
-        {
-          "name": "酒鬼酒",
-          "code": "000799",
-          "match_reason": "直接提及[酒鬼酒]（选股推荐）"
+          "name": "中信证券",
+          "code": "600030",
+          "match_reason": "直接提及[中信证券]（选股推荐）"
         }
       ],
       "verification": {
@@ -120,25 +57,6 @@
           "name": "天娱数科",
           "code": "002354",
           "match_reason": "直接提及[天娱数科]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-10 17:35",
-      "type": "archive",
-      "title": "3连涨停！603360，紧急公告！",
-      "content": "股价连续3个交易日涨停，百傲化学紧急公告。 12月10日盘后，百傲化学（603360）公告，12月10日，公司股票收盘价格再次涨停，为继12月8日和12月9日两次涨停后的第三次涨停。...",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/stock/zqgd/2026-12-10/doc-inkcrwsp5434809.shtml",
-      "stocks": [
-        {
-          "name": "百傲化学",
-          "code": "603360",
-          "match_reason": "直接提及[百傲化学]（选股推荐）"
         }
       ],
       "verification": {
@@ -241,116 +159,6 @@
         "memory": false,
         "source": true
       }
-    },
-    {
-      "time": "2026-12-09 17:35",
-      "type": "archive",
-      "title": "【焦点复盘】市场普涨次日现缩量调整，华为算力链大面积退潮，旅游酒店板块逆势走强",
-      "content": "①连板晋级率近四成，投机小票内部持续缩圈抱团，量子科技概念龙头电科网安晋级5连板，华为算力概念深圳华强、四川长虹双双跌停； ②沪指在内多个指数日线MACD、KDJ仍处金叉状态，若能持续站稳10日线上方，则当前的修复性反弹趋势仍有望延续。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2557468",
-      "stocks": [
-        {
-          "name": "四川长虹",
-          "code": "600839",
-          "match_reason": "直接提及[四川长虹]（选股推荐）"
-        },
-        {
-          "name": "电科网安",
-          "code": "002268",
-          "match_reason": "直接提及[电科网安]（选股推荐）"
-        },
-        {
-          "name": "深圳华强",
-          "code": "000062",
-          "match_reason": "直接提及[深圳华强]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-09 17:28",
-      "type": "archive",
-      "title": "又一煤炭股创新高！年涨幅跑赢九成A股，今日新高股盘点，这些方向热度较高",
-      "content": "①今日，陕西煤业创历史新高，成为继中国神华11月下旬创19年新高之后，煤炭板块又一只创新高的个股。\n②陕西煤业近期融资余额位于历史较低水平，11月26日一度降至3.51亿元，创近十年新低。\n③市场累计共有24只个股盘中创下年内新高，医药生物、家用电器、农林牧渔股数量较多。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2557463",
-      "stocks": [
-        {
-          "name": "中国神华",
-          "code": "601088",
-          "match_reason": "直接提及[中国神华]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-09 16:45",
-      "type": "archive",
-      "title": "【每日收评】创业板指震荡走低跌超1%，两市成交额不足1.5万亿，量子科技概念股午后爆发",
-      "content": "①今日市场震荡调整，三大指数全线收跌，创业板指跌超1%，量能进一步萎缩至1.42万亿，观望情绪依旧浓厚；\n②盘面上，市场热点快速轮动，量子科技概念逆势爆发，人形机器人、芯片产业链持续活跃，另一方面，华为概念股陷入调整，华映科技、四川长虹等人气股跌停。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2557394",
-      "stocks": [
-        {
-          "name": "华映科技",
-          "code": "000536",
-          "match_reason": "直接提及[华映科技]（选股推荐）"
-        },
-        {
-          "name": "四川长虹",
-          "code": "600839",
-          "match_reason": "直接提及[四川长虹]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-09 12:32",
-      "type": "archive",
-      "title": "【午报】深成指与创业板指双双跌超1%，全市场超4800股飘绿，机器人概念股持续活跃",
-      "content": "①今日早盘市场震荡整理，创业板指与深成指双双跌超1%，超4800股飘绿，其中机器人概念延续强势，光刻机板块逆势走强；\n②个股层面，早盘涨停数量为31家，炸板率为45%，连板股数量为9家，西安饮食、银宝山新3连板。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2557077",
-      "stocks": [
-        {
-          "name": "西安饮食",
-          "code": "000721",
-          "match_reason": "直接提及[西安饮食]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-09 08:37",
-      "type": "archive",
-      "title": "券商晨会精华：把握反弹窗口，聚焦国产链与物理AI",
-      "content": "中信证券认为，把握反弹窗口，聚焦国产链与物理AI；中信建投认为，AIDC交付受上游多重瓶颈制约，关注2027-2028年缺口对产业链影响；中金公司认为，酒店行业经历不一样的复苏，一样的成长。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2556835",
-      "stocks": [
-        {
-          "name": "中信证券",
-          "code": "600030",
-          "match_reason": "直接提及[中信证券]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
     }
   ],
   "keywords": {
@@ -387,164 +195,45 @@
       "现金管理"
     ]
   },
-  "mode": "scan",
+  "mode": "report",
   "week": 50,
   "stock_meta": {
-    "002268": "2026-12-10 18:17",
-    "600030": "2026-12-10 18:17",
-    "600839": "2026-12-10 18:17",
-    "603360": "2026-12-10 18:17",
-    "000555": "2026-12-10 18:17",
-    "601688": "2026-12-10 18:17",
-    "000062": "2026-12-10 18:17",
-    "601088": "2026-12-10 18:17",
-    "000536": "2026-12-10 18:17",
-    "000721": "2026-12-10 18:17",
-    "000668": "2026-12-10 18:17",
-    "603166": "2026-12-10 18:17",
-    "601579": "2026-12-10 18:17",
-    "605338": "2026-12-10 18:17",
-    "603118": "2026-12-10 18:17",
-    "000568": "2026-12-10 20:05",
-    "600809": "2026-12-10 20:05",
-    "600519": "2026-12-10 20:05",
-    "603027": "2026-12-10 20:05",
-    "000799": "2026-12-10 20:05",
-    "000530": "2026-12-11 12:06",
-    "301379": "2026-12-11 12:06",
-    "600690": "2026-12-11 12:06",
-    "002354": "2026-12-11 12:06"
+    "600030": "2026-12-11 16:33",
+    "002017": "2026-12-11 16:33",
+    "002354": "2026-12-11 16:33",
+    "002086": "2026-12-11 16:33",
+    "002696": "2026-12-11 16:33",
+    "000530": "2026-12-11 16:33",
+    "000721": "2026-12-11 16:33",
+    "000555": "2026-12-11 16:33",
+    "002268": "2026-12-11 16:33",
+    "601688": "2026-12-11 16:33",
+    "000668": "2026-12-11 16:33",
+    "603166": "2026-12-11 16:33",
+    "000888": "2026-12-11 16:33",
+    "002868": "2026-12-11 16:33",
+    "300789": "2026-12-11 16:33"
   },
   "watchlist": [
-    {
-      "name": "冰山冷热",
-      "code": "000530",
-      "keywords": "直接提及[冰山冷热]（选股推荐）",
-      "reason": "新闻提及 | 2次",
-      "source": "event",
-      "selected_at": "2026-12-11 12:06",
-      "first_seen": "2026-12-11 12:06",
-      "is_new": true
-    },
-    {
-      "name": "西安饮食",
-      "code": "000721",
-      "keywords": "直接提及[西安饮食]（选股推荐）",
-      "reason": "新闻提及 | 2次",
-      "source": "event",
-      "selected_at": "2026-12-11 12:06",
-      "first_seen": "2026-12-10 18:17",
-      "is_new": false
-    },
-    {
-      "name": "电科网安",
-      "code": "002268",
-      "keywords": "直接提及[电科网安]（选股推荐）",
-      "reason": "新闻提及 | 2次",
-      "source": "event",
-      "selected_at": "2026-12-11 12:06",
-      "first_seen": "2026-12-10 18:17",
-      "is_new": false
-    },
     {
       "name": "中信证券",
       "code": "600030",
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-11 12:06",
-      "first_seen": "2026-12-10 18:17",
-      "is_new": false
-    },
-    {
-      "name": "四川长虹",
-      "code": "600839",
-      "keywords": "直接提及[四川长虹]（选股推荐）",
-      "reason": "新闻提及 | 2次",
-      "source": "event",
-      "selected_at": "2026-12-11 12:06",
-      "first_seen": "2026-12-10 18:17",
-      "is_new": false
-    },
-    {
-      "name": "天山电子",
-      "code": "301379",
-      "keywords": "直接提及[天山电子]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-11 12:06",
-      "first_seen": "2026-12-11 12:06",
+      "selected_at": "2026-12-11 16:33",
+      "first_seen": "2026-12-11 16:33",
       "is_new": true
     },
     {
-      "name": "海尔智家",
-      "code": "600690",
-      "keywords": "直接提及[海尔智家]（选股推荐）",
+      "name": "东信和平",
+      "code": "002017",
+      "keywords": "直接提及[东信和平]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-11 12:06",
-      "first_seen": "2026-12-11 12:06",
+      "selected_at": "2026-12-11 16:33",
+      "first_seen": "2026-12-11 16:33",
       "is_new": true
-    },
-    {
-      "name": "泸州老窖",
-      "code": "000568",
-      "keywords": "直接提及[泸州老窖]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-11 12:06",
-      "first_seen": "2026-12-10 20:05",
-      "is_new": false
-    },
-    {
-      "name": "山西汾酒",
-      "code": "600809",
-      "keywords": "直接提及[山西汾酒]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-11 12:06",
-      "first_seen": "2026-12-10 20:05",
-      "is_new": false
-    },
-    {
-      "name": "贵州茅台",
-      "code": "600519",
-      "keywords": "直接提及[贵州茅台]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-11 12:06",
-      "first_seen": "2026-12-10 20:05",
-      "is_new": false
-    },
-    {
-      "name": "会稽山",
-      "code": "601579",
-      "keywords": "直接提及[会稽山]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-11 12:06",
-      "first_seen": "2026-12-10 18:17",
-      "is_new": false
-    },
-    {
-      "name": "千禾味业",
-      "code": "603027",
-      "keywords": "直接提及[千禾味业]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-11 12:06",
-      "first_seen": "2026-12-10 20:05",
-      "is_new": false
-    },
-    {
-      "name": "酒鬼酒",
-      "code": "000799",
-      "keywords": "直接提及[酒鬼酒]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-11 12:06",
-      "first_seen": "2026-12-10 20:05",
-      "is_new": false
     },
     {
       "name": "天娱数科",
@@ -552,19 +241,129 @@
       "keywords": "直接提及[天娱数科]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-11 12:06",
-      "first_seen": "2026-12-11 12:06",
+      "selected_at": "2026-12-11 16:33",
+      "first_seen": "2026-12-11 16:33",
       "is_new": true
     },
     {
-      "name": "百傲化学",
-      "code": "603360",
-      "keywords": "直接提及[百傲化学]（选股推荐）",
+      "name": "东方海洋",
+      "code": "002086",
+      "keywords": "直接提及[东方海洋]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-11 12:06",
-      "first_seen": "2026-12-10 18:17",
-      "is_new": false
+      "selected_at": "2026-12-11 16:33",
+      "first_seen": "2026-12-11 16:33",
+      "is_new": true
+    },
+    {
+      "name": "百洋股份",
+      "code": "002696",
+      "keywords": "直接提及[百洋股份]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-11 16:33",
+      "first_seen": "2026-12-11 16:33",
+      "is_new": true
+    },
+    {
+      "name": "冰山冷热",
+      "code": "000530",
+      "keywords": "直接提及[冰山冷热]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-11 16:33",
+      "first_seen": "2026-12-11 16:33",
+      "is_new": true
+    },
+    {
+      "name": "西安饮食",
+      "code": "000721",
+      "keywords": "直接提及[西安饮食]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-11 16:33",
+      "first_seen": "2026-12-11 16:33",
+      "is_new": true
+    },
+    {
+      "name": "神州信息",
+      "code": "000555",
+      "keywords": "直接提及[神州信息]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-11 16:33",
+      "first_seen": "2026-12-11 16:33",
+      "is_new": true
+    },
+    {
+      "name": "电科网安",
+      "code": "002268",
+      "keywords": "直接提及[电科网安]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-11 16:33",
+      "first_seen": "2026-12-11 16:33",
+      "is_new": true
+    },
+    {
+      "name": "华泰证券",
+      "code": "601688",
+      "keywords": "直接提及[华泰证券]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-11 16:33",
+      "first_seen": "2026-12-11 16:33",
+      "is_new": true
+    },
+    {
+      "name": "荣丰控股",
+      "code": "000668",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.95%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-11 16:33",
+      "first_seen": "2026-12-11 16:33",
+      "is_new": true
+    },
+    {
+      "name": "福达股份",
+      "code": "603166",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.97\">涨幅9.97%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.22%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-11 16:33",
+      "first_seen": "2026-12-11 16:33",
+      "is_new": true
+    },
+    {
+      "name": "峨眉山Ａ",
+      "code": "000888",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率9.12%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-11 16:33",
+      "first_seen": "2026-12-11 16:33",
+      "is_new": true
+    },
+    {
+      "name": "绿康生化",
+      "code": "002868",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率8.82%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-11 16:33",
+      "first_seen": "2026-12-11 16:33",
+      "is_new": true
+    },
+    {
+      "name": "唐源电气",
+      "code": "300789",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"11.91\">涨幅11.91%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.15%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-11 16:33",
+      "first_seen": "2026-12-11 16:33",
+      "is_new": true
     }
   ]
 }
