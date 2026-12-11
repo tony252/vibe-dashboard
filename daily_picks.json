@@ -480246,5 +480246,220 @@
         }
       ]
     }
+  },
+  "2026-12-11": {
+    "高欣资金净流入": {
+      "time": "08:49",
+      "picks": [
+        {
+          "code": "000858",
+          "name": "五粮液",
+          "net_amount_5d": -359307.0,
+          "net_ratio_avg": -0.54,
+          "positive_days": 2,
+          "change_pct": 0.78,
+          "price": 10736.06,
+          "score": 10.59
+        },
+        {
+          "code": "000066",
+          "name": "中国长城",
+          "net_amount_5d": -257315.0,
+          "net_ratio_avg": -0.94,
+          "positive_days": 2,
+          "change_pct": 0.59,
+          "price": 3165.49,
+          "score": 10.44
+        },
+        {
+          "code": "000001",
+          "name": "平安银行",
+          "net_amount_5d": -2579844.0,
+          "net_ratio_avg": -0.6,
+          "positive_days": 2,
+          "change_pct": 0.49,
+          "price": 3652.71,
+          "score": 10.37
+        },
+        {
+          "code": "000002",
+          "name": "万科A",
+          "net_amount_5d": -2579290.0,
+          "net_ratio_avg": -0.6,
+          "positive_days": 2,
+          "change_pct": 0.48,
+          "price": 3830.19,
+          "score": 10.36
+        },
+        {
+          "code": "000961",
+          "name": "中南建设",
+          "net_amount_5d": -329803.0,
+          "net_ratio_avg": -1.07,
+          "positive_days": 2,
+          "change_pct": 0.42,
+          "price": 4178.58,
+          "score": 10.31
+        },
+        {
+          "code": "000063",
+          "name": "中兴通讯",
+          "net_amount_5d": -299436.0,
+          "net_ratio_avg": -0.74,
+          "positive_days": 2,
+          "change_pct": 0.21,
+          "price": 3648.35,
+          "score": 10.16
+        },
+        {
+          "code": "000100",
+          "name": "TCL科技",
+          "net_amount_5d": -1489510.0,
+          "net_ratio_avg": -0.93,
+          "positive_days": 2,
+          "change_pct": 0.22,
+          "price": 5864.96,
+          "score": 10.16
+        }
+      ]
+    },
+    "杰克船长": {
+      "time": "08:49",
+      "picks": [
+        {
+          "name": "荣丰控股",
+          "code": "000668",
+          "price": "14.220",
+          "change": 9.977,
+          "turnover": "4.95384",
+          "score": 108,
+          "limit_score": 33,
+          "total": 108,
+          "level": "⭐⭐⭐强力🔥",
+          "action": "重仓30%",
+          "rules": [
+            "换手温和",
+            "强势",
+            "价格适中",
+            "上涨趋势",
+            "🔥涨停信号",
+            "站上MA5"
+          ],
+          "change_val": 9.977,
+          "chan_score": 0,
+          "chan_buy": null,
+          "chan_buy_price": "14.220",
+          "chan_bottom_div": null,
+          "chan_confidence": 0,
+          "final_score": 108
+        },
+        {
+          "name": "福达股份",
+          "code": "603166",
+          "price": "12.130",
+          "change": 9.973,
+          "turnover": "5.22141",
+          "score": 108,
+          "limit_score": 33,
+          "total": 108,
+          "level": "⭐⭐⭐强力🔥",
+          "action": "重仓30%",
+          "rules": [
+            "换手温和",
+            "强势",
+            "价格适中",
+            "上涨趋势",
+            "🔥涨停信号",
+            "站上MA5"
+          ],
+          "change_val": 9.973,
+          "chan_score": 0,
+          "chan_buy": null,
+          "chan_buy_price": "12.130",
+          "chan_bottom_div": null,
+          "chan_confidence": 0,
+          "final_score": 108
+        },
+        {
+          "name": "峨眉山Ａ",
+          "code": "000888",
+          "price": "13.110",
+          "change": 9.983,
+          "turnover": "9.11836",
+          "score": 104,
+          "limit_score": 33,
+          "total": 104,
+          "level": "⭐⭐⭐强力🔥",
+          "action": "重仓30%",
+          "rules": [
+            "换手适中",
+            "强势",
+            "价格适中",
+            "上涨趋势",
+            "🔥涨停信号",
+            "站上MA5"
+          ],
+          "change_val": 9.983,
+          "chan_score": 0,
+          "chan_buy": null,
+          "chan_buy_price": "13.110",
+          "chan_bottom_div": null,
+          "chan_confidence": 0,
+          "final_score": 104
+        },
+        {
+          "name": "唐源电气",
+          "code": "300789",
+          "price": "14.750",
+          "change": 11.912,
+          "turnover": "6.15113",
+          "score": 103,
+          "limit_score": 33,
+          "total": 103,
+          "level": "⭐⭐⭐强力🔥",
+          "action": "重仓30%",
+          "rules": [
+            "换手温和",
+            "价格适中",
+            "上涨趋势",
+            "🔥涨停信号",
+            "站上MA5"
+          ],
+          "change_val": 11.912,
+          "chan_score": 0,
+          "chan_buy": null,
+          "chan_buy_price": "14.750",
+          "chan_bottom_div": null,
+          "chan_confidence": 0,
+          "final_score": 103
+        },
+        {
+          "name": "华宝股份",
+          "code": "300741",
+          "price": "22.670",
+          "change": 11.565,
+          "turnover": "6.00572",
+          "score": 103,
+          "limit_score": 33,
+          "total": 103,
+          "level": "⭐⭐⭐强力🔥",
+          "action": "重仓30%",
+          "rules": [
+            "换手温和",
+            "价格适中",
+            "上涨趋势",
+            "🔥涨停信号",
+            "站上MA5"
+          ],
+          "change_val": 11.565,
+          "chan_score": 0,
+          "chan_buy": null,
+          "chan_buy_price": "22.670",
+          "chan_bottom_div": null,
+          "chan_confidence": 0,
+          "final_score": 103
+        }
+      ]
+    }
   }
 }
