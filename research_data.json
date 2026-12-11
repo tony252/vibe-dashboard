@@ -1,12 +1,69 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10 20:02:56",
+  "updated_at": "2026-12-11 12:03:07",
   "stats": {
-    "processed": 26,
+    "processed": 37,
     "alerts": 0,
-    "filtered": 10
+    "filtered": 15
   },
   "events": [
+    {
+      "time": "2026-12-11 11:56",
+      "type": "archive",
+      "title": "000530，2连板！刚扛完一轮跌停潮，行情大反转，股民：“开门，我还没上车啊”",
+      "content": "来源：华夏时报 12月11日，冰山冷热（000530）开盘不久便强势封上涨停，收获2连板，截至发稿，报12.89元，涨幅9.98%，成交额超13亿元。",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkctqzt5016168.shtml",
+      "stocks": [
+        {
+          "name": "冰山冷热",
+          "code": "000530",
+          "match_reason": "直接提及[冰山冷热]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-11 11:55",
+      "type": "archive",
+      "title": "光大期货：12月11日有色金属日报",
+      "content": "铜： （展大鹏，从业资格号：F3013795；交易咨询资格号：Z0013582） 隔夜内外铜价震荡走弱，国内现货铜进口窗口持续打开，Comex-LME铜价差将至0美元/吨附近。",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-11/doc-inkctqzm3395164.shtml",
+      "stocks": [
+        {
+          "name": "天山电子",
+          "code": "301379",
+          "match_reason": "直接提及[天山电子]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-11 11:07",
+      "type": "archive",
+      "title": "家电股今早普遍上涨 海尔智家及海信家电均涨逾3%",
+      "content": "家电股今早普遍上涨 ，截至发稿，海尔智家（06690）上涨3.06%，报22.24港元；海信家电（00921）上涨2.50%，报18.85港元；TCL电子（01070）上涨2.47%，报15...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-11/doc-inkctqzt4980629.shtml",
+      "stocks": [
+        {
+          "name": "海尔智家",
+          "code": "600690",
+          "match_reason": "直接提及[海尔智家]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-10 19:25",
       "type": "archive",
@@ -52,6 +109,25 @@
       }
     },
     {
+      "time": "2026-12-10 17:47",
+      "type": "archive",
+      "title": "【数据看盘】三只半导体ETF均刷新历史天量，多路资金联手抢筹天娱数科",
+      "content": "①中韩半导体ETF华泰柏瑞成交额为456亿元，科创半导体ETF华夏成交额为265亿元，科创半导体设备ETF华泰柏瑞成交额为66亿元，均刷新最高纪录。\n②天娱数科获国泰海通证券上海江苏路营业部买入1.42亿，同时开源证券西安西大街营业部买入1.06亿，深股通买入3193万。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2558741",
+      "stocks": [
+        {
+          "name": "天娱数科",
+          "code": "002354",
+          "match_reason": "直接提及[天娱数科]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
       "time": "2026-12-10 17:35",
       "type": "archive",
       "title": "3连涨停！603360，紧急公告！",
@@ -63,6 +139,35 @@
           "name": "百傲化学",
           "code": "603360",
           "match_reason": "直接提及[百傲化学]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-10 17:08",
+      "type": "archive",
+      "title": "【焦点复盘】科创50午后跳水回落涨0.44%，3只半导体ETF齐创历史天量，旅游酒店板块持续火热",
+      "content": "①连板晋级率40%，高位股投机情绪回暖，百洋股份、冰山冷热、盛剑科技等前期人气股反包涨停，东方海洋连续分歧转一致创阶段新高；②半导体产业链全天巨震分歧，多只半导体设备ETF炸板回落，中韩半导体ETF华泰柏瑞等3只ETF刷新历史天量。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2558698",
+      "stocks": [
+        {
+          "name": "东方海洋",
+          "code": "002086",
+          "match_reason": "直接提及[东方海洋]（选股推荐）"
+        },
+        {
+          "name": "百洋股份",
+          "code": "002696",
+          "match_reason": "直接提及[百洋股份]（选股推荐）"
+        },
+        {
+          "name": "冰山冷热",
+          "code": "000530",
+          "match_reason": "直接提及[冰山冷热]（选股推荐）"
         }
       ],
       "verification": {
@@ -304,16 +409,30 @@
     "600809": "2026-12-10 20:05",
     "600519": "2026-12-10 20:05",
     "603027": "2026-12-10 20:05",
-    "000799": "2026-12-10 20:05"
+    "000799": "2026-12-10 20:05",
+    "000530": "2026-12-11 12:06",
+    "301379": "2026-12-11 12:06",
+    "600690": "2026-12-11 12:06",
+    "002354": "2026-12-11 12:06"
   },
   "watchlist": [
+    {
+      "name": "冰山冷热",
+      "code": "000530",
+      "keywords": "直接提及[冰山冷热]（选股推荐）",
+      "reason": "新闻提及 | 2次",
+      "source": "event",
+      "selected_at": "2026-12-11 12:06",
+      "first_seen": "2026-12-11 12:06",
+      "is_new": true
+    },
     {
       "name": "西安饮食",
       "code": "000721",
       "keywords": "直接提及[西安饮食]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-10 20:05",
+      "selected_at": "2026-12-11 12:06",
       "first_seen": "2026-12-10 18:17",
       "is_new": false
     },
@@ -323,7 +442,7 @@
       "keywords": "直接提及[电科网安]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-10 20:05",
+      "selected_at": "2026-12-11 12:06",
       "first_seen": "2026-12-10 18:17",
       "is_new": false
     },
@@ -333,7 +452,7 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-10 20:05",
+      "selected_at": "2026-12-11 12:06",
       "first_seen": "2026-12-10 18:17",
       "is_new": false
     },
@@ -343,9 +462,29 @@
       "keywords": "直接提及[四川长虹]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-10 20:05",
+      "selected_at": "2026-12-11 12:06",
       "first_seen": "2026-12-10 18:17",
       "is_new": false
+    },
+    {
+      "name": "天山电子",
+      "code": "301379",
+      "keywords": "直接提及[天山电子]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-11 12:06",
+      "first_seen": "2026-12-11 12:06",
+      "is_new": true
+    },
+    {
+      "name": "海尔智家",
+      "code": "600690",
+      "keywords": "直接提及[海尔智家]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-11 12:06",
+      "first_seen": "2026-12-11 12:06",
+      "is_new": true
     },
     {
       "name": "泸州老窖",
@@ -353,9 +492,9 @@
       "keywords": "直接提及[泸州老窖]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 20:05",
+      "selected_at": "2026-12-11 12:06",
       "first_seen": "2026-12-10 20:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "山西汾酒",
@@ -363,9 +502,9 @@
       "keywords": "直接提及[山西汾酒]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 20:05",
+      "selected_at": "2026-12-11 12:06",
       "first_seen": "2026-12-10 20:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "贵州茅台",
@@ -373,9 +512,9 @@
       "keywords": "直接提及[贵州茅台]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 20:05",
+      "selected_at": "2026-12-11 12:06",
       "first_seen": "2026-12-10 20:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "会稽山",
@@ -383,7 +522,7 @@
       "keywords": "直接提及[会稽山]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 20:05",
+      "selected_at": "2026-12-11 12:06",
       "first_seen": "2026-12-10 18:17",
       "is_new": false
     },
@@ -393,9 +532,9 @@
       "keywords": "直接提及[千禾味业]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 20:05",
+      "selected_at": "2026-12-11 12:06",
       "first_seen": "2026-12-10 20:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "酒鬼酒",
@@ -403,8 +542,18 @@
       "keywords": "直接提及[酒鬼酒]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 20:05",
+      "selected_at": "2026-12-11 12:06",
       "first_seen": "2026-12-10 20:05",
+      "is_new": false
+    },
+    {
+      "name": "天娱数科",
+      "code": "002354",
+      "keywords": "直接提及[天娱数科]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-11 12:06",
+      "first_seen": "2026-12-11 12:06",
       "is_new": true
     },
     {
@@ -413,47 +562,7 @@
       "keywords": "直接提及[百傲化学]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-10 20:05",
-      "first_seen": "2026-12-10 18:17",
-      "is_new": false
-    },
-    {
-      "name": "神州信息",
-      "code": "000555",
-      "keywords": "直接提及[神州信息]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-10 20:05",
-      "first_seen": "2026-12-10 18:17",
-      "is_new": false
-    },
-    {
-      "name": "华泰证券",
-      "code": "601688",
-      "keywords": "直接提及[华泰证券]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-10 20:05",
-      "first_seen": "2026-12-10 18:17",
-      "is_new": false
-    },
-    {
-      "name": "深圳华强",
-      "code": "000062",
-      "keywords": "直接提及[深圳华强]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-10 20:05",
-      "first_seen": "2026-12-10 18:17",
-      "is_new": false
-    },
-    {
-      "name": "中国神华",
-      "code": "601088",
-      "keywords": "直接提及[中国神华]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-10 20:05",
+      "selected_at": "2026-12-11 12:06",
       "first_seen": "2026-12-10 18:17",
       "is_new": false
     }
