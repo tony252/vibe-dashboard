@@ -1,4 +1,41 @@
 {
- "date": "2026-12-10",
- "picks": []
+ "date": "2026-12-11",
+ "picks": [
+  {
+   "code": "600285",
+   "name": "羚锐制药",
+   "price": 26.2,
+   "change_pct": 0.77,
+   "change_5d": 6.5,
+   "dist_52w_pct": -0.98,
+   "break_pct": 0.77,
+   "dev25_pct": 8.67,
+   "ma25": 24.11,
+   "ma60": 21.94,
+   "trend": true,
+   "amount_5d_yi": 20.23,
+   "consec_days": 1,
+   "score": 8.0,
+   "tag": "fourweek",
+   "reason": "近52周高-1.0% | 4周新高+0.8% | 偏离25日线+8.7% | 连续1日 | 5日均额20.2亿"
+  },
+  {
+   "code": "600419",
+   "name": "天润乳业",
+   "price": 10.02,
+   "change_pct": 0.2,
+   "change_5d": 4.05,
+   "dist_52w_pct": -3.84,
+   "break_pct": 0.1,
+   "dev25_pct": 4.01,
+   "ma25": 9.63,
+   "ma60": 9.23,
+   "trend": true,
+   "amount_5d_yi": 7.5,
+   "consec_days": 1,
+   "score": 2.3,
+   "tag": "fourweek",
+   "reason": "近52周高-3.8% | 4周新高+0.1% | 偏离25日线+4.0% | 连续1日 | 5日均额7.5亿"
+  }
+ ]
 }
