@@ -1,40 +1,18 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "window_days": 8,
  "formula": "{================ 四周新高（近52周高 + 温和突破 + 连续5日）================}\nN52:=250; N4W:=20;\nHH52:=HHV(H,N52);                         {近52周最高价}\nNEAR52:=C>=HH52*0.95;                     {收盘在近一年高位(距高≤5%)}\nBRKREF:=HHV(REF(C,1),N4W);                {前20日(4周)最高收盘}\nBRK:=C>BRKREF;                           {今日创4周新高}\nGENTLE:=C/BRKREF<=1.035;                 {突破幅度≤3.5%(温和，不透支)}\nMA25V:=MA(C,25);\nIND25:=C/MA25V>0.92 AND C/MA25V<1.12;    {不远离25日线(±区间)}\nTREND:=MA(C,25)>MA(C,60);                {中期多头}\nAMT5:=MA(VOL,5)*C*100/1e8;               {近5日均额(亿)}\nLIQ:=AMT5>=1;                            {流动性过滤}\nHOLD:=COUNT(C>=BRKREF,5)=5;              {连续5日收盘守住突破位(未回落)}\nXG:=NEAR52 AND BRK AND GENTLE AND IND25 AND TREND AND LIQ AND HOLD;\n{说明：本公式为日线形态，与 gen_fourweek_newhigh.py 口径一致；北交所流动性多数不达标自然剔除。}",
  "dates": [
-  "2026-12-01",
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
  "data": {
-  "2026-12-01": [
-   {
-    "code": "600177",
-    "name": "雅戈尔",
-    "price": 9.24,
-    "change_pct": 2.1,
-    "change_5d": 2.78,
-    "dist_52w_pct": -0.65,
-    "break_pct": 0.87,
-    "dev25_pct": 7.04,
-    "ma25": 8.63,
-    "ma60": 8.45,
-    "trend": true,
-    "amount_5d_yi": 21.49,
-    "consec_days": 1,
-    "score": 8.7,
-    "tag": "fourweek",
-    "reason": "近52周高-0.6% | 4周新高+0.9% | 偏离25日线+7.0% | 连续1日 | 5日均额21.5亿",
-    "days_since": 7,
-    "post_change_pct": 2.27
-   }
-  ],
   "2026-12-02": [],
   "2026-12-03": [],
   "2026-12-04": [],
@@ -56,8 +34,8 @@
     "score": 10.0,
     "tag": "fourweek",
     "reason": "近52周高+0.0% | 4周新高+0.8% | 偏离25日线+3.2% | 连续1日 | 5日均额15.2亿",
-    "days_since": 3,
-    "post_change_pct": -1.83
+    "days_since": 4,
+    "post_change_pct": -1.99
    },
    {
     "code": "002142",
@@ -76,8 +54,8 @@
     "score": 6.2,
     "tag": "fourweek",
     "reason": "近52周高-1.9% | 4周新高+0.8% | 偏离25日线+3.2% | 连续1日 | 5日均额57.8亿",
-    "days_since": 3,
-    "post_change_pct": -1.01
+    "days_since": 4,
+    "post_change_pct": -0.89
    },
    {
     "code": "603198",
@@ -96,8 +74,8 @@
     "score": 4.3,
     "tag": "fourweek",
     "reason": "近52周高-2.8% | 4周新高+3.1% | 偏离25日线+8.1% | 连续1日 | 5日均额23.0亿",
-    "days_since": 3,
-    "post_change_pct": -1.7
+    "days_since": 4,
+    "post_change_pct": -1.64
    },
    {
     "code": "603338",
@@ -116,8 +94,8 @@
     "score": 2.7,
     "tag": "fourweek",
     "reason": "近52周高-3.6% | 4周新高+0.7% | 偏离25日线+5.3% | 连续1日 | 5日均额12.8亿",
-    "days_since": 3,
-    "post_change_pct": 2.97
+    "days_since": 4,
+    "post_change_pct": 3.81
    }
   ],
   "2026-12-08": [
@@ -138,8 +116,8 @@
     "score": 9.8,
     "tag": "fourweek",
     "reason": "近52周高-0.1% | 4周新高+1.8% | 偏离25日线+9.0% | 连续1日 | 5日均额17.4亿",
-    "days_since": 2,
-    "post_change_pct": 0.15
+    "days_since": 3,
+    "post_change_pct": 0.92
    },
    {
     "code": "603233",
@@ -158,11 +136,49 @@
     "score": 4.5,
     "tag": "fourweek",
     "reason": "近52周高-2.7% | 4周新高+0.8% | 偏离25日线+9.6% | 连续1日 | 5日均额18.4亿",
-    "days_since": 2,
-    "post_change_pct": 1.48
+    "days_since": 3,
+    "post_change_pct": 2.43
    }
   ],
   "2026-12-09": [],
-  "2026-12-10": []
+  "2026-12-10": [],
+  "2026-12-11": [
+   {
+    "code": "600285",
+    "name": "羚锐制药",
+    "price": 26.2,
+    "change_pct": 0.77,
+    "change_5d": 6.5,
+    "dist_52w_pct": -0.98,
+    "break_pct": 0.77,
+    "dev25_pct": 8.67,
+    "ma25": 24.11,
+    "ma60": 21.94,
+    "trend": true,
+    "amount_5d_yi": 20.23,
+    "consec_days": 1,
+    "score": 8.0,
+    "tag": "fourweek",
+    "reason": "近52周高-1.0% | 4周新高+0.8% | 偏离25日线+8.7% | 连续1日 | 5日均额20.2亿"
+   },
+   {
+    "code": "600419",
+    "name": "天润乳业",
+    "price": 10.02,
+    "change_pct": 0.2,
+    "change_5d": 4.05,
+    "dist_52w_pct": -3.84,
+    "break_pct": 0.1,
+    "dev25_pct": 4.01,
+    "ma25": 9.63,
+    "ma60": 9.23,
+    "trend": true,
+    "amount_5d_yi": 7.5,
+    "consec_days": 1,
+    "score": 2.3,
+    "tag": "fourweek",
+    "reason": "近52周高-3.8% | 4周新高+0.1% | 偏离25日线+4.0% | 连续1日 | 5日均额7.5亿"
+   }
+  ]
  }
 }
