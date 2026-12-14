@@ -497794,6 +497794,296 @@
     "高欣季度环比增长": {
       "time": "17:39",
       "picks": []
+    },
+    "财报+技术双滤排名": {
+      "time": "17:53",
+      "picks": [
+        {
+          "code": "688443",
+          "name": "智翔金泰",
+          "price": 0,
+          "change": 0,
+          "score": 100,
+          "level": "连续2季双增长",
+          "consec": 2,
+          "industry": "生物制品",
+          "roe": -0.4,
+          "gross": 85.1825046011,
+          "eps": -0.02
+        },
+        {
+          "code": "688221",
+          "name": "前沿生物",
+          "price": 0,
+          "change": 0,
+          "score": 100,
+          "level": "连续2季双增长",
+          "consec": 2,
+          "industry": "化学制药",
+          "roe": 7.88,
+          "gross": 77.4691401637,
+          "eps": 0.19
+        },
+        {
+          "code": "688192",
+          "name": "迪哲医药",
+          "price": 0,
+          "change": 0,
+          "score": 100,
+          "level": "连续2季双增长",
+          "consec": 2,
+          "industry": "化学制药",
+          "roe": 115.44,
+          "gross": 99.2215234002,
+          "eps": 7.83
+        },
+        {
+          "code": "000568",
+          "name": "泸州老窖",
+          "price": 0,
+          "change": 0,
+          "score": 100,
+          "level": "连续2季双增长",
+          "consec": 2,
+          "industry": "白酒Ⅱ",
+          "roe": 11.63,
+          "gross": 83.6375347551,
+          "eps": 3.85
+        },
+        {
+          "code": "600643",
+          "name": "爱建集团",
+          "price": 0,
+          "change": 0,
+          "score": 100,
+          "level": "连续2季双增长",
+          "consec": 2,
+          "industry": "多元金融",
+          "roe": 3.7,
+          "gross": 24.853939752,
+          "eps": 0.232
+        },
+        {
+          "code": "300860",
+          "name": "锋尚文化",
+          "price": 0,
+          "change": 0,
+          "score": 100,
+          "level": "连续2季双增长",
+          "consec": 2,
+          "industry": "专业服务",
+          "roe": 0.23,
+          "gross": 18.2026153399,
+          "eps": 0.0371
+        },
+        {
+          "code": "605577",
+          "name": "龙版传媒",
+          "price": 0,
+          "change": 0,
+          "score": 100,
+          "level": "连续2季双增长",
+          "consec": 2,
+          "industry": "出版",
+          "roe": 6.63,
+          "gross": 44.5975066871,
+          "eps": 0.5972
+        },
+        {
+          "code": "600490",
+          "name": "鹏欣资源",
+          "price": 0,
+          "change": 0,
+          "score": 100,
+          "level": "连续2季双增长",
+          "consec": 2,
+          "industry": "工业金属",
+          "roe": 12.1,
+          "gross": 28.2178534653,
+          "eps": 0.3643
+        },
+        {
+          "code": "600779",
+          "name": "水井坊",
+          "price": 0,
+          "change": 0,
+          "score": 99.7,
+          "level": "连续2季双增长",
+          "consec": 2,
+          "industry": "白酒Ⅱ",
+          "roe": 4.14,
+          "gross": 78.0811267494,
+          "eps": 0.4421
+        },
+        {
+          "code": "300723",
+          "name": "一品红",
+          "price": 0,
+          "change": 0,
+          "score": 99.3,
+          "level": "连续2季双增长",
+          "consec": 2,
+          "industry": "化学制药",
+          "roe": 24.52,
+          "gross": 50.9536695311,
+          "eps": 0.8444
+        }
+      ]
+    },
+    "追涨强势股_15:30": {
+      "time": "15:30",
+      "picks": [
+        {
+          "code": "000530",
+          "name": "冰山冷热",
+          "price": 13.74,
+          "change_pct": 6.594,
+          "turnover": 47.8098,
+          "volume_yi": 37.65,
+          "score": 100,
+          "reason": "换手47.8% | 涨幅+6.6%"
+        },
+        {
+          "code": "002685",
+          "name": "华东重机",
+          "price": 10.29,
+          "change_pct": 5.538,
+          "turnover": 41.45516,
+          "volume_yi": 42.95,
+          "score": 100,
+          "reason": "换手41.5% | 涨幅+5.5%"
+        },
+        {
+          "code": "002771",
+          "name": "真视通",
+          "price": 16.52,
+          "change_pct": 4.756,
+          "turnover": 37.76783,
+          "volume_yi": 10.66,
+          "score": 100,
+          "reason": "换手37.8% | 涨幅+4.8%"
+        },
+        {
+          "code": "000888",
+          "name": "峨眉山Ａ",
+          "price": 15.04,
+          "change_pct": 4.3,
+          "turnover": 31.88207,
+          "volume_yi": 25.81,
+          "score": 100,
+          "reason": "换手31.9% | 涨幅+4.3%"
+        },
+        {
+          "code": "000721",
+          "name": "西安饮食",
+          "price": 10.05,
+          "change_pct": 9.956,
+          "turnover": 31.55494,
+          "volume_yi": 16.23,
+          "score": 100,
+          "reason": "换手31.6% | 涨幅+10.0%"
+        },
+        {
+          "code": "300766",
+          "name": "每日互动",
+          "price": 25.42,
+          "change_pct": 4.868,
+          "turnover": 31.54548,
+          "volume_yi": 30.07,
+          "score": 100,
+          "reason": "换手31.5% | 涨幅+4.9%"
+        },
+        {
+          "code": "000158",
+          "name": "常山北明",
+          "price": 25.18,
+          "change_pct": 5.709,
+          "turnover": 26.77545,
+          "volume_yi": 103.82,
+          "score": 100,
+          "reason": "换手26.8% | 涨幅+5.7%"
+        },
+        {
+          "code": "003005",
+          "name": "竞业达",
+          "price": 13.7,
+          "change_pct": 3.709,
+          "turnover": 25.93028,
+          "volume_yi": 4.89,
+          "score": 100,
+          "reason": "换手25.9% | 涨幅+3.7%"
+        },
+        {
+          "code": "301575",
+          "name": "艾芬达",
+          "price": 32.0,
+          "change_pct": 5.715,
+          "turnover": 24.37917,
+          "volume_yi": 5.6,
+          "score": 100,
+          "reason": "换手24.4% | 涨幅+5.7%"
+        },
+        {
+          "code": "003032",
+          "name": "传智教育",
+          "price": 10.02,
+          "change_pct": 3.619,
+          "turnover": 23.48022,
+          "volume_yi": 6.86,
+          "score": 100,
+          "reason": "换手23.5% | 涨幅+3.6%"
+        },
+        {
+          "code": "301699",
+          "name": "洛轴股份",
+          "price": 28.53,
+          "change_pct": 6.894,
+          "turnover": 22.99733,
+          "volume_yi": 4.54,
+          "score": 100,
+          "reason": "换手23.0% | 涨幅+6.9%"
+        },
+        {
+          "code": "300427",
+          "name": "红相股份",
+          "price": 5.88,
+          "change_pct": 6.329,
+          "turnover": 22.68753,
+          "volume_yi": 6.52,
+          "score": 100,
+          "reason": "换手22.7% | 涨幅+6.3%"
+        },
+        {
+          "code": "603051",
+          "name": "鹿山新材",
+          "price": 29.49,
+          "change_pct": 6.848,
+          "turnover": 20.66282,
+          "volume_yi": 9.87,
+          "score": 100,
+          "reason": "换手20.7% | 涨幅+6.8%"
+        },
+        {
+          "code": "300949",
+          "name": "奥雅股份",
+          "price": 55.98,
+          "change_pct": 4.694,
+          "turnover": 20.57745,
+          "volume_yi": 5.91,
+          "score": 100,
+          "reason": "换手20.6% | 涨幅+4.7%"
+        },
+        {
+          "code": "600408",
+          "name": "安泰集团",
+          "price": 3.79,
+          "change_pct": 6.162,
+          "turnover": 20.51046,
+          "volume_yi": 7.85,
+          "score": 100,
+          "reason": "换手20.5% | 涨幅+6.2%"
+        }
+      ]
     }
   }
 }
