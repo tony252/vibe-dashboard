@@ -1,12 +1,36 @@
 {
   "date": "2026-12-14",
-  "updated_at": "2026-12-14 18:50:10",
+  "updated_at": "2026-12-14 19:17:52",
   "stats": {
-    "processed": 11,
+    "processed": 18,
     "alerts": 0,
-    "filtered": 11
+    "filtered": 12
   },
   "events": [
+    {
+      "time": "2026-12-14 19:11",
+      "type": "archive",
+      "title": "国际粮价延续强势，化肥需求或将回暖？化工板块猛拉，化工ETF华宝（516020）标的指数盘中涨超2%",
+      "content": "化工板块今日（12月14日）继续猛拉。锂电、氟化工、磷化工等板块部分个股涨幅居前。截至收盘，新宙邦涨超9%，君正集团、三美股份双双涨超5%，巨化股份、云天化...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/money/fund/etf/2026-12-14/doc-inkecckf2973155.shtml",
+      "stocks": [
+        {
+          "name": "云天化",
+          "code": "600096",
+          "match_reason": "直接提及[云天化]（选股推荐）"
+        },
+        {
+          "name": "君正集团",
+          "code": "601216",
+          "match_reason": "直接提及[君正集团]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-14 12:06",
       "type": "archive",
@@ -271,7 +295,7 @@
       "现金管理"
     ]
   },
-  "mode": "report",
+  "mode": "scan",
   "week": 51,
   "stock_meta": {
     "000721": "2026-12-14 18:50",
@@ -288,7 +312,9 @@
     "001201": "2026-12-14 18:50",
     "603307": "2026-12-14 18:50",
     "003039": "2026-12-14 18:50",
-    "002010": "2026-12-14 18:50"
+    "002010": "2026-12-14 18:50",
+    "600096": "2026-12-14 19:20",
+    "601216": "2026-12-14 19:20"
   },
   "watchlist": [
     {
@@ -297,9 +323,9 @@
       "keywords": "直接提及[西安饮食]（选股推荐）",
       "reason": "新闻提及 | 3次",
       "source": "event",
-      "selected_at": "2026-12-14 18:50",
+      "selected_at": "2026-12-14 19:20",
       "first_seen": "2026-12-14 18:50",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "拓维信息",
@@ -307,9 +333,9 @@
       "keywords": "直接提及[拓维信息]（选股推荐）",
       "reason": "新闻提及 | 3次",
       "source": "event",
-      "selected_at": "2026-12-14 18:50",
+      "selected_at": "2026-12-14 19:20",
       "first_seen": "2026-12-14 18:50",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中信证券",
@@ -317,9 +343,9 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-14 18:50",
+      "selected_at": "2026-12-14 19:20",
       "first_seen": "2026-12-14 18:50",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "贵州茅台",
@@ -327,9 +353,9 @@
       "keywords": "直接提及[贵州茅台]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-14 18:50",
+      "selected_at": "2026-12-14 19:20",
       "first_seen": "2026-12-14 18:50",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "四川长虹",
@@ -337,8 +363,28 @@
       "keywords": "直接提及[四川长虹]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-14 18:50",
+      "selected_at": "2026-12-14 19:20",
       "first_seen": "2026-12-14 18:50",
+      "is_new": false
+    },
+    {
+      "name": "云天化",
+      "code": "600096",
+      "keywords": "直接提及[云天化]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-14 19:20",
+      "first_seen": "2026-12-14 19:20",
+      "is_new": true
+    },
+    {
+      "name": "君正集团",
+      "code": "601216",
+      "keywords": "直接提及[君正集团]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-14 19:20",
+      "first_seen": "2026-12-14 19:20",
       "is_new": true
     },
     {
@@ -347,9 +393,9 @@
       "keywords": "直接提及[华升股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-14 18:50",
+      "selected_at": "2026-12-14 19:20",
       "first_seen": "2026-12-14 18:50",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "捷荣技术",
@@ -357,9 +403,9 @@
       "keywords": "直接提及[捷荣技术]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-14 18:50",
+      "selected_at": "2026-12-14 19:20",
       "first_seen": "2026-12-14 18:50",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "海尔智家",
@@ -367,9 +413,9 @@
       "keywords": "直接提及[海尔智家]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-14 18:50",
+      "selected_at": "2026-12-14 19:20",
       "first_seen": "2026-12-14 18:50",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "明新旭腾",
@@ -377,9 +423,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.14%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-14 18:50",
+      "selected_at": "2026-12-14 19:20",
       "first_seen": "2026-12-14 18:50",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "华电辽能",
@@ -387,9 +433,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率7.03%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-14 18:50",
+      "selected_at": "2026-12-14 19:20",
       "first_seen": "2026-12-14 18:50",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "杭州热电",
@@ -397,9 +443,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.03\">涨幅10.03%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.86%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-14 18:50",
+      "selected_at": "2026-12-14 19:20",
       "first_seen": "2026-12-14 18:50",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "东瑞股份",
@@ -407,9 +453,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.03\">涨幅10.03%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.03%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-14 18:50",
+      "selected_at": "2026-12-14 19:20",
       "first_seen": "2026-12-14 18:50",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "扬州金泉",
@@ -417,29 +463,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.02\">涨幅10.02%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.41%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-14 18:50",
+      "selected_at": "2026-12-14 19:20",
       "first_seen": "2026-12-14 18:50",
-      "is_new": true
-    },
-    {
-      "name": "顺控发展",
-      "code": "003039",
-      "keywords": "放量",
-      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"11.4\">量比11.4</span> | <span class=\"turnover-val\">换手率0.00%</span>",
-      "source": "菠菜",
-      "selected_at": "2026-12-14 18:50",
-      "first_seen": "2026-12-14 18:50",
-      "is_new": true
-    },
-    {
-      "name": "传化智联",
-      "code": "002010",
-      "keywords": "放量",
-      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"5.5\">量比5.5</span> | <span class=\"turnover-val\">换手率0.00%</span>",
-      "source": "菠菜",
-      "selected_at": "2026-12-14 18:50",
-      "first_seen": "2026-12-14 18:50",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
