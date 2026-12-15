@@ -10,17 +10,8 @@
     "strongbuy": 0.25,
     "daily_picks": 0.2
    },
-   "cash": 47994.49629999998,
+   "cash": 46529.05939999997,
    "positions": [
-    {
-     "code": "000890",
-     "name": "法尔胜",
-     "qty": 2200,
-     "avg": 7.457,
-     "last": 7.44,
-     "strategy": "strong",
-     "open_date": "2026-09-15"
-    },
     {
      "code": "920748",
      "name": "路桥信息",
@@ -107,7 +98,7 @@
      "name": "南山控股",
      "qty": 100,
      "avg": 1.834,
-     "last": 1.83,
+     "last": 1.81,
      "strategy": "strong",
      "open_date": "2026-11-24"
     },
@@ -121,38 +112,11 @@
      "open_date": "2026-11-27"
     },
     {
-     "code": "600325",
-     "name": "华发股份",
-     "qty": 9000,
-     "avg": 1.774,
-     "last": 1.86,
-     "strategy": "strong",
-     "open_date": "2026-12-03"
-    },
-    {
-     "code": "002076",
-     "name": "星光股份",
-     "qty": 100,
-     "avg": 2.346,
-     "last": 2.46,
-     "strategy": "strongbuy",
-     "open_date": "2026-12-03"
-    },
-    {
-     "code": "000536",
-     "name": "华映科技",
-     "qty": 100,
-     "avg": 4.5,
-     "last": 4.38,
-     "strategy": "strongbuy",
-     "open_date": "2026-12-09"
-    },
-    {
      "code": "300410",
      "name": "正业科技",
      "qty": 200,
      "avg": 6.745,
-     "last": 6.73,
+     "last": 6.78,
      "strategy": "strong",
      "open_date": "2026-12-10"
     },
@@ -161,7 +125,7 @@
      "name": "辽宁能源",
      "qty": 100,
      "avg": 2.787,
-     "last": 2.78,
+     "last": 2.86,
      "strategy": "strong",
      "open_date": "2026-12-11"
     },
@@ -179,12 +143,48 @@
      "name": "福建水泥",
      "qty": 100,
      "avg": 5.332,
-     "last": 5.32,
+     "last": 5.28,
      "strategy": "strongbuy",
      "open_date": "2026-12-11"
+    },
+    {
+     "code": "002836",
+     "name": "新宏泽",
+     "qty": 1700,
+     "avg": 9.1,
+     "last": 9.08,
+     "strategy": "strong",
+     "open_date": "2026-12-15"
+    },
+    {
+     "code": "603500",
+     "name": "祥和实业",
+     "qty": 1300,
+     "avg": 12.027,
+     "last": 12.0,
+     "strategy": "strong",
+     "open_date": "2026-12-15"
+    },
+    {
+     "code": "605388",
+     "name": "均瑶健康",
+     "qty": 100,
+     "avg": 5.662,
+     "last": 5.65,
+     "strategy": "strong",
+     "open_date": "2026-12-15"
+    },
+    {
+     "code": "600322",
+     "name": "津投城开",
+     "qty": 200,
+     "avg": 2.245,
+     "last": 2.24,
+     "strategy": "strong",
+     "open_date": "2026-12-15"
     }
    ],
-   "realized": 22562.328999999998
+   "realized": 20161.620274999994
   },
   {
    "id": "cloud-sat-B",
@@ -193,17 +193,8 @@
     "strong": 0.3,
     "strongbuy": 0.2
    },
-   "cash": 29408.693224999966,
+   "cash": 28441.736024999962,
    "positions": [
-    {
-     "code": "000890",
-     "name": "法尔胜",
-     "qty": 800,
-     "avg": 7.457,
-     "last": 7.44,
-     "strategy": "strong",
-     "open_date": "2026-09-15"
-    },
     {
      "code": "000735",
      "name": "罗 牛 山",
@@ -223,29 +214,11 @@
      "open_date": "2026-09-24"
     },
     {
-     "code": "600325",
-     "name": "华发股份",
-     "qty": 4100,
-     "avg": 1.774,
-     "last": 1.86,
-     "strategy": "strong",
-     "open_date": "2026-12-03"
-    },
-    {
-     "code": "603980",
-     "name": "吉华集团",
-     "qty": 100,
-     "avg": 6.886,
-     "last": 7.16,
-     "strategy": "strong",
-     "open_date": "2026-12-08"
-    },
-    {
      "code": "002146",
      "name": "荣盛发展",
      "qty": 300,
      "avg": 0.942,
-     "last": 0.95,
+     "last": 0.91,
      "strategy": "strong",
      "open_date": "2026-12-08"
     },
@@ -268,16 +241,43 @@
      "open_date": "2026-12-11"
     },
     {
-     "code": "002331",
-     "name": "皖通科技",
-     "qty": 100,
-     "avg": 8.078,
-     "last": 8.06,
+     "code": "002836",
+     "name": "新宏泽",
+     "qty": 700,
+     "avg": 9.1,
+     "last": 9.08,
+     "strategy": "strong",
+     "open_date": "2026-12-15"
+    },
+    {
+     "code": "603500",
+     "name": "祥和实业",
+     "qty": 500,
+     "avg": 12.027,
+     "last": 12.0,
+     "strategy": "strong",
+     "open_date": "2026-12-15"
+    },
+    {
+     "code": "600758",
+     "name": "辽宁能源",
+     "qty": 600,
+     "avg": 2.857,
+     "last": 2.85,
+     "strategy": "strong",
+     "open_date": "2026-12-15"
+    },
+    {
+     "code": "600467",
+     "name": "好当家",
+     "qty": 200,
+     "avg": 3.889,
+     "last": 3.88,
      "strategy": "strongbuy",
-     "open_date": "2026-12-11"
+     "open_date": "2026-12-15"
     }
    ],
-   "realized": 3883.2709500000046
+   "realized": 3056.4317000000055
   }
  ],
  "history": [
@@ -472,185 +472,13 @@
   {
    "ts": "2026-12-11 08:31",
    "equity": 177433.19
+  },
+  {
+   "ts": "2026-12-15 11:57",
+   "equity": 172999.8
   }
  ],
  "trades": [
-  {
-   "date": "2026-10-15",
-   "ts": "2026-10-15 20:45",
-   "code": "300111",
-   "name": "向日葵",
-   "side": "BUY",
-   "qty": 300,
-   "price": 3.717,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-10-16",
-   "ts": "2026-10-16 20:37",
-   "code": "605069",
-   "name": "正和生态",
-   "side": "SELL",
-   "qty": 100,
-   "price": 10.01,
-   "reason": "止损 -13.0%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-16",
-   "ts": "2026-10-16 20:37",
-   "code": "002146",
-   "name": "荣盛发展",
-   "side": "SELL",
-   "qty": 200,
-   "price": 1.138,
-   "reason": "止损 -10.4%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-16",
-   "ts": "2026-10-16 20:37",
-   "code": "300947",
-   "name": "德必集团",
-   "side": "SELL",
-   "qty": 100,
-   "price": 14.82,
-   "reason": "止损 -7.1%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-16",
-   "ts": "2026-10-16 20:37",
-   "code": "300987",
-   "name": "川网传媒",
-   "side": "BUY",
-   "qty": 100,
-   "price": 15.902,
-   "reason": "strong 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-16",
-   "ts": "2026-10-16 20:37",
-   "code": "002836",
-   "name": "新宏泽",
-   "side": "BUY",
-   "qty": 100,
-   "price": 11.874,
-   "reason": "daily_picks 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-16",
-   "ts": "2026-10-16 20:37",
-   "code": "002437",
-   "name": "誉衡药业",
-   "side": "BUY",
-   "qty": 100,
-   "price": 3.537,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-16",
-   "ts": "2026-10-16 20:37",
-   "code": "002146",
-   "name": "荣盛发展",
-   "side": "SELL",
-   "qty": 100,
-   "price": 1.138,
-   "reason": "止损 -10.4%",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-10-20",
-   "ts": "2026-10-20 19:35",
-   "code": "600758",
-   "name": "辽宁能源",
-   "side": "SELL",
-   "qty": 200,
-   "price": 3.503,
-   "reason": "止损 -6.6%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-20",
-   "ts": "2026-10-20 19:35",
-   "code": "300299",
-   "name": "富春股份",
-   "side": "SELL",
-   "qty": 1900,
-   "price": 6.028,
-   "reason": "止损 -12.4%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-20",
-   "ts": "2026-10-20 19:35",
-   "code": "603116",
-   "name": "红蜻蜓",
-   "side": "BUY",
-   "qty": 100,
-   "price": 6.433,
-   "reason": "strong 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-20",
-   "ts": "2026-10-20 19:35",
-   "code": "920096",
-   "name": "嘉晨智能",
-   "side": "BUY",
-   "qty": 300,
-   "price": 35.842,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-20",
-   "ts": "2026-10-20 19:35",
-   "code": "000530",
-   "name": "冰山冷热",
-   "side": "BUY",
-   "qty": 100,
-   "price": 7.816,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-20",
-   "ts": "2026-10-20 19:35",
-   "code": "002076",
-   "name": "星光股份",
-   "side": "BUY",
-   "qty": 200,
-   "price": 2.234,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-20",
-   "ts": "2026-10-20 19:35",
-   "code": "002614",
-   "name": "奥佳华",
-   "side": "SELL",
-   "qty": 100,
-   "price": 8.483,
-   "reason": "持有12天轮出",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-10-20",
-   "ts": "2026-10-20 19:35",
-   "code": "600622",
-   "name": "光大嘉宝",
-   "side": "SELL",
-   "qty": 100,
-   "price": 2.265,
-   "reason": "止损 -6.4%",
-   "account": "cloud-sat-B"
-  },
   {
    "date": "2026-10-20",
    "ts": "2026-10-20 19:35",
@@ -3774,7 +3602,183 @@
    "price": 8.076,
    "reason": "strongbuy 信号买入",
    "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 11:57",
+   "code": "000890",
+   "name": "法尔胜",
+   "side": "SELL",
+   "qty": 2200,
+   "price": 6.148,
+   "reason": "止损 -17.4%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 11:57",
+   "code": "600325",
+   "name": "华发股份",
+   "side": "SELL",
+   "qty": 9000,
+   "price": 1.836,
+   "reason": "持有12天轮出",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 11:57",
+   "code": "002076",
+   "name": "星光股份",
+   "side": "SELL",
+   "qty": 100,
+   "price": 2.455,
+   "reason": "持有12天轮出",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 11:57",
+   "code": "000536",
+   "name": "华映科技",
+   "side": "SELL",
+   "qty": 100,
+   "price": 3.832,
+   "reason": "止损 -14.7%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 11:57",
+   "code": "002836",
+   "name": "新宏泽",
+   "side": "BUY",
+   "qty": 1700,
+   "price": 9.098,
+   "reason": "strong 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 11:57",
+   "code": "603500",
+   "name": "祥和实业",
+   "side": "BUY",
+   "qty": 1300,
+   "price": 12.024,
+   "reason": "strong 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 11:57",
+   "code": "605388",
+   "name": "均瑶健康",
+   "side": "BUY",
+   "qty": 100,
+   "price": 5.661,
+   "reason": "strong 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 11:57",
+   "code": "600322",
+   "name": "津投城开",
+   "side": "BUY",
+   "qty": 200,
+   "price": 2.244,
+   "reason": "strong 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 11:57",
+   "code": "000890",
+   "name": "法尔胜",
+   "side": "SELL",
+   "qty": 800,
+   "price": 6.148,
+   "reason": "止损 -17.4%",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 11:57",
+   "code": "600325",
+   "name": "华发股份",
+   "side": "SELL",
+   "qty": 4100,
+   "price": 1.836,
+   "reason": "持有12天轮出",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 11:57",
+   "code": "603980",
+   "name": "吉华集团",
+   "side": "SELL",
+   "qty": 100,
+   "price": 7.455,
+   "reason": "止盈 +8.5%",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 11:57",
+   "code": "002331",
+   "name": "皖通科技",
+   "side": "SELL",
+   "qty": 100,
+   "price": 7.275,
+   "reason": "止损 -9.8%",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 11:57",
+   "code": "002836",
+   "name": "新宏泽",
+   "side": "BUY",
+   "qty": 700,
+   "price": 9.098,
+   "reason": "strong 信号买入",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 11:57",
+   "code": "603500",
+   "name": "祥和实业",
+   "side": "BUY",
+   "qty": 500,
+   "price": 12.024,
+   "reason": "strong 信号买入",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 11:57",
+   "code": "600758",
+   "name": "辽宁能源",
+   "side": "BUY",
+   "qty": 600,
+   "price": 2.856,
+   "reason": "strong 信号买入",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-15",
+   "ts": "2026-12-15 11:57",
+   "code": "600467",
+   "name": "好当家",
+   "side": "BUY",
+   "qty": 200,
+   "price": 3.888,
+   "reason": "strongbuy 信号买入",
+   "account": "cloud-sat-B"
   }
  ],
- "last_run_date": "2026-12-11"
+ "last_run_date": "2026-12-15"
 }
