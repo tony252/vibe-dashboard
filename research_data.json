@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15 18:40:03",
+  "updated_at": "2026-12-15 20:54:57",
   "stats": {
-    "processed": 10,
+    "processed": 15,
     "alerts": 0,
     "filtered": 10
   },
@@ -247,7 +247,7 @@
       "现金管理"
     ]
   },
-  "mode": "report",
+  "mode": "scan",
   "week": 51,
   "stock_meta": {
     "600030": "2026-12-15 18:40",
@@ -273,9 +273,9 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-15 18:40",
+      "selected_at": "2026-12-15 20:57",
       "first_seen": "2026-12-15 18:40",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "西安饮食",
@@ -283,9 +283,9 @@
       "keywords": "直接提及[西安饮食]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-15 18:40",
+      "selected_at": "2026-12-15 20:57",
       "first_seen": "2026-12-15 18:40",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "交通银行",
@@ -293,9 +293,9 @@
       "keywords": "直接提及[交通银行]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-15 18:40",
+      "selected_at": "2026-12-15 20:57",
       "first_seen": "2026-12-15 18:40",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "农业银行",
@@ -303,9 +303,9 @@
       "keywords": "直接提及[农业银行]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-15 18:40",
+      "selected_at": "2026-12-15 20:57",
       "first_seen": "2026-12-15 18:40",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "上海贝岭",
@@ -313,9 +313,9 @@
       "keywords": "直接提及[上海贝岭]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-15 18:40",
+      "selected_at": "2026-12-15 20:57",
       "first_seen": "2026-12-15 18:40",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "华新精科",
@@ -323,9 +323,9 @@
       "keywords": "直接提及[华新精科]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-15 18:40",
+      "selected_at": "2026-12-15 20:57",
       "first_seen": "2026-12-15 18:40",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "神州信息",
@@ -333,9 +333,9 @@
       "keywords": "直接提及[神州信息]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-15 18:40",
+      "selected_at": "2026-12-15 20:57",
       "first_seen": "2026-12-15 18:40",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "华泰证券",
@@ -343,9 +343,9 @@
       "keywords": "直接提及[华泰证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-15 18:40",
+      "selected_at": "2026-12-15 20:57",
       "first_seen": "2026-12-15 18:40",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "捷荣技术",
@@ -353,9 +353,9 @@
       "keywords": "直接提及[捷荣技术]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-15 18:40",
+      "selected_at": "2026-12-15 20:57",
       "first_seen": "2026-12-15 18:40",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "贵州茅台",
@@ -363,9 +363,9 @@
       "keywords": "直接提及[贵州茅台]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-15 18:40",
+      "selected_at": "2026-12-15 20:57",
       "first_seen": "2026-12-15 18:40",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中恒电气",
@@ -373,9 +373,9 @@
       "keywords": "直接提及[中恒电气]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-15 18:40",
+      "selected_at": "2026-12-15 20:57",
       "first_seen": "2026-12-15 18:40",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "明新旭腾",
@@ -383,9 +383,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.14%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-15 18:40",
+      "selected_at": "2026-12-15 20:57",
       "first_seen": "2026-12-15 18:40",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "东瑞股份",
@@ -393,9 +393,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.03\">涨幅10.03%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.03%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-15 18:40",
+      "selected_at": "2026-12-15 20:57",
       "first_seen": "2026-12-15 18:40",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "扬州金泉",
@@ -403,9 +403,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.02\">涨幅10.02%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.41%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-15 18:40",
+      "selected_at": "2026-12-15 20:57",
       "first_seen": "2026-12-15 18:40",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "顺控发展",
@@ -413,9 +413,9 @@
       "keywords": "放量",
       "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"11.4\">量比11.4</span> | <span class=\"turnover-val\">换手率0.00%</span>",
       "source": "菠菜",
-      "selected_at": "2026-12-15 18:40",
+      "selected_at": "2026-12-15 20:57",
       "first_seen": "2026-12-15 18:40",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
