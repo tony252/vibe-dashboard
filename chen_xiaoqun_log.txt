@@ -2292,3 +2292,12 @@
 [08:00:27] 已写入 daily_picks['陈小群战法']: 20 只
 [08:00:27] 总耗时: 30秒
 [08:00:27] 钉钉推送失败: Invalid URL '': No scheme supplied. Perhaps you meant https://?
+[09:23:54] ========== 陈小群战法选股 2026-12-15 09:23 ==========
+[09:23:54] === Step1: 板块动量 ===
+[09:23:55]   EM HTTP失败: HTTP Error 502: Bad Gateway
+[09:23:55] EM板块接口失败
+[09:23:55] === Step2: 强势候选股 ===
+[09:24:07] 候选强势股: 0 支
+[09:24:07] 无候选股票，退出
+[09:24:07] 钉钉推送失败: Invalid URL '': No scheme supplied. Perhaps you meant https://?
+[09:24:07] 空结果已保存: /home/runner/work/vibe-dashboard/vibe-dashboard/chen_xiaoqun_result.json
