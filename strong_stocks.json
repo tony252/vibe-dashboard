@@ -1,152 +1,89 @@
 {
-  "updated": "2026-12-12 10:57",
+  "updated": "2026-12-15 14:32",
   "source": "similar.json (连板潜力股画像, screen_similar.py)",
   "stocks": [
     {
       "code": "688685",
       "name": "迈信林",
-      "price": 24.16,
-      "change_pct": -1.63,
-      "score": 100.0
-    },
-    {
-      "code": "300746",
-      "name": "汉嘉数智",
-      "price": 13.95,
-      "change_pct": -1.62,
+      "price": 24.39,
+      "change_pct": -1.69,
       "score": 100.0
     },
     {
       "code": "600325",
       "name": "华发股份",
-      "price": 1.8,
-      "change_pct": -2.7,
+      "price": 1.78,
+      "change_pct": -1.11,
+      "score": 100.0
+    },
+    {
+      "code": "603630",
+      "name": "拉芳家化",
+      "price": 12.89,
+      "change_pct": -2.42,
+      "score": 100.0
+    },
+    {
+      "code": "002866",
+      "name": "传艺科技",
+      "price": 12.23,
+      "change_pct": 0.41,
       "score": 100.0
     },
     {
       "code": "603322",
       "name": "超讯科技",
-      "price": 20.59,
-      "change_pct": -1.62,
-      "score": 100.0
-    },
-    {
-      "code": "605303",
-      "name": "园林股份",
-      "price": 18.22,
-      "change_pct": 0.11,
-      "score": 100.0
-    },
-    {
-      "code": "605388",
-      "name": "均瑶健康",
-      "price": 5.65,
-      "change_pct": 1.62,
+      "price": 20.7,
+      "change_pct": 0.53,
       "score": 100.0
     },
     {
       "code": "000011",
       "name": "深物业A",
-      "price": 6.9,
-      "change_pct": -0.29,
-      "score": 100.0
-    },
-    {
-      "code": "688517",
-      "name": "金冠电气",
-      "price": 19.67,
-      "change_pct": 2.55,
+      "price": 6.68,
+      "change_pct": -2.62,
       "score": 100.0
     },
     {
       "code": "002146",
       "name": "荣盛发展",
-      "price": 0.91,
-      "change_pct": -1.09,
+      "price": 0.89,
+      "change_pct": -2.2,
       "score": 100.0
     },
     {
       "code": "301038",
       "name": "深水规院",
-      "price": 14.12,
-      "change_pct": 1.29,
-      "score": 100.0
-    },
-    {
-      "code": "600758",
-      "name": "辽宁能源",
-      "price": 2.85,
-      "change_pct": 1.79,
+      "price": 14.17,
+      "change_pct": 0.35,
       "score": 100.0
     },
     {
       "code": "002836",
       "name": "新宏泽",
-      "price": 9.08,
-      "change_pct": 4.97,
-      "score": 100.0
-    },
-    {
-      "code": "300410",
-      "name": "正业科技",
-      "price": 6.78,
-      "change_pct": 0.74,
-      "score": 100.0
-    },
-    {
-      "code": "301325",
-      "name": "曼恩斯特",
-      "price": 22.89,
-      "change_pct": 1.87,
+      "price": 8.84,
+      "change_pct": -2.64,
       "score": 100.0
     },
     {
       "code": "002474",
       "name": "榕基软件",
-      "price": 5.68,
-      "change_pct": -1.56,
-      "score": 100.0
-    },
-    {
-      "code": "688159",
-      "name": "有方科技",
-      "price": 25.0,
-      "change_pct": -1.26,
-      "score": 100.0
-    },
-    {
-      "code": "600622",
-      "name": "光大嘉宝",
-      "price": 1.98,
-      "change_pct": -0.5,
-      "score": 100.0
-    },
-    {
-      "code": "600322",
-      "name": "津投城开",
-      "price": 2.24,
-      "change_pct": 1.36,
-      "score": 100.0
-    },
-    {
-      "code": "000514",
-      "name": "渝 开 发",
-      "price": 3.58,
-      "change_pct": 0.0,
+      "price": 5.61,
+      "change_pct": -1.23,
       "score": 100.0
     },
     {
       "code": "300490",
       "name": "华自科技",
-      "price": 8.18,
-      "change_pct": -0.85,
+      "price": 8.22,
+      "change_pct": 0.49,
       "score": 100.0
     },
     {
       "code": "300730",
       "name": "科创信息",
-      "price": 9.56,
-      "change_pct": -1.65,
+      "price": 9.42,
+      "change_pct": -1.46,
       "score": 100.0
     },
     {
@@ -157,24 +94,87 @@
       "score": 100.0
     },
     {
-      "code": "300213",
-      "name": "佳讯飞鸿",
-      "price": 6.08,
-      "change_pct": -1.3,
+      "code": "002314",
+      "name": "南山控股",
+      "price": 1.81,
+      "change_pct": 1.12,
       "score": 100.0
     },
     {
-      "code": "603500",
-      "name": "祥和实业",
-      "price": 12.0,
-      "change_pct": 2.65,
+      "code": "603069",
+      "name": "海汽集团",
+      "price": 11.32,
+      "change_pct": 2.17,
       "score": 100.0
     },
     {
-      "code": "688707",
-      "name": "振华新材",
-      "price": 8.68,
-      "change_pct": 1.4,
+      "code": "301023",
+      "name": "奕帆传动",
+      "price": 25.95,
+      "change_pct": 1.13,
+      "score": 100.0
+    },
+    {
+      "code": "301007",
+      "name": "德迈仕",
+      "price": 23.32,
+      "change_pct": 2.37,
+      "score": 100.0
+    },
+    {
+      "code": "600708",
+      "name": "光明地产",
+      "price": 2.12,
+      "change_pct": 0.0,
+      "score": 100.0
+    },
+    {
+      "code": "600684",
+      "name": "珠江股份",
+      "price": 2.95,
+      "change_pct": 0.34,
+      "score": 100.0
+    },
+    {
+      "code": "300411",
+      "name": "金盾股份",
+      "price": 8.63,
+      "change_pct": 4.35,
+      "score": 100.0
+    },
+    {
+      "code": "002660",
+      "name": "茂硕电源",
+      "price": 6.78,
+      "change_pct": -0.15,
+      "score": 100.0
+    },
+    {
+      "code": "688053",
+      "name": "思科瑞",
+      "price": 27.96,
+      "change_pct": 8.29,
+      "score": 100.0
+    },
+    {
+      "code": "002791",
+      "name": "坚朗五金",
+      "price": 11.95,
+      "change_pct": 0.34,
+      "score": 100.0
+    },
+    {
+      "code": "600683",
+      "name": "京投发展",
+      "price": 6.8,
+      "change_pct": 2.26,
+      "score": 100.0
+    },
+    {
+      "code": "688733",
+      "name": "壹石通",
+      "price": 20.18,
+      "change_pct": -0.79,
       "score": 100.0
     }
   ],
