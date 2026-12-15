@@ -1,12 +1,88 @@
 {
   "date": "2026-12-14",
-  "updated_at": "2026-12-14 20:02:52",
+  "updated_at": "2026-12-15 13:39:47",
   "stats": {
-    "processed": 25,
+    "processed": 34,
     "alerts": 0,
-    "filtered": 12
+    "filtered": 18
   },
   "events": [
+    {
+      "time": "2026-12-15 13:28",
+      "type": "archive",
+      "title": "人保财险、中国平安、中国人寿、中国太保、新华保险，集体出手",
+      "content": "12月14日，甘肃白银市会宁县发生5.8级地震，造成重大人员伤亡。根据灾情进展和灾害应对处置工作安排，金融监管总局启动保险业二级救灾应急响应...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/wm/2026-12-15/doc-inkeevtr2097463.shtml",
+      "stocks": [
+        {
+          "name": "中国平安",
+          "code": "601318",
+          "match_reason": "直接提及[中国平安]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-15 13:24",
+      "type": "archive",
+      "title": "【异动】什么信号？机器人ETF招商(560770)午后爆拉，盘中6连涨！华昌达涨停、奥比中光跟涨",
+      "content": "12月15日，机器人板块午后走强。截至13时12分，机器人涨2.34%，机器人ETF招商（560770）盘中6连升。成分股华昌达涨20.06%封板，奥比中光-W涨5.58%，鸣志电器涨5.08%...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-15/doc-inkeevtr2108517.shtml",
+      "stocks": [
+        {
+          "name": "华昌达",
+          "code": "300278",
+          "match_reason": "直接提及[华昌达]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-15 11:58",
+      "type": "archive",
+      "title": "中信证券：纳真科技首予“买入”评级 目标价40.5港元",
+      "content": "中信证券发布研报称，首次覆盖纳真科技（09856），给予“买入”评级，目标价40.5港元。该行预计公司2026—2028年归母净利分别为11.0/37.0/65.1亿元...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-15/doc-inkeermr4468608.shtml",
+      "stocks": [
+        {
+          "name": "中信证券",
+          "code": "600030",
+          "match_reason": "直接提及[中信证券]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-15 11:58",
+      "type": "archive",
+      "title": "中信证券：四环医药维持“买入”评级 目标价0.90港元",
+      "content": "中信证券发布研报称，给予四环医药（00460）目标价0.9港元，维持“买入”评级。该行维持公司2026-2028年收入预测27.1/32.5/37.7亿元人民币；及2026-2028年归属净利预测5.8/7...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-15/doc-inkeermp2656988.shtml",
+      "stocks": [
+        {
+          "name": "中信证券",
+          "code": "600030",
+          "match_reason": "直接提及[中信证券]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-14 19:11",
       "type": "archive",
@@ -24,6 +100,44 @@
           "name": "君正集团",
           "code": "601216",
           "match_reason": "直接提及[君正集团]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-14 17:20",
+      "type": "archive",
+      "title": "【焦点复盘】科创50高开低走跌超1%，两市成交额跌破1.5万亿，人形机器人概念持续站上风口",
+      "content": "①连板晋级率维持三成，高位股继续展开缩圈抱团，最高标西安饮食全天巨量分歧，华为产业链继续展开高低切，捷荣技术遭遇2连跌停；\n②沪指继续围绕3600-3700点箱体展开窄幅震荡，指数重新开启新一轮反弹仍需关注该指数能否放量站稳60日均线上方。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2561566",
+      "stocks": [
+        {
+          "name": "西安饮食",
+          "code": "000721",
+          "match_reason": "直接提及[西安饮食]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-14 13:17",
+      "type": "archive",
+      "title": "华为按下800V快进键，相关概念股一字板",
+      "content": "①12月14日早盘，中恒电气一字涨停，触发因素是华为将全面推进800V直流供电解决方案的成熟与应用。\n②中恒电气800V直流方案全链路综合效率可提升至96%以上，近三年已交付1.5GW的LVDC和4.5GW的MVDC电源系统。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2561149",
+      "stocks": [
+        {
+          "name": "中恒电气",
+          "code": "002364",
+          "match_reason": "直接提及[中恒电气]（选股推荐）"
         }
       ],
       "verification": {
@@ -314,16 +428,29 @@
     "003039": "2026-12-14 18:50",
     "002010": "2026-12-14 18:50",
     "600096": "2026-12-14 19:20",
-    "601216": "2026-12-14 19:20"
+    "601216": "2026-12-14 19:20",
+    "601318": "2026-12-15 13:42",
+    "300278": "2026-12-15 13:42",
+    "002364": "2026-12-15 13:42"
   },
   "watchlist": [
+    {
+      "name": "中信证券",
+      "code": "600030",
+      "keywords": "直接提及[中信证券]（选股推荐）",
+      "reason": "新闻提及 | 4次",
+      "source": "event",
+      "selected_at": "2026-12-15 13:42",
+      "first_seen": "2026-12-14 18:50",
+      "is_new": false
+    },
     {
       "name": "西安饮食",
       "code": "000721",
       "keywords": "直接提及[西安饮食]（选股推荐）",
-      "reason": "新闻提及 | 3次",
+      "reason": "新闻提及 | 4次",
       "source": "event",
-      "selected_at": "2026-12-14 20:05",
+      "selected_at": "2026-12-15 13:42",
       "first_seen": "2026-12-14 18:50",
       "is_new": false
     },
@@ -333,17 +460,7 @@
       "keywords": "直接提及[拓维信息]（选股推荐）",
       "reason": "新闻提及 | 3次",
       "source": "event",
-      "selected_at": "2026-12-14 20:05",
-      "first_seen": "2026-12-14 18:50",
-      "is_new": false
-    },
-    {
-      "name": "中信证券",
-      "code": "600030",
-      "keywords": "直接提及[中信证券]（选股推荐）",
-      "reason": "新闻提及 | 2次",
-      "source": "event",
-      "selected_at": "2026-12-14 20:05",
+      "selected_at": "2026-12-15 13:42",
       "first_seen": "2026-12-14 18:50",
       "is_new": false
     },
@@ -353,7 +470,7 @@
       "keywords": "直接提及[贵州茅台]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-14 20:05",
+      "selected_at": "2026-12-15 13:42",
       "first_seen": "2026-12-14 18:50",
       "is_new": false
     },
@@ -363,9 +480,29 @@
       "keywords": "直接提及[四川长虹]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-14 20:05",
+      "selected_at": "2026-12-15 13:42",
       "first_seen": "2026-12-14 18:50",
       "is_new": false
+    },
+    {
+      "name": "中国平安",
+      "code": "601318",
+      "keywords": "直接提及[中国平安]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-15 13:42",
+      "first_seen": "2026-12-15 13:42",
+      "is_new": true
+    },
+    {
+      "name": "华昌达",
+      "code": "300278",
+      "keywords": "直接提及[华昌达]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-15 13:42",
+      "first_seen": "2026-12-15 13:42",
+      "is_new": true
     },
     {
       "name": "云天化",
@@ -373,7 +510,7 @@
       "keywords": "直接提及[云天化]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-14 20:05",
+      "selected_at": "2026-12-15 13:42",
       "first_seen": "2026-12-14 19:20",
       "is_new": false
     },
@@ -383,9 +520,19 @@
       "keywords": "直接提及[君正集团]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-14 20:05",
+      "selected_at": "2026-12-15 13:42",
       "first_seen": "2026-12-14 19:20",
       "is_new": false
+    },
+    {
+      "name": "中恒电气",
+      "code": "002364",
+      "keywords": "直接提及[中恒电气]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-15 13:42",
+      "first_seen": "2026-12-15 13:42",
+      "is_new": true
     },
     {
       "name": "华升股份",
@@ -393,7 +540,7 @@
       "keywords": "直接提及[华升股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-14 20:05",
+      "selected_at": "2026-12-15 13:42",
       "first_seen": "2026-12-14 18:50",
       "is_new": false
     },
@@ -403,7 +550,7 @@
       "keywords": "直接提及[捷荣技术]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-14 20:05",
+      "selected_at": "2026-12-15 13:42",
       "first_seen": "2026-12-14 18:50",
       "is_new": false
     },
@@ -413,7 +560,7 @@
       "keywords": "直接提及[海尔智家]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-14 20:05",
+      "selected_at": "2026-12-15 13:42",
       "first_seen": "2026-12-14 18:50",
       "is_new": false
     },
@@ -423,27 +570,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.14%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-14 20:05",
-      "first_seen": "2026-12-14 18:50",
-      "is_new": false
-    },
-    {
-      "name": "华电辽能",
-      "code": "600396",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率7.03%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-14 20:05",
-      "first_seen": "2026-12-14 18:50",
-      "is_new": false
-    },
-    {
-      "name": "杭州热电",
-      "code": "605011",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.03\">涨幅10.03%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.86%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-14 20:05",
+      "selected_at": "2026-12-15 13:42",
       "first_seen": "2026-12-14 18:50",
       "is_new": false
     },
@@ -453,17 +580,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.03\">涨幅10.03%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.03%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-14 20:05",
-      "first_seen": "2026-12-14 18:50",
-      "is_new": false
-    },
-    {
-      "name": "扬州金泉",
-      "code": "603307",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.02\">涨幅10.02%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.41%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-14 20:05",
+      "selected_at": "2026-12-15 13:42",
       "first_seen": "2026-12-14 18:50",
       "is_new": false
     }
