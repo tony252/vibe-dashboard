@@ -498546,5 +498546,36 @@
         }
       ]
     }
+  },
+  "2026-12-15": {
+    "高欣资金净流入": {
+      "time": "09:24",
+      "picks": [
+        {
+          "code": "600900",
+          "name": "长江电力",
+          "net_amount_5d": -31357.0,
+          "net_ratio_avg": -1.54,
+          "positive_days": 2,
+          "change_pct": -0.13,
+          "price": 30.6,
+          "score": 10.04
+        },
+        {
+          "code": "600887",
+          "name": "伊利股份",
+          "net_amount_5d": -12253.0,
+          "net_ratio_avg": -0.83,
+          "positive_days": 1,
+          "change_pct": 0.06,
+          "price": 34.72,
+          "score": 5.04
+        }
+      ]
+    },
+    "杰克船长": {
+      "time": "09:24",
+      "picks": []
+    }
   }
 }
