@@ -1,29 +1,24 @@
 {
-  "date": "2026-12-15",
-  "updated_at": "2026-12-15 20:54:57",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16 18:33:45",
   "stats": {
-    "processed": 15,
+    "processed": 9,
     "alerts": 0,
-    "filtered": 10
+    "filtered": 9
   },
   "events": [
     {
-      "time": "2026-12-15 18:14",
+      "time": "2026-12-16 18:05",
       "type": "archive",
-      "title": "工、农、中、建、交、邮储，六大行集体发声",
-      "content": "近日，中国工商银行、中国农业银行、中国银行、中国建设银行、交通银行、中国邮政储蓄银行召开会议，传达学习中央经济工作会议精神，按照全国金融系统工作会议要求...",
+      "title": "汇丰调整交通银行持股会计处理方式 股东权益料减少85亿美元",
+      "content": "汇丰控股预计，随着该行改变对所持交通银行股份的会计处理方式，其股东权益将减少85亿美元。 根据汇丰的监管公告，这家英国银行将从1月1日起按照公允价值计量所持交通银行...",
       "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/wm/2026-12-15/doc-inkefhim2130657.shtml",
+      "source_url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkeirqi1807158.shtml",
       "stocks": [
         {
           "name": "交通银行",
           "code": "601328",
           "match_reason": "直接提及[交通银行]（选股推荐）"
-        },
-        {
-          "name": "农业银行",
-          "code": "601288",
-          "match_reason": "直接提及[农业银行]（选股推荐）"
         }
       ],
       "verification": {
@@ -32,17 +27,161 @@
       }
     },
     {
-      "time": "2026-12-15 18:07",
+      "time": "2026-12-16 12:18",
       "type": "archive",
-      "title": "上海贝岭13天大涨47%之后，这只5连板牛股已经在接力！",
-      "content": "来源：证券市场周刊杂志市场号 文 |水岸 12月15日的市场，“不上不下”，但更进一步来观察，却可以发现多个“方向鲜明”的特征，一边是以低位连板或涨停的方式走成短期黑马...",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/stock/s/2026-12-15/doc-inkefhin7407293.shtml",
+      "title": "【午报】双创指数探底回升均涨超1%，算力硬件、半导体板块联袂走强",
+      "content": "①今日早盘低开高走，创业板指与科创50指数双双涨超1%，量能也有所提升，其中CPO、半导体芯片产业链探底回升震荡走强；\n②个股层面，早盘涨停数量为29家，封板率为63%，连板股数量为6家，首开股份、中旗新材3连板。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2563499",
       "stocks": [
         {
-          "name": "上海贝岭",
-          "code": "600171",
-          "match_reason": "直接提及[上海贝岭]（选股推荐）"
+          "name": "中旗新材",
+          "code": "001212",
+          "match_reason": "直接提及[中旗新材]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-16 08:30",
+      "type": "archive",
+      "title": "12月16日投资避雷针：机器人概念人气股收到上交所监管工作函",
+      "content": "①1-11月，全国房地产开发投资60761亿元，同比下降22.1%；\n②上交所向华新精科下发监管工作函；\n③美股三大指数高开低走集体收跌，纳指、道指年内转跌，英伟达较10月高点回落超50%。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2563245",
+      "stocks": [
+        {
+          "name": "华新精科",
+          "code": "603370",
+          "match_reason": "直接提及[华新精科]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-16 08:12",
+      "type": "archive",
+      "title": "券商晨会精华：景气向上需求高增，储能壁垒重塑盈利格局",
+      "content": "中信证券认为，景气向上需求高增，储能壁垒重塑盈利格局；中信建投认为，美联储加息路径逐渐清晰，黄金股底部抬升；华泰证券认为，AI助力量子对密码“攻防”双线提速。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2563223",
+      "stocks": [
+        {
+          "name": "中信证券",
+          "code": "600030",
+          "match_reason": "直接提及[中信证券]（选股推荐）"
+        },
+        {
+          "name": "华泰证券",
+          "code": "601688",
+          "match_reason": "直接提及[华泰证券]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-15 17:53",
+      "type": "archive",
+      "title": "【数据看盘】中证500ETF嘉实成交额激增超6倍，西大街席位抢筹多只机器人概念股",
+      "content": "①中证500ETF嘉实（159922）成交额环比增长685%。\n②机器人概念今日走强，开源证券西安西大街营业部买入多只成分股，其中万向钱潮买入1.08亿，巨轮智能买入1.1亿，华昌达买入7235万。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2562754",
+      "stocks": [
+        {
+          "name": "华昌达",
+          "code": "300278",
+          "match_reason": "直接提及[华昌达]（选股推荐）"
+        },
+        {
+          "name": "巨轮智能",
+          "code": "002031",
+          "match_reason": "直接提及[巨轮智能]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-15 17:24",
+      "type": "archive",
+      "title": "市值站上七千亿大关！“家电一哥”股价历史新高，这些方向新高股也涌现",
+      "content": "①今日，美的集团股价创历史新高，总市值站上7000亿元，位列全市场个股第17位。\n②除美的集团外，今日另有11股也创历史新高，汽车、家用电器股数量相对较多。\n③若以年内新高的个股来看，贵州茅台、京沪高铁、伊利股份等7只个股在列。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2562729",
+      "stocks": [
+        {
+          "name": "伊利股份",
+          "code": "600887",
+          "match_reason": "直接提及[伊利股份]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-15 17:21",
+      "type": "archive",
+      "title": "【焦点复盘】三大指数涨跌互现，两市成交创月内地量，芯片产业链展开反攻",
+      "content": "①连板晋级率跌破一成，市场连板高度降至3连板。高位人气股亏钱效应加剧，华为产业链、量子科技等前期热点悉数退潮，格尔软件、证通电子连续2日跌停； ②沪指在20日均线和日线布林中轨线上方横盘7个交易日，若能放量收复5日均线并带动日线KDJ金叉，短线仍存冲击3700点可能。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2562695",
+      "stocks": [
+        {
+          "name": "证通电子",
+          "code": "002197",
+          "match_reason": "直接提及[证通电子]（选股推荐）"
+        },
+        {
+          "name": "格尔软件",
+          "code": "603232",
+          "match_reason": "直接提及[格尔软件]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-15 16:47",
+      "type": "archive",
+      "title": "【每日收评】创业板指探底回升小幅收红，两市成交额不足1.4万亿，高位人气股集体退潮",
+      "content": "①今日市场探底回升，沪指微跌收盘，创业板指、深成指均小幅收红，两市成交额已不足1.4万亿，其中机器人概念、半导体芯片产业链表现活跃；\n②高位人气股集体退潮，常山北明、荣联科技、格尔软件、华东重机等跌停，九阳股份跌超9%。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2562669",
+      "stocks": [
+        {
+          "name": "荣联科技",
+          "code": "002642",
+          "match_reason": "直接提及[荣联科技]（选股推荐）"
+        },
+        {
+          "name": "格尔软件",
+          "code": "603232",
+          "match_reason": "直接提及[格尔软件]（选股推荐）"
+        },
+        {
+          "name": "华东重机",
+          "code": "002685",
+          "match_reason": "直接提及[华东重机]（选股推荐）"
+        },
+        {
+          "name": "常山北明",
+          "code": "000158",
+          "match_reason": "直接提及[常山北明]（选股推荐）"
         }
       ],
       "verification": {
@@ -62,149 +201,6 @@
           "name": "华新精科",
           "code": "603370",
           "match_reason": "直接提及[华新精科]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-15 08:05",
-      "type": "archive",
-      "title": "券商晨会精华：GPT-6.3 Astra升级音视频感知，推动机器人研发与验证提速",
-      "content": "中信证券认为，GPT-6.3 Astra升级音视频感知，推动机器人研发与验证提速；光大证券认为，关注低位防御资产；招商证券认为，港股短期不宜追高。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2562089",
-      "stocks": [
-        {
-          "name": "中信证券",
-          "code": "600030",
-          "match_reason": "直接提及[中信证券]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-14 17:45",
-      "type": "archive",
-      "title": "【数据看盘】多只半导体相关ETF上周份额大增，彩田路席位1.49亿元买入神州信息",
-      "content": "①多只半导体相关ETF上周份额大增，科创半导体ETF华夏（588170）上周份额增长90.96亿份位居首位。\n②量子科技人气股神州信息获华泰证券深圳彩田路席位买入1.49亿。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2561614",
-      "stocks": [
-        {
-          "name": "神州信息",
-          "code": "000555",
-          "match_reason": "直接提及[神州信息]（选股推荐）"
-        },
-        {
-          "name": "华泰证券",
-          "code": "601688",
-          "match_reason": "直接提及[华泰证券]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-14 17:20",
-      "type": "archive",
-      "title": "【焦点复盘】科创50高开低走跌超1%，两市成交额跌破1.5万亿，人形机器人概念持续站上风口",
-      "content": "①连板晋级率维持三成，高位股继续展开缩圈抱团，最高标西安饮食全天巨量分歧，华为产业链继续展开高低切，捷荣技术遭遇2连跌停；\n②沪指继续围绕3600-3700点箱体展开窄幅震荡，指数重新开启新一轮反弹仍需关注该指数能否放量站稳60日均线上方。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2561566",
-      "stocks": [
-        {
-          "name": "捷荣技术",
-          "code": "002855",
-          "match_reason": "直接提及[捷荣技术]（选股推荐）"
-        },
-        {
-          "name": "西安饮食",
-          "code": "000721",
-          "match_reason": "直接提及[西安饮食]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-14 17:15",
-      "type": "archive",
-      "title": "仅隔12个交易日！千元股又剩“茅台独苗”，近年行情扫描，此前市场一度5股同框",
-      "content": "①今日，寒武纪破跌1000元，A股千元股仅剩贵州茅台1只，上一次出现这一局面是在11月26日，距今12个交易日。\n②自“924”行情以来，A股市场累计涌现千元股8只，若以收盘价计算，合计共有6只。\n③近年千元股扩容主要始于2025年8月20日，出现5只千元股同框的交易日共57个。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2561562",
-      "stocks": [
-        {
-          "name": "贵州茅台",
-          "code": "600519",
-          "match_reason": "直接提及[贵州茅台]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-14 13:17",
-      "type": "archive",
-      "title": "华为按下800V快进键，相关概念股一字板",
-      "content": "①12月14日早盘，中恒电气一字涨停，触发因素是华为将全面推进800V直流供电解决方案的成熟与应用。\n②中恒电气800V直流方案全链路综合效率可提升至96%以上，近三年已交付1.5GW的LVDC和4.5GW的MVDC电源系统。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2561149",
-      "stocks": [
-        {
-          "name": "中恒电气",
-          "code": "002364",
-          "match_reason": "直接提及[中恒电气]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-14 12:06",
-      "type": "archive",
-      "title": "【午报】三大指数冲高回落小幅收红，电力、电网设备板块领涨，量子科技概念陷入调整",
-      "content": "①今日早盘市场冲高回落，三大指数均小幅上涨，市场热点快速轮动，电力、电网设备方向领涨，汽车整车板块走强，量子科技、华为算力陷入调整；\n②个股层面，今日早盘涨停数量为45家，炸板率为45%，连板股数量为16家，西安饮食6连板。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2561096",
-      "stocks": [
-        {
-          "name": "西安饮食",
-          "code": "000721",
-          "match_reason": "直接提及[西安饮食]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-14 07:45",
-      "type": "archive",
-      "title": "券商晨会精华：震荡持续，注重结构",
-      "content": "中信建投认为，震荡持续，注重结构；中金公司认为，电力设备内需有底筑根基，出海有势启新篇；中信证券认为，静待压力测试落地，以质量与类红利为底仓跨年。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2560820",
-      "stocks": [
-        {
-          "name": "中信证券",
-          "code": "600030",
-          "match_reason": "直接提及[中信证券]（选股推荐）"
         }
       ],
       "verification": {
@@ -247,45 +243,45 @@
       "现金管理"
     ]
   },
-  "mode": "scan",
+  "mode": "report",
   "week": 51,
   "stock_meta": {
-    "600030": "2026-12-15 18:40",
-    "000721": "2026-12-15 18:40",
-    "601328": "2026-12-15 18:40",
-    "601288": "2026-12-15 18:40",
-    "600171": "2026-12-15 18:40",
-    "603370": "2026-12-15 18:40",
-    "000555": "2026-12-15 18:40",
-    "601688": "2026-12-15 18:40",
-    "002855": "2026-12-15 18:40",
-    "600519": "2026-12-15 18:40",
-    "002364": "2026-12-15 18:40",
-    "605068": "2026-12-15 18:40",
-    "001201": "2026-12-15 18:40",
-    "603307": "2026-12-15 18:40",
-    "003039": "2026-12-15 18:40"
+    "603370": "2026-12-16 18:33",
+    "603232": "2026-12-16 18:33",
+    "601328": "2026-12-16 18:33",
+    "001212": "2026-12-16 18:33",
+    "600030": "2026-12-16 18:33",
+    "601688": "2026-12-16 18:33",
+    "300278": "2026-12-16 18:33",
+    "002031": "2026-12-16 18:33",
+    "600887": "2026-12-16 18:33",
+    "002197": "2026-12-16 18:33",
+    "002642": "2026-12-16 18:33",
+    "002685": "2026-12-16 18:33",
+    "000158": "2026-12-16 18:33",
+    "603926": "2026-12-16 18:33",
+    "605068": "2026-12-16 18:33"
   },
   "watchlist": [
     {
-      "name": "中信证券",
-      "code": "600030",
-      "keywords": "直接提及[中信证券]（选股推荐）",
+      "name": "华新精科",
+      "code": "603370",
+      "keywords": "直接提及[华新精科]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-15 20:57",
-      "first_seen": "2026-12-15 18:40",
-      "is_new": false
+      "selected_at": "2026-12-16 18:33",
+      "first_seen": "2026-12-16 18:33",
+      "is_new": true
     },
     {
-      "name": "西安饮食",
-      "code": "000721",
-      "keywords": "直接提及[西安饮食]（选股推荐）",
+      "name": "格尔软件",
+      "code": "603232",
+      "keywords": "直接提及[格尔软件]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-15 20:57",
-      "first_seen": "2026-12-15 18:40",
-      "is_new": false
+      "selected_at": "2026-12-16 18:33",
+      "first_seen": "2026-12-16 18:33",
+      "is_new": true
     },
     {
       "name": "交通银行",
@@ -293,49 +289,29 @@
       "keywords": "直接提及[交通银行]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-15 20:57",
-      "first_seen": "2026-12-15 18:40",
-      "is_new": false
+      "selected_at": "2026-12-16 18:33",
+      "first_seen": "2026-12-16 18:33",
+      "is_new": true
     },
     {
-      "name": "农业银行",
-      "code": "601288",
-      "keywords": "直接提及[农业银行]（选股推荐）",
+      "name": "中旗新材",
+      "code": "001212",
+      "keywords": "直接提及[中旗新材]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-15 20:57",
-      "first_seen": "2026-12-15 18:40",
-      "is_new": false
+      "selected_at": "2026-12-16 18:33",
+      "first_seen": "2026-12-16 18:33",
+      "is_new": true
     },
     {
-      "name": "上海贝岭",
-      "code": "600171",
-      "keywords": "直接提及[上海贝岭]（选股推荐）",
+      "name": "中信证券",
+      "code": "600030",
+      "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-15 20:57",
-      "first_seen": "2026-12-15 18:40",
-      "is_new": false
-    },
-    {
-      "name": "华新精科",
-      "code": "603370",
-      "keywords": "直接提及[华新精科]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-15 20:57",
-      "first_seen": "2026-12-15 18:40",
-      "is_new": false
-    },
-    {
-      "name": "神州信息",
-      "code": "000555",
-      "keywords": "直接提及[神州信息]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-15 20:57",
-      "first_seen": "2026-12-15 18:40",
-      "is_new": false
+      "selected_at": "2026-12-16 18:33",
+      "first_seen": "2026-12-16 18:33",
+      "is_new": true
     },
     {
       "name": "华泰证券",
@@ -343,39 +319,89 @@
       "keywords": "直接提及[华泰证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-15 20:57",
-      "first_seen": "2026-12-15 18:40",
-      "is_new": false
+      "selected_at": "2026-12-16 18:33",
+      "first_seen": "2026-12-16 18:33",
+      "is_new": true
     },
     {
-      "name": "捷荣技术",
-      "code": "002855",
-      "keywords": "直接提及[捷荣技术]（选股推荐）",
+      "name": "华昌达",
+      "code": "300278",
+      "keywords": "直接提及[华昌达]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-15 20:57",
-      "first_seen": "2026-12-15 18:40",
-      "is_new": false
+      "selected_at": "2026-12-16 18:33",
+      "first_seen": "2026-12-16 18:33",
+      "is_new": true
     },
     {
-      "name": "贵州茅台",
-      "code": "600519",
-      "keywords": "直接提及[贵州茅台]（选股推荐）",
+      "name": "巨轮智能",
+      "code": "002031",
+      "keywords": "直接提及[巨轮智能]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-15 20:57",
-      "first_seen": "2026-12-15 18:40",
-      "is_new": false
+      "selected_at": "2026-12-16 18:33",
+      "first_seen": "2026-12-16 18:33",
+      "is_new": true
     },
     {
-      "name": "中恒电气",
-      "code": "002364",
-      "keywords": "直接提及[中恒电气]（选股推荐）",
+      "name": "伊利股份",
+      "code": "600887",
+      "keywords": "直接提及[伊利股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-15 20:57",
-      "first_seen": "2026-12-15 18:40",
-      "is_new": false
+      "selected_at": "2026-12-16 18:33",
+      "first_seen": "2026-12-16 18:33",
+      "is_new": true
+    },
+    {
+      "name": "证通电子",
+      "code": "002197",
+      "keywords": "直接提及[证通电子]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-16 18:33",
+      "first_seen": "2026-12-16 18:33",
+      "is_new": true
+    },
+    {
+      "name": "荣联科技",
+      "code": "002642",
+      "keywords": "直接提及[荣联科技]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-16 18:33",
+      "first_seen": "2026-12-16 18:33",
+      "is_new": true
+    },
+    {
+      "name": "华东重机",
+      "code": "002685",
+      "keywords": "直接提及[华东重机]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-16 18:33",
+      "first_seen": "2026-12-16 18:33",
+      "is_new": true
+    },
+    {
+      "name": "常山北明",
+      "code": "000158",
+      "keywords": "直接提及[常山北明]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-16 18:33",
+      "first_seen": "2026-12-16 18:33",
+      "is_new": true
+    },
+    {
+      "name": "铁流股份",
+      "code": "603926",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.96%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-16 18:33",
+      "first_seen": "2026-12-16 18:33",
+      "is_new": true
     },
     {
       "name": "明新旭腾",
@@ -383,39 +409,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.14%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-15 20:57",
-      "first_seen": "2026-12-15 18:40",
-      "is_new": false
-    },
-    {
-      "name": "东瑞股份",
-      "code": "001201",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.03\">涨幅10.03%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.03%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-15 20:57",
-      "first_seen": "2026-12-15 18:40",
-      "is_new": false
-    },
-    {
-      "name": "扬州金泉",
-      "code": "603307",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.02\">涨幅10.02%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.41%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-15 20:57",
-      "first_seen": "2026-12-15 18:40",
-      "is_new": false
-    },
-    {
-      "name": "顺控发展",
-      "code": "003039",
-      "keywords": "放量",
-      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"11.4\">量比11.4</span> | <span class=\"turnover-val\">换手率0.00%</span>",
-      "source": "菠菜",
-      "selected_at": "2026-12-15 20:57",
-      "first_seen": "2026-12-15 18:40",
-      "is_new": false
+      "selected_at": "2026-12-16 18:33",
+      "first_seen": "2026-12-16 18:33",
+      "is_new": true
     }
   ]
 }
