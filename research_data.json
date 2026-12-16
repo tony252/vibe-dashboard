@@ -1,8 +1,8 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16 18:33:45",
+  "updated_at": "2026-12-16 18:47:44",
   "stats": {
-    "processed": 9,
+    "processed": 17,
     "alerts": 0,
     "filtered": 9
   },
@@ -243,7 +243,7 @@
       "现金管理"
     ]
   },
-  "mode": "report",
+  "mode": "scan",
   "week": 51,
   "stock_meta": {
     "603370": "2026-12-16 18:33",
@@ -269,9 +269,9 @@
       "keywords": "直接提及[华新精科]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-16 18:33",
+      "selected_at": "2026-12-16 18:50",
       "first_seen": "2026-12-16 18:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "格尔软件",
@@ -279,9 +279,9 @@
       "keywords": "直接提及[格尔软件]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-16 18:33",
+      "selected_at": "2026-12-16 18:50",
       "first_seen": "2026-12-16 18:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "交通银行",
@@ -289,9 +289,9 @@
       "keywords": "直接提及[交通银行]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:33",
+      "selected_at": "2026-12-16 18:50",
       "first_seen": "2026-12-16 18:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中旗新材",
@@ -299,9 +299,9 @@
       "keywords": "直接提及[中旗新材]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:33",
+      "selected_at": "2026-12-16 18:50",
       "first_seen": "2026-12-16 18:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中信证券",
@@ -309,9 +309,9 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:33",
+      "selected_at": "2026-12-16 18:50",
       "first_seen": "2026-12-16 18:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "华泰证券",
@@ -319,9 +319,9 @@
       "keywords": "直接提及[华泰证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:33",
+      "selected_at": "2026-12-16 18:50",
       "first_seen": "2026-12-16 18:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "华昌达",
@@ -329,9 +329,9 @@
       "keywords": "直接提及[华昌达]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:33",
+      "selected_at": "2026-12-16 18:50",
       "first_seen": "2026-12-16 18:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "巨轮智能",
@@ -339,9 +339,9 @@
       "keywords": "直接提及[巨轮智能]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:33",
+      "selected_at": "2026-12-16 18:50",
       "first_seen": "2026-12-16 18:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "伊利股份",
@@ -349,9 +349,9 @@
       "keywords": "直接提及[伊利股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:33",
+      "selected_at": "2026-12-16 18:50",
       "first_seen": "2026-12-16 18:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "证通电子",
@@ -359,9 +359,9 @@
       "keywords": "直接提及[证通电子]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:33",
+      "selected_at": "2026-12-16 18:50",
       "first_seen": "2026-12-16 18:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "荣联科技",
@@ -369,9 +369,9 @@
       "keywords": "直接提及[荣联科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:33",
+      "selected_at": "2026-12-16 18:50",
       "first_seen": "2026-12-16 18:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "华东重机",
@@ -379,9 +379,9 @@
       "keywords": "直接提及[华东重机]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:33",
+      "selected_at": "2026-12-16 18:50",
       "first_seen": "2026-12-16 18:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "常山北明",
@@ -389,9 +389,9 @@
       "keywords": "直接提及[常山北明]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:33",
+      "selected_at": "2026-12-16 18:50",
       "first_seen": "2026-12-16 18:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "铁流股份",
@@ -399,9 +399,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.96%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-16 18:33",
+      "selected_at": "2026-12-16 18:50",
       "first_seen": "2026-12-16 18:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "明新旭腾",
@@ -409,9 +409,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.14%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-16 18:33",
+      "selected_at": "2026-12-16 18:50",
       "first_seen": "2026-12-16 18:33",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
