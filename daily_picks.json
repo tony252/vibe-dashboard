@@ -507593,5 +507593,145 @@
         }
       ]
     }
+  },
+  "2026-12-16": {
+    "杰克船长": {
+      "time": "08:49",
+      "picks": [
+        {
+          "name": "铁流股份",
+          "code": "603926",
+          "price": "23.000",
+          "change": 9.995,
+          "turnover": "4.9612",
+          "score": 108,
+          "limit_score": 33,
+          "total": 108,
+          "level": "⭐⭐⭐强力🔥",
+          "action": "重仓30%",
+          "rules": [
+            "换手温和",
+            "强势",
+            "价格适中",
+            "上涨趋势",
+            "🔥涨停信号",
+            "站上MA5"
+          ],
+          "change_val": 9.995,
+          "chan_score": 0,
+          "chan_buy": null,
+          "chan_buy_price": "23.000",
+          "chan_bottom_div": null,
+          "chan_confidence": 0,
+          "final_score": 108
+        },
+        {
+          "name": "上海贝岭",
+          "code": "600171",
+          "price": "25.540",
+          "change": 9.991,
+          "turnover": "7.36034",
+          "score": 104,
+          "limit_score": 33,
+          "total": 104,
+          "level": "⭐⭐⭐强力🔥",
+          "action": "重仓30%",
+          "rules": [
+            "换手适中",
+            "强势",
+            "价格适中",
+            "上涨趋势",
+            "🔥涨停信号",
+            "站上MA5"
+          ],
+          "change_val": 9.991,
+          "chan_score": 0,
+          "chan_buy": null,
+          "chan_buy_price": "25.540",
+          "chan_bottom_div": null,
+          "chan_confidence": 0,
+          "final_score": 104
+        },
+        {
+          "name": "通达动力",
+          "code": "002576",
+          "price": "14.670",
+          "change": 9.97,
+          "turnover": "8.56329",
+          "score": 104,
+          "limit_score": 33,
+          "total": 104,
+          "level": "⭐⭐⭐强力🔥",
+          "action": "重仓30%",
+          "rules": [
+            "换手适中",
+            "强势",
+            "价格适中",
+            "上涨趋势",
+            "🔥涨停信号",
+            "站上MA5"
+          ],
+          "change_val": 9.97,
+          "chan_score": 0,
+          "chan_buy": null,
+          "chan_buy_price": "14.670",
+          "chan_bottom_div": null,
+          "chan_confidence": 0,
+          "final_score": 104
+        },
+        {
+          "name": "德龙汇能",
+          "code": "000593",
+          "price": "20.530",
+          "change": 10.021,
+          "turnover": "5.93564",
+          "score": 103,
+          "limit_score": 33,
+          "total": 103,
+          "level": "⭐⭐⭐强力🔥",
+          "action": "重仓30%",
+          "rules": [
+            "换手温和",
+            "价格适中",
+            "上涨趋势",
+            "🔥涨停信号",
+            "站上MA5"
+          ],
+          "change_val": 10.021,
+          "chan_score": 0,
+          "chan_buy": null,
+          "chan_buy_price": "20.530",
+          "chan_bottom_div": null,
+          "chan_confidence": 0,
+          "final_score": 103
+        },
+        {
+          "name": "镇海股份",
+          "code": "603637",
+          "price": "10.980",
+          "change": 10.02,
+          "turnover": "4.8259",
+          "score": 103,
+          "limit_score": 33,
+          "total": 103,
+          "level": "⭐⭐⭐强力🔥",
+          "action": "重仓30%",
+          "rules": [
+            "换手温和",
+            "价格适中",
+            "上涨趋势",
+            "🔥涨停信号",
+            "站上MA5"
+          ],
+          "change_val": 10.02,
+          "chan_score": 0,
+          "chan_buy": null,
+          "chan_buy_price": "10.980",
+          "chan_bottom_div": null,
+          "chan_confidence": 0,
+          "final_score": 103
+        }
+      ]
+    }
   }
 }
