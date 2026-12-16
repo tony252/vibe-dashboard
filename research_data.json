@@ -1,12 +1,74 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16 18:47:44",
+  "updated_at": "2026-12-16 20:02:46",
   "stats": {
-    "processed": 17,
+    "processed": 28,
     "alerts": 0,
-    "filtered": 9
+    "filtered": 12
   },
   "events": [
+    {
+      "time": "2026-12-16 19:54",
+      "type": "archive",
+      "title": "白酒龙头集体“哑火”！吃喝板块表现不振，食品饮料ETF华宝（515710）标的指数收跌1.64%",
+      "content": "吃喝板块今日（12月16日）表现不佳，白酒、大众品均走势萎靡。截至收盘，一鸣食品跌超6%，会稽山跌超5%，贵州茅台、五粮液、泸州老窖、山西汾酒...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/money/fund/etf/2026-12-16/doc-inkeirqq1291797.shtml",
+      "stocks": [
+        {
+          "name": "泸州老窖",
+          "code": "000568",
+          "match_reason": "直接提及[泸州老窖]（选股推荐）"
+        },
+        {
+          "name": "五粮液",
+          "code": "000858",
+          "match_reason": "直接提及[五粮液]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-16 19:41",
+      "type": "archive",
+      "title": "明年金融服务怎么做？六大行集体表态：政策节奏往哪走，信贷供给就跟到哪",
+      "content": "中央经济工作会议闭幕后，工商银行、农业银行、中国银行、建设银行、交通银行、邮储银行六家国有大型商业银行相继召开党委会议或党委（扩大）会议，传达学习会议精神...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeirqq1255747.shtml",
+      "stocks": [
+        {
+          "name": "农业银行",
+          "code": "601288",
+          "match_reason": "直接提及[农业银行]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-16 19:12",
+      "type": "archive",
+      "title": "六连板后跌停，老字号餐饮龙头“生意经”如何念？",
+      "content": " 12月16日，西安饮食跌停收盘，报8.97元/股，此前公司股价连续六个交易日涨停。然而，坐拥西安饭庄、老孙家等众多老字号品牌的西安饮食，仍面临盈利难题。",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/roll/2026-12-16/doc-inkeirqq1260776.shtml",
+      "stocks": [
+        {
+          "name": "西安饮食",
+          "code": "000721",
+          "match_reason": "直接提及[西安饮食]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-16 18:05",
       "type": "archive",
@@ -260,7 +322,11 @@
     "002685": "2026-12-16 18:33",
     "000158": "2026-12-16 18:33",
     "603926": "2026-12-16 18:33",
-    "605068": "2026-12-16 18:33"
+    "605068": "2026-12-16 18:33",
+    "000568": "2026-12-16 20:05",
+    "000858": "2026-12-16 20:05",
+    "601288": "2026-12-16 20:05",
+    "000721": "2026-12-16 20:05"
   },
   "watchlist": [
     {
@@ -269,7 +335,7 @@
       "keywords": "直接提及[华新精科]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-16 18:50",
+      "selected_at": "2026-12-16 20:05",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
     },
@@ -279,9 +345,49 @@
       "keywords": "直接提及[格尔软件]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-16 18:50",
+      "selected_at": "2026-12-16 20:05",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
+    },
+    {
+      "name": "泸州老窖",
+      "code": "000568",
+      "keywords": "直接提及[泸州老窖]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-16 20:05",
+      "first_seen": "2026-12-16 20:05",
+      "is_new": true
+    },
+    {
+      "name": "五粮液",
+      "code": "000858",
+      "keywords": "直接提及[五粮液]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-16 20:05",
+      "first_seen": "2026-12-16 20:05",
+      "is_new": true
+    },
+    {
+      "name": "农业银行",
+      "code": "601288",
+      "keywords": "直接提及[农业银行]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-16 20:05",
+      "first_seen": "2026-12-16 20:05",
+      "is_new": true
+    },
+    {
+      "name": "西安饮食",
+      "code": "000721",
+      "keywords": "直接提及[西安饮食]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-16 20:05",
+      "first_seen": "2026-12-16 20:05",
+      "is_new": true
     },
     {
       "name": "交通银行",
@@ -289,7 +395,7 @@
       "keywords": "直接提及[交通银行]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:50",
+      "selected_at": "2026-12-16 20:05",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
     },
@@ -299,7 +405,7 @@
       "keywords": "直接提及[中旗新材]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:50",
+      "selected_at": "2026-12-16 20:05",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
     },
@@ -309,7 +415,7 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:50",
+      "selected_at": "2026-12-16 20:05",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
     },
@@ -319,7 +425,7 @@
       "keywords": "直接提及[华泰证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:50",
+      "selected_at": "2026-12-16 20:05",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
     },
@@ -329,7 +435,7 @@
       "keywords": "直接提及[华昌达]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:50",
+      "selected_at": "2026-12-16 20:05",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
     },
@@ -339,7 +445,7 @@
       "keywords": "直接提及[巨轮智能]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:50",
+      "selected_at": "2026-12-16 20:05",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
     },
@@ -349,7 +455,7 @@
       "keywords": "直接提及[伊利股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:50",
+      "selected_at": "2026-12-16 20:05",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
     },
@@ -359,7 +465,7 @@
       "keywords": "直接提及[证通电子]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:50",
+      "selected_at": "2026-12-16 20:05",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
     },
@@ -369,47 +475,7 @@
       "keywords": "直接提及[荣联科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 18:50",
-      "first_seen": "2026-12-16 18:33",
-      "is_new": false
-    },
-    {
-      "name": "华东重机",
-      "code": "002685",
-      "keywords": "直接提及[华东重机]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-16 18:50",
-      "first_seen": "2026-12-16 18:33",
-      "is_new": false
-    },
-    {
-      "name": "常山北明",
-      "code": "000158",
-      "keywords": "直接提及[常山北明]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-16 18:50",
-      "first_seen": "2026-12-16 18:33",
-      "is_new": false
-    },
-    {
-      "name": "铁流股份",
-      "code": "603926",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.96%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-16 18:50",
-      "first_seen": "2026-12-16 18:33",
-      "is_new": false
-    },
-    {
-      "name": "明新旭腾",
-      "code": "605068",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.14%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-16 18:50",
+      "selected_at": "2026-12-16 20:05",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
     }
