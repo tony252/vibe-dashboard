@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "yimeng": [
     {
       "code": "002467",
@@ -173,112 +173,89 @@
   ],
   "stocks": [
     {
-      "code": "300278",
-      "name": "华昌达",
-      "price": 4.13,
-      "change_pct": 20.06,
-      "turnover": 9.0,
-      "change_5d": 12.0,
-      "volume": 5.086,
+      "code": "300508",
+      "name": "维宏股份",
+      "price": 52.99,
+      "change_pct": 15.7,
+      "turnover": 11.2,
+      "change_5d": 9.4,
+      "volume": 4.876,
       "tag": "newhigh",
       "score": 5,
-      "reason": "涨幅榜前列(第1名),飙升20.1%"
+      "reason": "涨幅榜前列(第1名),飙升15.7%"
+    },
+    {
+      "code": "300608",
+      "name": "思特奇",
+      "price": 10.23,
+      "change_pct": 14.17,
+      "turnover": 8.7,
+      "change_5d": 8.5,
+      "volume": 2.654,
+      "tag": "newhigh",
+      "score": 5,
+      "reason": "涨幅榜前列(第2名),飙升14.2%"
+    },
+    {
+      "code": "920906",
+      "name": "舜宇精工",
+      "price": 15.66,
+      "change_pct": 14.06,
+      "turnover": 8.0,
+      "change_5d": 8.4,
+      "volume": 0.419,
+      "tag": "newhigh",
+      "score": 5,
+      "reason": "涨幅榜前列(第3名),飙升14.1%"
     },
     {
       "code": "301502",
       "name": "华阳智能",
-      "price": 62.92,
-      "change_pct": 20.01,
-      "turnover": 27.9,
-      "change_5d": 12.0,
-      "volume": 3.759,
-      "tag": "newhigh",
-      "score": 5,
-      "reason": "涨幅榜前列(第2名),飙升20.0%"
-    },
-    {
-      "code": "301513",
-      "name": "尚水智能",
-      "price": 58.68,
-      "change_pct": 20.0,
-      "turnover": 37.8,
-      "change_5d": 12.0,
-      "volume": 4.481,
-      "tag": "newhigh",
-      "score": 5,
-      "reason": "涨幅榜前列(第3名),飙升20.0%"
-    },
-    {
-      "code": "301583",
-      "name": "托伦斯",
-      "price": 125.7,
-      "change_pct": 7.24,
-      "turnover": 30.9,
-      "change_5d": 4.3,
-      "volume": 11.7,
+      "price": 65.01,
+      "change_pct": 3.32,
+      "turnover": 13.9,
+      "change_5d": 2.0,
+      "volume": 2.118,
       "tag": "volume",
       "score": 5,
-      "reason": "量价齐升,换手30.9%,成交11.7亿"
+      "reason": "量价齐升,换手13.9%,成交2.1亿"
     },
     {
-      "code": "000759",
-      "name": "中百集团",
-      "price": 5.95,
-      "change_pct": 6.44,
-      "turnover": 27.6,
-      "change_5d": 3.9,
-      "volume": 10.778,
-      "tag": "volume",
-      "score": 5,
-      "reason": "量价齐升,换手27.6%,成交10.8亿"
-    },
-    {
-      "code": "002467",
-      "name": "二六三",
-      "price": 6.15,
-      "change_pct": 6.22,
-      "turnover": 34.0,
-      "change_5d": 3.7,
-      "volume": 29.147,
-      "tag": "volume",
-      "score": 5,
-      "reason": "量价齐升,换手34.0%,成交29.1亿"
-    },
-    {
-      "code": "688845",
-      "name": "傲拓科技",
-      "price": 50.58,
-      "change_pct": 2.26,
-      "turnover": 21.0,
-      "change_5d": 1.4,
-      "volume": 3.017,
+      "code": "688836",
+      "name": "宇树科技",
+      "price": 761.01,
+      "change_pct": 3.83,
+      "turnover": 4.9,
+      "change_5d": 2.3,
+      "volume": 11.113,
       "tag": "resilient",
       "score": 4,
-      "reason": "高换手21.0%,成交3.0亿"
+      "reason": "高换手4.9%,成交11.1亿"
     },
     {
-      "code": "600797",
-      "name": "浙大网新",
-      "price": 9.14,
-      "change_pct": 2.24,
-      "turnover": 43.0,
-      "change_5d": 1.3,
-      "volume": 42.479,
+      "code": "603232",
+      "name": "格尔软件",
+      "price": 19.25,
+      "change_pct": 3.05,
+      "turnover": 6.9,
+      "change_5d": 1.8,
+      "volume": 2.9,
       "tag": "resilient",
       "score": 4,
-      "reason": "高换手43.0%,成交42.5亿"
+      "reason": "高换手6.9%,成交2.9亿"
     },
     {
-      "code": "600408",
-      "name": "安泰集团",
-      "price": 3.85,
-      "change_pct": 1.58,
-      "turnover": 19.2,
-      "change_5d": 0.9,
-      "volume": 7.368,
+      "code": "300300",
+      "name": "海峡创新",
+      "price": 8.79,
+      "change_pct": 2.93,
+      "turnover": 5.1,
+      "change_5d": 1.8,
+      "volume": 3.001,
       "tag": "resilient",
       "score": 4,
-      "reason": "高换手19.2%,成交7.4亿"
+      "reason": "高换手5.1%,成交3.0亿"
     }
-  ]
+  ],
+  "updated_at": "2026-12-16 09:42:59"
 }
