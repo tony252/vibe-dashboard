@@ -2,10 +2,10 @@
  "mode": "cloud-daily",
  "live": true,
  "start_capital": 150000.0,
- "equity": 173134.17,
- "cash": 75398.17,
- "exposure": 97736.0,
- "ret_pct": 15.42,
+ "equity": 172742.23,
+ "cash": 76118.23,
+ "exposure": 96624.0,
+ "ret_pct": 15.16,
  "regime": "NEUTRAL",
  "regime_detail": "2026-12-15 净持仓均值 -0.05%（IF -0.0%，IH -0.1%，IC -0.0%，IM -0.0%）",
  "adaptive": {
@@ -94,21 +94,21 @@
    }
   ]
  },
- "updated": "2026-12-17 02:14",
+ "updated": "2026-12-17 22:33",
  "run_date": "2026-12-17",
  "source_freshness": {
   "strong_stocks": {
-   "updated": "2026-12-16 12:50",
+   "updated": "2026-12-17 04:08",
    "used": true,
-   "stale_days": 1
+   "stale_days": 0
   },
   "strongbuy_data": {
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "used": true,
-   "stale_days": 1
+   "stale_days": 0
   },
   "daily_picks": {
-   "updated": "2026-12-16",
+   "updated": "2026-12-17",
    "used": true,
    "stale_days": null
   }
@@ -117,22 +117,22 @@
   {
    "id": "cloud-main-A",
    "mandate": 100000.0,
-   "equity": 120076.47,
+   "equity": 119867.47,
    "cash": 46667.47,
-   "exposure": 73409.0,
-   "pnl": 20076.47,
-   "pnl_pct": 20.08,
+   "exposure": 73200.0,
+   "pnl": 19867.47,
+   "pnl_pct": 19.87,
    "status": "盈利追加",
    "strategies": "strong,strongbuy,daily_picks"
   },
   {
    "id": "cloud-sat-B",
    "mandate": 50000.0,
-   "equity": 53057.7,
-   "cash": 28730.7,
-   "exposure": 24327.0,
-   "pnl": 3057.7,
-   "pnl_pct": 6.12,
+   "equity": 52874.76,
+   "cash": 29450.76,
+   "exposure": 23424.0,
+   "pnl": 2874.76,
+   "pnl_pct": 5.75,
    "status": "盈利追加",
    "strategies": "strong,strongbuy"
   }
@@ -251,10 +251,10 @@
    "name": "南山控股",
    "qty": 100,
    "avg": 1.834,
-   "last": 1.79,
-   "value": 179.0,
-   "pnl": -4.4,
-   "pnl_pct": -2.4,
+   "last": 1.81,
+   "value": 181.0,
+   "pnl": -2.4,
+   "pnl_pct": -1.31,
    "strategy": "strong",
    "account": "cloud-main-A"
   },
@@ -275,10 +275,10 @@
    "name": "正业科技",
    "qty": 200,
    "avg": 6.745,
-   "last": 6.85,
-   "value": 1370.0,
-   "pnl": 21.0,
-   "pnl_pct": 1.56,
+   "last": 6.89,
+   "value": 1378.0,
+   "pnl": 29.0,
+   "pnl_pct": 2.15,
    "strategy": "strong",
    "account": "cloud-main-A"
   },
@@ -299,10 +299,10 @@
    "name": "新宏泽",
    "qty": 1700,
    "avg": 9.1,
-   "last": 8.93,
-   "value": 15181.0,
-   "pnl": -289.0,
-   "pnl_pct": -1.87,
+   "last": 8.76,
+   "value": 14892.0,
+   "pnl": -578.0,
+   "pnl_pct": -3.74,
    "strategy": "strong",
    "account": "cloud-main-A"
   },
@@ -323,10 +323,10 @@
    "name": "津投城开",
    "qty": 200,
    "avg": 2.245,
-   "last": 2.22,
-   "value": 444.0,
-   "pnl": -5.0,
-   "pnl_pct": -1.11,
+   "last": 2.21,
+   "value": 442.0,
+   "pnl": -7.0,
+   "pnl_pct": -1.56,
    "strategy": "strong",
    "account": "cloud-main-A"
   },
@@ -347,10 +347,10 @@
    "name": "广田集团",
    "qty": 1200,
    "avg": 0.912,
-   "last": 0.91,
-   "value": 1092.0,
-   "pnl": -2.4,
-   "pnl_pct": -0.22,
+   "last": 0.97,
+   "value": 1164.0,
+   "pnl": 69.6,
+   "pnl_pct": 6.36,
    "strategy": "strong",
    "account": "cloud-main-A"
   },
@@ -395,10 +395,10 @@
    "name": "新宏泽",
    "qty": 700,
    "avg": 9.1,
-   "last": 8.93,
-   "value": 6251.0,
-   "pnl": -119.0,
-   "pnl_pct": -1.87,
+   "last": 8.76,
+   "value": 6132.0,
+   "pnl": -238.0,
+   "pnl_pct": -3.74,
    "strategy": "strong",
    "account": "cloud-sat-B"
   },
@@ -427,42 +427,19 @@
    "account": "cloud-sat-B"
   },
   {
-   "code": "600467",
-   "name": "好当家",
-   "qty": 200,
-   "avg": 3.889,
-   "last": 3.98,
-   "value": 796.0,
-   "pnl": 18.2,
-   "pnl_pct": 2.34,
-   "strategy": "strongbuy",
-   "account": "cloud-sat-B"
-  },
-  {
    "code": "002482",
    "name": "广田集团",
    "qty": 200,
    "avg": 0.912,
-   "last": 0.91,
-   "value": 182.0,
-   "pnl": -0.4,
-   "pnl_pct": -0.22,
+   "last": 0.97,
+   "value": 194.0,
+   "pnl": 11.6,
+   "pnl_pct": 6.36,
    "strategy": "strong",
    "account": "cloud-sat-B"
   }
  ],
  "trades": [
-  {
-   "date": "2026-11-06",
-   "ts": "2026-11-06 23:16",
-   "code": "603110",
-   "name": "东方材料",
-   "side": "BUY",
-   "qty": 300,
-   "price": 22.194,
-   "reason": "strong 信号买入",
-   "account": "cloud-sat-B"
-  },
   {
    "date": "2026-11-06",
    "ts": "2026-11-06 23:16",
@@ -2651,6 +2628,17 @@
    "price": 0.912,
    "reason": "strong 信号买入",
    "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-17",
+   "ts": "2026-12-17 22:33",
+   "code": "600467",
+   "name": "好当家",
+   "side": "SELL",
+   "qty": 200,
+   "price": 3.603,
+   "reason": "止损 -7.2%",
+   "account": "cloud-sat-B"
   }
  ],
  "history": [
@@ -2855,20 +2843,20 @@
    "equity": 173521.27
   },
   {
-   "ts": "2026-12-17 02:14",
-   "equity": 173134.17
+   "ts": "2026-12-17 22:33",
+   "equity": 172742.23
   }
  ],
  "allocations": {
   "strong": {
    "alloc_total": 50000.0,
    "assigned": 50000.0,
-   "deployed": 49259.0
+   "deployed": 48943.0
   },
   "strongbuy": {
    "alloc_total": 35000.0,
    "assigned": 35000.0,
-   "deployed": 28492.0
+   "deployed": 27696.0
   },
   "daily_picks": {
    "alloc_total": 20000.0,

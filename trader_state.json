@@ -98,7 +98,7 @@
      "name": "南山控股",
      "qty": 100,
      "avg": 1.834,
-     "last": 1.79,
+     "last": 1.81,
      "strategy": "strong",
      "open_date": "2026-11-24"
     },
@@ -116,7 +116,7 @@
      "name": "正业科技",
      "qty": 200,
      "avg": 6.745,
-     "last": 6.85,
+     "last": 6.89,
      "strategy": "strong",
      "open_date": "2026-12-10"
     },
@@ -134,7 +134,7 @@
      "name": "新宏泽",
      "qty": 1700,
      "avg": 9.1,
-     "last": 8.93,
+     "last": 8.76,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -152,7 +152,7 @@
      "name": "津投城开",
      "qty": 200,
      "avg": 2.245,
-     "last": 2.22,
+     "last": 2.21,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -170,7 +170,7 @@
      "name": "广田集团",
      "qty": 1200,
      "avg": 0.912,
-     "last": 0.91,
+     "last": 0.97,
      "strategy": "strong",
      "open_date": "2026-12-17"
     }
@@ -184,7 +184,7 @@
     "strong": 0.3,
     "strongbuy": 0.2
    },
-   "cash": 28730.70337499996,
+   "cash": 29450.762924999963,
    "positions": [
     {
      "code": "000735",
@@ -218,7 +218,7 @@
      "name": "新宏泽",
      "qty": 700,
      "avg": 9.1,
-     "last": 8.93,
+     "last": 8.76,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -241,25 +241,16 @@
      "open_date": "2026-12-15"
     },
     {
-     "code": "600467",
-     "name": "好当家",
-     "qty": 200,
-     "avg": 3.889,
-     "last": 3.98,
-     "strategy": "strongbuy",
-     "open_date": "2026-12-15"
-    },
-    {
      "code": "002482",
      "name": "广田集团",
      "qty": 200,
      "avg": 0.912,
-     "last": 0.91,
+     "last": 0.97,
      "strategy": "strong",
      "open_date": "2026-12-17"
     }
    ],
-   "realized": 2998.652875000005
+   "realized": 2940.9124250000054
   }
  ],
  "history": [
@@ -464,22 +455,11 @@
    "equity": 173521.27
   },
   {
-   "ts": "2026-12-17 02:14",
-   "equity": 173134.17
+   "ts": "2026-12-17 22:33",
+   "equity": 172742.23
   }
  ],
  "trades": [
-  {
-   "date": "2026-10-22",
-   "ts": "2026-10-22 21:06",
-   "code": "920096",
-   "name": "嘉晨智能",
-   "side": "SELL",
-   "qty": 300,
-   "price": 40.718,
-   "reason": "止盈 +13.8%",
-   "account": "cloud-main-A"
-  },
   {
    "date": "2026-10-22",
    "ts": "2026-10-22 21:06",
@@ -3767,6 +3747,17 @@
    "qty": 200,
    "price": 0.912,
    "reason": "strong 信号买入",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-17",
+   "ts": "2026-12-17 22:33",
+   "code": "600467",
+   "name": "好当家",
+   "side": "SELL",
+   "qty": 200,
+   "price": 3.603,
+   "reason": "止损 -7.2%",
    "account": "cloud-sat-B"
   }
  ],
