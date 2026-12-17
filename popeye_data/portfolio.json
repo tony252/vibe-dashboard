@@ -3,6 +3,16 @@
   "capital": 100000,
   "positions": [
     {
+      "code": "301602",
+      "name": "超研股份",
+      "buy_price": 14.57,
+      "buy_date": "2026-12-17",
+      "shares": 600,
+      "cost": 8742.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 20.016
+    },
+    {
       "code": "300608",
       "name": "思特奇",
       "buy_price": 12.9,
@@ -13,14 +23,24 @@
       "change_at_buy": 20.0
     },
     {
-      "code": "688620",
-      "name": "安凯微",
-      "buy_price": 13.81,
+      "code": "300224",
+      "name": "正海磁材",
+      "buy_price": 14.93,
       "buy_date": "2026-12-17",
-      "shares": 700,
-      "cost": 9667.0,
+      "shares": 600,
+      "cost": 8958.0,
       "reason": "黄金区间3-6%",
-      "change_at_buy": 10.215
+      "change_at_buy": 10.675
+    },
+    {
+      "code": "300111",
+      "name": "向日葵",
+      "buy_price": 2.8,
+      "buy_date": "2026-12-17",
+      "shares": 3500,
+      "cost": 9800.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 10.236
     },
     {
       "code": "600376",
@@ -33,14 +53,14 @@
       "change_at_buy": 10.095
     },
     {
-      "code": "000710",
-      "name": "贝瑞基因",
-      "buy_price": 8.76,
+      "code": "600468",
+      "name": "百利电气",
+      "buy_price": 5.69,
       "buy_date": "2026-12-17",
-      "shares": 1100,
-      "cost": 9636.0,
+      "shares": 1700,
+      "cost": 9673.0,
       "reason": "黄金区间3-6%",
-      "change_at_buy": 10.05
+      "change_at_buy": 10.058
     },
     {
       "code": "600785",
@@ -63,31 +83,11 @@
       "change_at_buy": 10.036
     },
     {
-      "code": "000573",
-      "name": "粤宏远Ａ",
-      "buy_price": 4.61,
-      "buy_date": "2026-12-17",
-      "shares": 2100,
-      "cost": 9681.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 10.024
-    },
-    {
       "code": "603335",
       "name": "迪生力",
       "buy_price": 5.27,
       "buy_date": "2026-12-17",
       "shares": 1800,
-      "cost": 9486.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 10.021
-    },
-    {
-      "code": "002724",
-      "name": "海洋王",
-      "buy_price": 10.54,
-      "buy_date": "2026-12-17",
-      "shares": 900,
       "cost": 9486.0,
       "reason": "黄金区间3-6%",
       "change_at_buy": 10.021
@@ -103,5 +103,5 @@
       "change_at_buy": 9.98
     }
   ],
-  "total_cost": 96364.0
+  "total_cost": 95067.0
 }
