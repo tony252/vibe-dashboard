@@ -1,12 +1,50 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16 20:02:46",
+  "updated_at": "2026-12-17 13:09:52",
   "stats": {
-    "processed": 28,
+    "processed": 36,
     "alerts": 0,
-    "filtered": 12
+    "filtered": 16
   },
   "events": [
+    {
+      "time": "2026-12-17 11:45",
+      "type": "archive",
+      "title": "中兴通讯午前涨超2% 长鑫拟26.44亿港元认购中兴通讯H股",
+      "content": "中兴通讯（00763）盘中涨超3%。截至发稿，股价上涨2.39%，现报19.26港元，成交额成交额6621.14万港元。 中兴通讯公告称，拟以每股17...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-17/doc-inkemcrr1650001.shtml",
+      "stocks": [
+        {
+          "name": "中兴通讯",
+          "code": "000063",
+          "match_reason": "直接提及[中兴通讯]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-17 07:00",
+      "type": "archive",
+      "title": "【早报】深夜，美股科技股全线爆发；原油大涨、黄金回落；科创半导体ETF华夏增持2股",
+      "content": "①上交所：全力维护市场稳定运行②机构：预计明年逾5000万部智能手机将搭载二手存储芯片③美股收涨，费城半导体指数涨近6%④科创半导体ETF华夏增持2股⑤中兴通讯拟向长鑫香港发行1.48亿股新H股。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2564352",
+      "stocks": [
+        {
+          "name": "中兴通讯",
+          "code": "000063",
+          "match_reason": "直接提及[中兴通讯]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-16 19:54",
       "type": "archive",
@@ -81,6 +119,49 @@
           "name": "交通银行",
           "code": "601328",
           "match_reason": "直接提及[交通银行]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-16 17:40",
+      "type": "archive",
+      "title": "【数据看盘】深股通席位1.83亿元净买入双环传动，超5.2亿元资金卖出华为算力人气股",
+      "content": "①机器人概念股双环传动回封涨停，获深股通净买入1.83亿。\n②华为算力概念股常山北明2连跌停，遭国盛证券宁波桑田路营业部卖出9482万，国泰海通证券南京太平南路营业部卖出1.01亿，国泰海通证券上海江苏路营业部卖出8935万，同时深股通卖出2.44亿。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2563894",
+      "stocks": [
+        {
+          "name": "常山北明",
+          "code": "000158",
+          "match_reason": "直接提及[常山北明]（选股推荐）"
+        },
+        {
+          "name": "双环传动",
+          "code": "002472",
+          "match_reason": "直接提及[双环传动]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-16 17:31",
+      "type": "archive",
+      "title": "【焦点复盘】沪指低开回升收日线七连阳，芯片产业链再现冲高回落，锂矿概念现久违涨势",
+      "content": "①连板晋级率不足两成，连板高度仍维持3连板，高位人气股继续大面积退潮，常山北明、长虹美菱等遭遇连续2日跌停。 ②今日市场涨跌停家数仍相差无几，且今日涨停家数创18个交易日以来新低，仍需警惕做多动能持续消耗面临衰竭后指数向下二次探底风险。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2563855",
+      "stocks": [
+        {
+          "name": "常山北明",
+          "code": "000158",
+          "match_reason": "直接提及[常山北明]（选股推荐）"
         }
       ],
       "verification": {
@@ -326,16 +407,38 @@
     "000568": "2026-12-16 20:05",
     "000858": "2026-12-16 20:05",
     "601288": "2026-12-16 20:05",
-    "000721": "2026-12-16 20:05"
+    "000721": "2026-12-16 20:05",
+    "000063": "2026-12-17 13:12",
+    "002472": "2026-12-17 13:12"
   },
   "watchlist": [
+    {
+      "name": "常山北明",
+      "code": "000158",
+      "keywords": "直接提及[常山北明]（选股推荐）",
+      "reason": "新闻提及 | 3次",
+      "source": "event",
+      "selected_at": "2026-12-17 13:12",
+      "first_seen": "2026-12-16 18:33",
+      "is_new": false
+    },
+    {
+      "name": "中兴通讯",
+      "code": "000063",
+      "keywords": "直接提及[中兴通讯]（选股推荐）",
+      "reason": "新闻提及 | 2次",
+      "source": "event",
+      "selected_at": "2026-12-17 13:12",
+      "first_seen": "2026-12-17 13:12",
+      "is_new": true
+    },
     {
       "name": "华新精科",
       "code": "603370",
       "keywords": "直接提及[华新精科]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-16 20:05",
+      "selected_at": "2026-12-17 13:12",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
     },
@@ -345,7 +448,7 @@
       "keywords": "直接提及[格尔软件]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-16 20:05",
+      "selected_at": "2026-12-17 13:12",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
     },
@@ -355,9 +458,9 @@
       "keywords": "直接提及[泸州老窖]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 20:05",
+      "selected_at": "2026-12-17 13:12",
       "first_seen": "2026-12-16 20:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "五粮液",
@@ -365,9 +468,9 @@
       "keywords": "直接提及[五粮液]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 20:05",
+      "selected_at": "2026-12-17 13:12",
       "first_seen": "2026-12-16 20:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "农业银行",
@@ -375,9 +478,9 @@
       "keywords": "直接提及[农业银行]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 20:05",
+      "selected_at": "2026-12-17 13:12",
       "first_seen": "2026-12-16 20:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "西安饮食",
@@ -385,9 +488,9 @@
       "keywords": "直接提及[西安饮食]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 20:05",
+      "selected_at": "2026-12-17 13:12",
       "first_seen": "2026-12-16 20:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "交通银行",
@@ -395,9 +498,19 @@
       "keywords": "直接提及[交通银行]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 20:05",
+      "selected_at": "2026-12-17 13:12",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
+    },
+    {
+      "name": "双环传动",
+      "code": "002472",
+      "keywords": "直接提及[双环传动]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-17 13:12",
+      "first_seen": "2026-12-17 13:12",
+      "is_new": true
     },
     {
       "name": "中旗新材",
@@ -405,7 +518,7 @@
       "keywords": "直接提及[中旗新材]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 20:05",
+      "selected_at": "2026-12-17 13:12",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
     },
@@ -415,7 +528,7 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 20:05",
+      "selected_at": "2026-12-17 13:12",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
     },
@@ -425,7 +538,7 @@
       "keywords": "直接提及[华泰证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 20:05",
+      "selected_at": "2026-12-17 13:12",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
     },
@@ -435,7 +548,7 @@
       "keywords": "直接提及[华昌达]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 20:05",
+      "selected_at": "2026-12-17 13:12",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
     },
@@ -445,37 +558,7 @@
       "keywords": "直接提及[巨轮智能]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-16 20:05",
-      "first_seen": "2026-12-16 18:33",
-      "is_new": false
-    },
-    {
-      "name": "伊利股份",
-      "code": "600887",
-      "keywords": "直接提及[伊利股份]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-16 20:05",
-      "first_seen": "2026-12-16 18:33",
-      "is_new": false
-    },
-    {
-      "name": "证通电子",
-      "code": "002197",
-      "keywords": "直接提及[证通电子]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-16 20:05",
-      "first_seen": "2026-12-16 18:33",
-      "is_new": false
-    },
-    {
-      "name": "荣联科技",
-      "code": "002642",
-      "keywords": "直接提及[荣联科技]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-16 20:05",
+      "selected_at": "2026-12-17 13:12",
       "first_seen": "2026-12-16 18:33",
       "is_new": false
     }
