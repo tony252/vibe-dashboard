@@ -526229,6 +526229,53 @@
           "eps": 0.8444
         }
       ]
+    },
+    "大力水手菠菜涨停战法": {
+      "time": "09:17",
+      "picks": [
+        {
+          "code": "600071",
+          "name": "凤凰光学",
+          "base_score": 50,
+          "heat_score": 51.63,
+          "final_score": 50.98,
+          "price": 15.05,
+          "chg_pct": 0.0,
+          "vol_ratio": 2.64,
+          "turnover": 0,
+          "ma60": 14.98,
+          "ma_gap": 0.49,
+          "pullback_pct": 2.4
+        },
+        {
+          "code": "600130",
+          "name": "波导股份",
+          "base_score": 50,
+          "heat_score": 34.56,
+          "final_score": 40.74,
+          "price": 4.14,
+          "chg_pct": 0.0,
+          "vol_ratio": 1.6,
+          "turnover": 0,
+          "ma60": 4.09,
+          "ma_gap": 1.21,
+          "pullback_pct": 5.69
+        },
+        {
+          "code": "600136",
+          "name": "ST明诚",
+          "base_score": 50,
+          "heat_score": 28.83,
+          "final_score": 37.3,
+          "price": 1.52,
+          "chg_pct": 0.0,
+          "vol_ratio": 1.68,
+          "turnover": 0,
+          "ma60": 1.46,
+          "ma_gap": 4.0,
+          "pullback_pct": 8.98
+        }
+      ]
     }
   }
 }
