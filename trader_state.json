@@ -10,7 +10,7 @@
     "strongbuy": 0.25,
     "daily_picks": 0.2
    },
-   "cash": 46667.47102499996,
+   "cash": 46474.64074999997,
    "positions": [
     {
      "code": "920748",
@@ -98,7 +98,7 @@
      "name": "南山控股",
      "qty": 100,
      "avg": 1.834,
-     "last": 1.81,
+     "last": 1.79,
      "strategy": "strong",
      "open_date": "2026-11-24"
     },
@@ -134,7 +134,7 @@
      "name": "新宏泽",
      "qty": 1700,
      "avg": 9.1,
-     "last": 8.76,
+     "last": 8.7,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -143,7 +143,7 @@
      "name": "祥和实业",
      "qty": 1300,
      "avg": 12.027,
-     "last": 12.29,
+     "last": 12.18,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -157,25 +157,25 @@
      "open_date": "2026-12-15"
     },
     {
-     "code": "002146",
-     "name": "荣盛发展",
+     "code": "603630",
+     "name": "拉芳家化",
      "qty": 100,
-     "avg": 0.892,
-     "last": 0.87,
+     "avg": 12.678,
+     "last": 12.65,
      "strategy": "strong",
-     "open_date": "2026-12-16"
+     "open_date": "2026-12-18"
     },
     {
-     "code": "002482",
-     "name": "广田集团",
-     "qty": 1200,
-     "avg": 0.912,
-     "last": 0.97,
+     "code": "600708",
+     "name": "光明地产",
+     "qty": 100,
+     "avg": 2.065,
+     "last": 2.06,
      "strategy": "strong",
-     "open_date": "2026-12-17"
+     "open_date": "2026-12-18"
     }
    ],
-   "realized": 20105.827799999992
+   "realized": 20203.665999999994
   },
   {
    "id": "cloud-sat-B",
@@ -184,7 +184,7 @@
     "strong": 0.3,
     "strongbuy": 0.2
    },
-   "cash": 29450.762924999963,
+   "cash": 28101.826224999964,
    "positions": [
     {
      "code": "000735",
@@ -218,7 +218,7 @@
      "name": "新宏泽",
      "qty": 700,
      "avg": 9.1,
-     "last": 8.76,
+     "last": 8.7,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -227,7 +227,7 @@
      "name": "祥和实业",
      "qty": 500,
      "avg": 12.027,
-     "last": 12.29,
+     "last": 12.18,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -236,21 +236,39 @@
      "name": "辽宁能源",
      "qty": 600,
      "avg": 2.857,
-     "last": 2.94,
+     "last": 2.89,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
     {
-     "code": "002482",
-     "name": "广田集团",
+     "code": "600708",
+     "name": "光明地产",
      "qty": 200,
-     "avg": 0.912,
-     "last": 0.97,
+     "avg": 2.065,
+     "last": 2.06,
      "strategy": "strong",
-     "open_date": "2026-12-17"
+     "open_date": "2026-12-18"
+    },
+    {
+     "code": "600797",
+     "name": "浙大网新",
+     "qty": 100,
+     "avg": 8.609,
+     "last": 8.59,
+     "strategy": "strongbuy",
+     "open_date": "2026-12-18"
+    },
+    {
+     "code": "300078",
+     "name": "思创智联",
+     "qty": 100,
+     "avg": 2.746,
+     "last": 2.74,
+     "strategy": "strongbuy",
+     "open_date": "2026-12-18"
     }
    ],
-   "realized": 2940.9124250000054
+   "realized": 2957.9627250000053
   }
  ],
  "history": [
@@ -457,97 +475,13 @@
   {
    "ts": "2026-12-17 22:33",
    "equity": 172742.23
+  },
+  {
+   "ts": "2026-12-18 22:15",
+   "equity": 172397.47
   }
  ],
  "trades": [
-  {
-   "date": "2026-10-22",
-   "ts": "2026-10-22 21:06",
-   "code": "002076",
-   "name": "星光股份",
-   "side": "SELL",
-   "qty": 200,
-   "price": 2.445,
-   "reason": "止盈 +9.6%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-22",
-   "ts": "2026-10-22 21:06",
-   "code": "920296",
-   "name": "N文峰",
-   "side": "SELL",
-   "qty": 100,
-   "price": 45.708,
-   "reason": "止盈 +25.9%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-22",
-   "ts": "2026-10-22 21:06",
-   "code": "301718",
-   "name": "N通则",
-   "side": "BUY",
-   "qty": 200,
-   "price": 73.136,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-22",
-   "ts": "2026-10-22 21:06",
-   "code": "600148",
-   "name": "长春一东",
-   "side": "BUY",
-   "qty": 100,
-   "price": 17.966,
-   "reason": "daily_picks 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-22",
-   "ts": "2026-10-22 21:06",
-   "code": "920096",
-   "name": "嘉晨智能",
-   "side": "SELL",
-   "qty": 100,
-   "price": 40.718,
-   "reason": "止盈 +13.8%",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-10-22",
-   "ts": "2026-10-22 21:06",
-   "code": "300839",
-   "name": "博汇股份",
-   "side": "BUY",
-   "qty": 100,
-   "price": 19.96,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-10-22",
-   "ts": "2026-10-22 21:06",
-   "code": "300164",
-   "name": "通源石油",
-   "side": "BUY",
-   "qty": 100,
-   "price": 8.848,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-10-23",
-   "ts": "2026-10-23 20:45",
-   "code": "000420",
-   "name": "吉林化纤",
-   "side": "SELL",
-   "qty": 200,
-   "price": 4.022,
-   "reason": "持有14天轮出",
-   "account": "cloud-main-A"
-  },
   {
    "date": "2026-10-23",
    "ts": "2026-10-23 20:45",
@@ -3759,7 +3693,95 @@
    "price": 3.603,
    "reason": "止损 -7.2%",
    "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-18",
+   "ts": "2026-12-18 22:15",
+   "code": "002146",
+   "name": "荣盛发展",
+   "side": "SELL",
+   "qty": 100,
+   "price": 0.848,
+   "reason": "止损 -4.7%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-18",
+   "ts": "2026-12-18 22:15",
+   "code": "002482",
+   "name": "广田集团",
+   "side": "SELL",
+   "qty": 1200,
+   "price": 0.998,
+   "reason": "止盈 +9.6%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-18",
+   "ts": "2026-12-18 22:15",
+   "code": "603630",
+   "name": "拉芳家化",
+   "side": "BUY",
+   "qty": 100,
+   "price": 12.675,
+   "reason": "strong 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-18",
+   "ts": "2026-12-18 22:15",
+   "code": "600708",
+   "name": "光明地产",
+   "side": "BUY",
+   "qty": 100,
+   "price": 2.064,
+   "reason": "strong 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-18",
+   "ts": "2026-12-18 22:15",
+   "code": "002482",
+   "name": "广田集团",
+   "side": "SELL",
+   "qty": 200,
+   "price": 0.998,
+   "reason": "止盈 +9.6%",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-18",
+   "ts": "2026-12-18 22:15",
+   "code": "600708",
+   "name": "光明地产",
+   "side": "BUY",
+   "qty": 200,
+   "price": 2.064,
+   "reason": "strong 信号买入",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-18",
+   "ts": "2026-12-18 22:15",
+   "code": "600797",
+   "name": "浙大网新",
+   "side": "BUY",
+   "qty": 100,
+   "price": 8.607,
+   "reason": "strongbuy 信号买入",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-18",
+   "ts": "2026-12-18 22:15",
+   "code": "300078",
+   "name": "思创智联",
+   "side": "BUY",
+   "qty": 100,
+   "price": 2.745,
+   "reason": "strongbuy 信号买入",
+   "account": "cloud-sat-B"
   }
  ],
- "last_run_date": "2026-12-17"
+ "last_run_date": "2026-12-18"
 }
