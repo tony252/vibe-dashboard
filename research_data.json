@@ -1,12 +1,55 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18 16:33:05",
+  "updated_at": "2026-12-18 20:02:52",
   "stats": {
-    "processed": 6,
+    "processed": 13,
     "alerts": 0,
-    "filtered": 6
+    "filtered": 8
   },
   "events": [
+    {
+      "time": "2026-12-18 19:28",
+      "type": "archive",
+      "title": "茅台再登世界品牌500强榜！白酒龙头大面积上攻，食品饮料ETF华宝（515710）标的指数强势收红",
+      "content": "吃喝板块今日（12月18日）表现强势，截至收盘，一鸣食品涨超8%，贵州茅台、承德露露等涨超2%，五粮液、山西汾酒、洋河股份等白酒龙头大面积飘红。",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/money/fund/etf/2026-12-18/doc-inkeqcuf1283837.shtml",
+      "stocks": [
+        {
+          "name": "五粮液",
+          "code": "000858",
+          "match_reason": "直接提及[五粮液]（选股推荐）"
+        },
+        {
+          "name": "山西汾酒",
+          "code": "600809",
+          "match_reason": "直接提及[山西汾酒]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-18 12:12",
+      "type": "archive",
+      "title": "【午报】创业板指高开低走小幅收跌，海南自贸概念股集体爆发，旅游酒店板块反复活跃",
+      "content": "①今日早盘高开低走，三大指数涨跌不一，深成指与创业板双双翻绿，量能进一步萎缩，海南自贸概念集体爆发，酒店旅游、可控核聚变同样于盘中活跃；\n②个股层面，早盘涨停数量为43家，连板股数量为11家，国光电器、汇源能源3连板。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2565810",
+      "stocks": [
+        {
+          "name": "国光电器",
+          "code": "002045",
+          "match_reason": "直接提及[国光电器]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-18 08:22",
       "type": "archive",
@@ -166,7 +209,7 @@
       "现金管理"
     ]
   },
-  "mode": "report",
+  "mode": "scan",
   "week": 51,
   "stock_meta": {
     "300427": "2026-12-18 16:33",
@@ -183,18 +226,50 @@
     "000586": "2026-12-18 16:33",
     "688209": "2026-12-18 16:33",
     "603926": "2026-12-18 16:33",
-    "002576": "2026-12-18 16:33"
+    "002576": "2026-12-18 16:33",
+    "000858": "2026-12-18 20:05",
+    "600809": "2026-12-18 20:05"
   },
   "watchlist": [
+    {
+      "name": "五粮液",
+      "code": "000858",
+      "keywords": "直接提及[五粮液]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-18 20:05",
+      "first_seen": "2026-12-18 20:05",
+      "is_new": true
+    },
+    {
+      "name": "山西汾酒",
+      "code": "600809",
+      "keywords": "直接提及[山西汾酒]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-18 20:05",
+      "first_seen": "2026-12-18 20:05",
+      "is_new": true
+    },
+    {
+      "name": "国光电器",
+      "code": "002045",
+      "keywords": "直接提及[国光电器]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-18 20:05",
+      "first_seen": "2026-12-18 16:33",
+      "is_new": false
+    },
     {
       "name": "红相股份",
       "code": "300427",
       "keywords": "直接提及[红相股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-18 16:33",
+      "selected_at": "2026-12-18 20:05",
       "first_seen": "2026-12-18 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "襄阳轴承",
@@ -202,9 +277,9 @@
       "keywords": "直接提及[襄阳轴承]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-18 16:33",
+      "selected_at": "2026-12-18 20:05",
       "first_seen": "2026-12-18 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "广和通",
@@ -212,9 +287,9 @@
       "keywords": "直接提及[广和通]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-18 16:33",
+      "selected_at": "2026-12-18 20:05",
       "first_seen": "2026-12-18 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "荣联科技",
@@ -222,9 +297,9 @@
       "keywords": "直接提及[荣联科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-18 16:33",
+      "selected_at": "2026-12-18 20:05",
       "first_seen": "2026-12-18 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "海洋王",
@@ -232,9 +307,9 @@
       "keywords": "直接提及[海洋王]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-18 16:33",
+      "selected_at": "2026-12-18 20:05",
       "first_seen": "2026-12-18 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "首开股份",
@@ -242,9 +317,9 @@
       "keywords": "直接提及[首开股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-18 16:33",
+      "selected_at": "2026-12-18 20:05",
       "first_seen": "2026-12-18 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中信证券",
@@ -252,9 +327,9 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-18 16:33",
+      "selected_at": "2026-12-18 20:05",
       "first_seen": "2026-12-18 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中兴通讯",
@@ -262,9 +337,9 @@
       "keywords": "直接提及[中兴通讯]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-18 16:33",
+      "selected_at": "2026-12-18 20:05",
       "first_seen": "2026-12-18 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "电科数字",
@@ -272,19 +347,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.65%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-18 16:33",
+      "selected_at": "2026-12-18 20:05",
       "first_seen": "2026-12-18 16:33",
-      "is_new": true
-    },
-    {
-      "name": "国光电器",
-      "code": "002045",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.97\">涨幅9.97%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.96%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-18 16:33",
-      "first_seen": "2026-12-18 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "太极股份",
@@ -292,9 +357,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.97\">涨幅9.97%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.75%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-18 16:33",
+      "selected_at": "2026-12-18 20:05",
       "first_seen": "2026-12-18 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "汇源通信",
@@ -302,9 +367,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.96\">涨幅9.96%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.34%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-18 16:33",
+      "selected_at": "2026-12-18 20:05",
       "first_seen": "2026-12-18 16:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "英集芯",
@@ -312,29 +377,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.92\">涨幅9.92%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.11%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-18 16:33",
+      "selected_at": "2026-12-18 20:05",
       "first_seen": "2026-12-18 16:33",
-      "is_new": true
-    },
-    {
-      "name": "铁流股份",
-      "code": "603926",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.96%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-18 16:33",
-      "first_seen": "2026-12-18 16:33",
-      "is_new": true
-    },
-    {
-      "name": "通达动力",
-      "code": "002576",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.97\">涨幅9.97%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率8.56%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-18 16:33",
-      "first_seen": "2026-12-18 16:33",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
