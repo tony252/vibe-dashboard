@@ -525908,5 +525908,52 @@
         }
       ]
     }
+  },
+  "2026-12-18": {
+    "高欣资金净流入": {
+      "time": "08:33",
+      "picks": [
+        {
+          "code": "000066",
+          "name": "中国长城",
+          "net_amount_5d": -323092.0,
+          "net_ratio_avg": -1.6,
+          "positive_days": 1,
+          "change_pct": 0.45,
+          "price": 3164.25,
+          "score": 5.34
+        },
+        {
+          "code": "000063",
+          "name": "中兴通讯",
+          "net_amount_5d": -1073986.0,
+          "net_ratio_avg": -3.36,
+          "positive_days": 1,
+          "change_pct": 0.19,
+          "price": 3595.38,
+          "score": 5.14
+        },
+        {
+          "code": "000001",
+          "name": "平安银行",
+          "net_amount_5d": -3277932.0,
+          "net_ratio_avg": -0.94,
+          "positive_days": 0,
+          "change_pct": -0.17,
+          "price": 3616.04,
+          "score": 0.05
+        },
+        {
+          "code": "000002",
+          "name": "万科A",
+          "net_amount_5d": -3277903.0,
+          "net_ratio_avg": -0.94,
+          "positive_days": 0,
+          "change_pct": -0.17,
+          "price": 3791.53,
+          "score": 0.05
+        }
+      ]
+    }
   }
 }
