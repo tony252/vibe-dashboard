@@ -1,10 +1,10 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17 20:02:54",
+  "updated_at": "2026-12-18 12:02:55",
   "stats": {
-    "processed": 18,
+    "processed": 23,
     "alerts": 0,
-    "filtered": 11
+    "filtered": 12
   },
   "events": [
     {
@@ -38,6 +38,30 @@
           "name": "农业银行",
           "code": "601288",
           "match_reason": "直接提及[农业银行]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-17 17:38",
+      "type": "archive",
+      "title": "【数据看盘】多路资金联手抢筹襄阳轴承，江苏路席位1.12亿元买入广和通",
+      "content": "①机器人概念股襄阳轴承强势涨停，获国泰海通证券上海江苏路营业部买入8042万，开源证券西安西大街营业部买入7400万，同时深股通买入1893万。\n②端侧AI概念股广和通20CM涨停，获国泰海通证券上海江苏路营业部买入1.12亿。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2565096",
+      "stocks": [
+        {
+          "name": "广和通",
+          "code": "300638",
+          "match_reason": "直接提及[广和通]（选股推荐）"
+        },
+        {
+          "name": "襄阳轴承",
+          "code": "000678",
+          "match_reason": "直接提及[襄阳轴承]（选股推荐）"
         }
       ],
       "verification": {
@@ -294,7 +318,10 @@
     "600171": "2026-12-17 18:04",
     "002576": "2026-12-17 18:04",
     "000593": "2026-12-17 18:04",
-    "002467": "2026-12-17 20:05"
+    "002467": "2026-12-17 20:05",
+    "300638": "2026-12-18 12:05",
+    "000678": "2026-12-18 12:05",
+    "600850": "2026-12-18 12:05"
   },
   "watchlist": [
     {
@@ -303,7 +330,7 @@
       "keywords": "直接提及[首开股份]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-17 20:05",
+      "selected_at": "2026-12-18 12:05",
       "first_seen": "2026-12-17 18:04",
       "is_new": false
     },
@@ -313,7 +340,7 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-17 20:05",
+      "selected_at": "2026-12-18 12:05",
       "first_seen": "2026-12-17 18:04",
       "is_new": false
     },
@@ -323,7 +350,7 @@
       "keywords": "直接提及[华泰证券]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-17 20:05",
+      "selected_at": "2026-12-18 12:05",
       "first_seen": "2026-12-17 18:04",
       "is_new": false
     },
@@ -333,7 +360,7 @@
       "keywords": "直接提及[常山北明]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-17 20:05",
+      "selected_at": "2026-12-18 12:05",
       "first_seen": "2026-12-17 18:04",
       "is_new": false
     },
@@ -343,9 +370,9 @@
       "keywords": "直接提及[二六三]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-17 20:05",
+      "selected_at": "2026-12-18 12:05",
       "first_seen": "2026-12-17 20:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "农业银行",
@@ -353,9 +380,29 @@
       "keywords": "直接提及[农业银行]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-17 20:05",
+      "selected_at": "2026-12-18 12:05",
       "first_seen": "2026-12-17 18:04",
       "is_new": false
+    },
+    {
+      "name": "广和通",
+      "code": "300638",
+      "keywords": "直接提及[广和通]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-18 12:05",
+      "first_seen": "2026-12-18 12:05",
+      "is_new": true
+    },
+    {
+      "name": "襄阳轴承",
+      "code": "000678",
+      "keywords": "直接提及[襄阳轴承]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-18 12:05",
+      "first_seen": "2026-12-18 12:05",
+      "is_new": true
     },
     {
       "name": "报 喜 鸟",
@@ -363,7 +410,7 @@
       "keywords": "直接提及[报 喜 鸟]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-17 20:05",
+      "selected_at": "2026-12-18 12:05",
       "first_seen": "2026-12-17 18:04",
       "is_new": false
     },
@@ -373,7 +420,7 @@
       "keywords": "直接提及[中兴通讯]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-17 20:05",
+      "selected_at": "2026-12-18 12:05",
       "first_seen": "2026-12-17 18:04",
       "is_new": false
     },
@@ -383,7 +430,7 @@
       "keywords": "直接提及[双环传动]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-17 20:05",
+      "selected_at": "2026-12-18 12:05",
       "first_seen": "2026-12-17 18:04",
       "is_new": false
     },
@@ -393,7 +440,7 @@
       "keywords": "直接提及[长虹美菱]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-17 20:05",
+      "selected_at": "2026-12-18 12:05",
       "first_seen": "2026-12-17 18:04",
       "is_new": false
     },
@@ -403,7 +450,7 @@
       "keywords": "直接提及[中旗新材]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-17 20:05",
+      "selected_at": "2026-12-18 12:05",
       "first_seen": "2026-12-17 18:04",
       "is_new": false
     },
@@ -413,39 +460,19 @@
       "keywords": "直接提及[华新精科]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-17 20:05",
+      "selected_at": "2026-12-18 12:05",
       "first_seen": "2026-12-17 18:04",
       "is_new": false
     },
     {
-      "name": "铁流股份",
-      "code": "603926",
+      "name": "电科数字",
+      "code": "600850",
       "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.96%</span>",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.65%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-17 20:05",
-      "first_seen": "2026-12-17 18:04",
-      "is_new": false
-    },
-    {
-      "name": "上海贝岭",
-      "code": "600171",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率7.36%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-17 20:05",
-      "first_seen": "2026-12-17 18:04",
-      "is_new": false
-    },
-    {
-      "name": "通达动力",
-      "code": "002576",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.97\">涨幅9.97%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率8.56%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-17 20:05",
-      "first_seen": "2026-12-17 18:04",
-      "is_new": false
+      "selected_at": "2026-12-18 12:05",
+      "first_seen": "2026-12-18 12:05",
+      "is_new": true
     }
   ]
 }
