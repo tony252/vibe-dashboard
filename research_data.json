@@ -1,12 +1,50 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-20 12:02:47",
+  "updated_at": "2026-12-20 20:02:44",
   "stats": {
-    "processed": 35,
+    "processed": 44,
     "alerts": 0,
-    "filtered": 15
+    "filtered": 17
   },
   "events": [
+    {
+      "time": "2026-12-20 18:00",
+      "type": "archive",
+      "title": "中信证券：科技股的大买点，通常出现在产业加速升温但股价反应钝化的错位阶段",
+      "content": "来源：中信证券研究 当前A股处于类平准基金主动托底、场内短线结构轮动、场外增量节前观望与期指持续深贴水的低波均衡状态，破局必须依托独立于存量博弈的新线索。",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/2026-12-20/doc-inkeurzu3482754.shtml",
+      "stocks": [
+        {
+          "name": "中信证券",
+          "code": "600030",
+          "match_reason": "直接提及[中信证券]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-20 17:05",
+      "type": "archive",
+      "title": "两连涨停！002368，最新提示！前三季度亏损近4.6亿元",
+      "content": "截至12月18日收盘，太极股份（002368）股价报14.32元/股，连续两个交易日涨停。 20日晚间该公司公告，股票交易价格连续三个交易日内（2026年12月16日、2026年12月17日...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeumsm9706593.shtml",
+      "stocks": [
+        {
+          "name": "太极股份",
+          "code": "002368",
+          "match_reason": "直接提及[太极股份]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-20 11:49",
       "type": "archive",
@@ -398,7 +436,17 @@
       "keywords": "直接提及[国光电器]（选股推荐）",
       "reason": "新闻提及 | 4次",
       "source": "event",
-      "selected_at": "2026-12-20 12:05",
+      "selected_at": "2026-12-20 20:05",
+      "first_seen": "2026-12-18 16:33",
+      "is_new": false
+    },
+    {
+      "name": "中信证券",
+      "code": "600030",
+      "keywords": "直接提及[中信证券]（选股推荐）",
+      "reason": "新闻提及 | 3次",
+      "source": "event",
+      "selected_at": "2026-12-20 20:05",
       "first_seen": "2026-12-18 16:33",
       "is_new": false
     },
@@ -408,18 +456,8 @@
       "keywords": "直接提及[二六三]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-20 12:05",
+      "selected_at": "2026-12-20 20:05",
       "first_seen": "2026-12-19 12:05",
-      "is_new": false
-    },
-    {
-      "name": "中信证券",
-      "code": "600030",
-      "keywords": "直接提及[中信证券]（选股推荐）",
-      "reason": "新闻提及 | 2次",
-      "source": "event",
-      "selected_at": "2026-12-20 12:05",
-      "first_seen": "2026-12-18 16:33",
       "is_new": false
     },
     {
@@ -428,7 +466,7 @@
       "keywords": "直接提及[五粮液]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-20 12:05",
+      "selected_at": "2026-12-20 20:05",
       "first_seen": "2026-12-18 20:05",
       "is_new": false
     },
@@ -438,7 +476,7 @@
       "keywords": "直接提及[首开股份]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-20 12:05",
+      "selected_at": "2026-12-20 20:05",
       "first_seen": "2026-12-18 16:33",
       "is_new": false
     },
@@ -448,7 +486,7 @@
       "keywords": "直接提及[荣联科技]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-20 12:05",
+      "selected_at": "2026-12-20 20:05",
       "first_seen": "2026-12-18 16:33",
       "is_new": false
     },
@@ -458,7 +496,17 @@
       "keywords": "直接提及[海洋王]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-20 12:05",
+      "selected_at": "2026-12-20 20:05",
+      "first_seen": "2026-12-18 16:33",
+      "is_new": false
+    },
+    {
+      "name": "太极股份",
+      "code": "002368",
+      "keywords": "直接提及[太极股份]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-20 20:05",
       "first_seen": "2026-12-18 16:33",
       "is_new": false
     },
@@ -468,7 +516,7 @@
       "keywords": "直接提及[山西汾酒]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-20 12:05",
+      "selected_at": "2026-12-20 20:05",
       "first_seen": "2026-12-18 20:05",
       "is_new": false
     },
@@ -478,7 +526,7 @@
       "keywords": "直接提及[康强电子]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-20 12:05",
+      "selected_at": "2026-12-20 20:05",
       "first_seen": "2026-12-19 12:05",
       "is_new": false
     },
@@ -488,7 +536,7 @@
       "keywords": "直接提及[北特科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-20 12:05",
+      "selected_at": "2026-12-20 20:05",
       "first_seen": "2026-12-19 12:05",
       "is_new": false
     },
@@ -498,7 +546,7 @@
       "keywords": "直接提及[红相股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-20 12:05",
+      "selected_at": "2026-12-20 20:05",
       "first_seen": "2026-12-18 16:33",
       "is_new": false
     },
@@ -508,7 +556,7 @@
       "keywords": "直接提及[襄阳轴承]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-20 12:05",
+      "selected_at": "2026-12-20 20:05",
       "first_seen": "2026-12-18 16:33",
       "is_new": false
     },
@@ -518,7 +566,7 @@
       "keywords": "直接提及[广和通]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-20 12:05",
+      "selected_at": "2026-12-20 20:05",
       "first_seen": "2026-12-18 16:33",
       "is_new": false
     },
@@ -528,17 +576,7 @@
       "keywords": "直接提及[中兴通讯]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-20 12:05",
-      "first_seen": "2026-12-18 16:33",
-      "is_new": false
-    },
-    {
-      "name": "电科数字",
-      "code": "600850",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.65%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-20 12:05",
+      "selected_at": "2026-12-20 20:05",
       "first_seen": "2026-12-18 16:33",
       "is_new": false
     }
