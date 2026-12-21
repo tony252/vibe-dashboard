@@ -89,14 +89,14 @@
     {
       "code": "920953",
       "name": "国子软件",
-      "price": 26.21,
-      "change_pct": 23.05,
-      "turnover": 15.9,
-      "change_5d": 13.8,
-      "volume": 2.418,
+      "price": 26.0,
+      "change_pct": 22.07,
+      "turnover": 16.6,
+      "change_5d": 13.2,
+      "volume": 2.526,
       "tag": "newhigh",
       "score": 5,
-      "reason": "涨幅榜前列(第1名),飙升23.1%"
+      "reason": "涨幅榜前列(第1名),飙升22.1%"
     },
     {
       "code": "688225",
@@ -105,7 +105,7 @@
       "change_pct": 20.03,
       "turnover": 5.5,
       "change_5d": 12.0,
-      "volume": 3.756,
+      "volume": 3.761,
       "tag": "newhigh",
       "score": 5,
       "reason": "涨幅榜前列(第2名),飙升20.0%"
@@ -117,10 +117,22 @@
       "change_pct": 20.01,
       "turnover": 7.2,
       "change_5d": 12.0,
-      "volume": 3.98,
+      "volume": 3.994,
       "tag": "newhigh",
       "score": 5,
       "reason": "涨幅榜前列(第3名),飙升20.0%"
+    },
+    {
+      "code": "600797",
+      "name": "浙大网新",
+      "price": 9.45,
+      "change_pct": 10.01,
+      "turnover": 19.8,
+      "change_5d": 6.0,
+      "volume": 18.421,
+      "tag": "volume",
+      "score": 5,
+      "reason": "量价齐升,换手19.8%,成交18.4亿"
     },
     {
       "code": "002724",
@@ -129,7 +141,7 @@
       "change_pct": 10.01,
       "turnover": 18.9,
       "change_5d": 6.0,
-      "volume": 13.254,
+      "volume": 13.27,
       "tag": "volume",
       "score": 5,
       "reason": "量价齐升,换手18.9%,成交13.3亿"
@@ -139,61 +151,49 @@
       "name": "福莱新材",
       "price": 54.96,
       "change_pct": 10.01,
-      "turnover": 14.1,
+      "turnover": 15.0,
       "change_5d": 6.0,
-      "volume": 22.571,
+      "volume": 23.986,
       "tag": "volume",
       "score": 5,
-      "reason": "量价齐升,换手14.1%,成交22.6亿"
+      "reason": "量价齐升,换手15.0%,成交24.0亿"
     },
     {
-      "code": "001220",
-      "name": "世盟股份",
-      "price": 30.04,
-      "change_pct": 10.0,
-      "turnover": 18.3,
-      "change_5d": 6.0,
-      "volume": 1.238,
-      "tag": "volume",
-      "score": 5,
-      "reason": "量价齐升,换手18.3%,成交1.2亿"
-    },
-    {
-      "code": "002565",
-      "name": "顺灏股份",
-      "price": 9.57,
-      "change_pct": 2.79,
-      "turnover": 16.6,
+      "code": "002642",
+      "name": "荣联科技",
+      "price": 11.41,
+      "change_pct": 2.88,
+      "turnover": 34.1,
       "change_5d": 1.7,
-      "volume": 16.557,
+      "volume": 25.172,
       "tag": "resilient",
       "score": 4,
-      "reason": "高换手16.6%,成交16.6亿"
+      "reason": "高换手34.1%,成交25.2亿"
+    },
+    {
+      "code": "000572",
+      "name": "海马汽车",
+      "price": 3.59,
+      "change_pct": 2.57,
+      "turnover": 16.0,
+      "change_5d": 1.5,
+      "volume": 9.299,
+      "tag": "resilient",
+      "score": 4,
+      "reason": "高换手16.0%,成交9.3亿"
     },
     {
       "code": "002172",
       "name": "澳洋健康",
-      "price": 4.93,
-      "change_pct": 2.71,
-      "turnover": 16.7,
-      "change_5d": 1.6,
-      "volume": 6.176,
-      "tag": "resilient",
-      "score": 4,
-      "reason": "高换手16.7%,成交6.2亿"
-    },
-    {
-      "code": "000710",
-      "name": "贝瑞基因",
-      "price": 9.24,
-      "change_pct": 2.55,
-      "turnover": 19.4,
+      "price": 4.92,
+      "change_pct": 2.5,
+      "turnover": 17.8,
       "change_5d": 1.5,
-      "volume": 5.804,
+      "volume": 6.569,
       "tag": "resilient",
       "score": 4,
-      "reason": "高换手19.4%,成交5.8亿"
+      "reason": "高换手17.8%,成交6.6亿"
     }
   ],
-  "updated_at": "2026-12-21 14:10:42"
+  "updated_at": "2026-12-21 14:40:37"
 }
