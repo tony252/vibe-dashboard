@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-21 19:33:00",
+  "updated_at": "2026-12-21 20:02:53",
   "stats": {
-    "processed": 11,
+    "processed": 17,
     "alerts": 0,
     "filtered": 11
   },
@@ -276,7 +276,7 @@
       "现金管理"
     ]
   },
-  "mode": "report",
+  "mode": "scan",
   "week": 52,
   "stock_meta": {
     "002045": "2026-12-21 19:33",
@@ -302,9 +302,9 @@
       "keywords": "直接提及[国光电器]（选股推荐）",
       "reason": "新闻提及 | 4次",
       "source": "event",
-      "selected_at": "2026-12-21 19:33",
+      "selected_at": "2026-12-21 20:05",
       "first_seen": "2026-12-21 19:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "百傲化学",
@@ -312,9 +312,9 @@
       "keywords": "直接提及[百傲化学]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-21 19:33",
+      "selected_at": "2026-12-21 20:05",
       "first_seen": "2026-12-21 19:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中信证券",
@@ -322,9 +322,9 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-21 19:33",
+      "selected_at": "2026-12-21 20:05",
       "first_seen": "2026-12-21 19:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "托伦斯",
@@ -332,9 +332,9 @@
       "keywords": "直接提及[托伦斯]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-21 19:33",
+      "selected_at": "2026-12-21 20:05",
       "first_seen": "2026-12-21 19:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "二六三",
@@ -342,9 +342,9 @@
       "keywords": "直接提及[二六三]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-21 19:33",
+      "selected_at": "2026-12-21 20:05",
       "first_seen": "2026-12-21 19:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "首开股份",
@@ -352,9 +352,9 @@
       "keywords": "直接提及[首开股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-21 19:33",
+      "selected_at": "2026-12-21 20:05",
       "first_seen": "2026-12-21 19:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "康强电子",
@@ -362,9 +362,9 @@
       "keywords": "直接提及[康强电子]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-21 19:33",
+      "selected_at": "2026-12-21 20:05",
       "first_seen": "2026-12-21 19:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "荣联科技",
@@ -372,9 +372,9 @@
       "keywords": "直接提及[荣联科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-21 19:33",
+      "selected_at": "2026-12-21 20:05",
       "first_seen": "2026-12-21 19:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "北特科技",
@@ -382,9 +382,9 @@
       "keywords": "直接提及[北特科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-21 19:33",
+      "selected_at": "2026-12-21 20:05",
       "first_seen": "2026-12-21 19:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "海洋王",
@@ -392,9 +392,9 @@
       "keywords": "直接提及[海洋王]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-21 19:33",
+      "selected_at": "2026-12-21 20:05",
       "first_seen": "2026-12-21 19:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "三羊马",
@@ -402,9 +402,9 @@
       "keywords": "直接提及[三羊马]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-21 19:33",
+      "selected_at": "2026-12-21 20:05",
       "first_seen": "2026-12-21 19:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "扬州金泉",
@@ -412,9 +412,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.00\">涨幅10.00%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率7.33%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-21 19:33",
+      "selected_at": "2026-12-21 20:05",
       "first_seen": "2026-12-21 19:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "国光连锁",
@@ -422,9 +422,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.04\">涨幅10.04%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.76%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-21 19:33",
+      "selected_at": "2026-12-21 20:05",
       "first_seen": "2026-12-21 19:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "利尔化学",
@@ -432,9 +432,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.01\">涨幅10.01%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.11%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-21 19:33",
+      "selected_at": "2026-12-21 20:05",
       "first_seen": "2026-12-21 19:33",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "至纯科技",
@@ -442,9 +442,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率12.19%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-21 19:33",
+      "selected_at": "2026-12-21 20:05",
       "first_seen": "2026-12-21 19:33",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
