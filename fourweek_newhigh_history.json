@@ -1,19 +1,18 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-21",
  "window_days": 8,
  "formula": "{================ 四周新高（近52周高 + 温和突破 + 连续5日）================}\nN52:=250; N4W:=20;\nHH52:=HHV(H,N52);                         {近52周最高价}\nNEAR52:=C>=HH52*0.95;                     {收盘在近一年高位(距高≤5%)}\nBRKREF:=HHV(REF(C,1),N4W);                {前20日(4周)最高收盘}\nBRK:=C>BRKREF;                           {今日创4周新高}\nGENTLE:=C/BRKREF<=1.035;                 {突破幅度≤3.5%(温和，不透支)}\nMA25V:=MA(C,25);\nIND25:=C/MA25V>0.92 AND C/MA25V<1.12;    {不远离25日线(±区间)}\nTREND:=MA(C,25)>MA(C,60);                {中期多头}\nAMT5:=MA(VOL,5)*C*100/1e8;               {近5日均额(亿)}\nLIQ:=AMT5>=1;                            {流动性过滤}\nHOLD:=COUNT(C>=BRKREF,5)=5;              {连续5日收盘守住突破位(未回落)}\nXG:=NEAR52 AND BRK AND GENTLE AND IND25 AND TREND AND LIQ AND HOLD;\n{说明：本公式为日线形态，与 gen_fourweek_newhigh.py 口径一致；北交所流动性多数不达标自然剔除。}",
  "dates": [
-  "2026-12-09",
   "2026-12-10",
   "2026-12-11",
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-21"
  ],
  "data": {
-  "2026-12-09": [],
   "2026-12-10": [],
   "2026-12-11": [
    {
@@ -33,8 +32,8 @@
     "score": 8.0,
     "tag": "fourweek",
     "reason": "近52周高-1.0% | 4周新高+0.8% | 偏离25日线+8.7% | 连续1日 | 5日均额20.2亿",
-    "days_since": 5,
-    "post_change_pct": 1.41
+    "days_since": 6,
+    "post_change_pct": -0.76
    },
    {
     "code": "600419",
@@ -53,8 +52,8 @@
     "score": 2.3,
     "tag": "fourweek",
     "reason": "近52周高-3.8% | 4周新高+0.1% | 偏离25日线+4.0% | 连续1日 | 5日均额7.5亿",
-    "days_since": 5,
-    "post_change_pct": -4.79
+    "days_since": 6,
+    "post_change_pct": -4.29
    }
   ],
   "2026-12-14": [
@@ -75,8 +74,8 @@
     "score": 5.9,
     "tag": "fourweek",
     "reason": "近52周高-2.0% | 4周新高+2.7% | 偏离25日线+10.9% | 连续2日 | 5日均额19.6亿",
-    "days_since": 4,
-    "post_change_pct": -1.23
+    "days_since": 5,
+    "post_change_pct": -3.35
    },
    {
     "code": "600419",
@@ -95,8 +94,8 @@
     "score": 5.4,
     "tag": "fourweek",
     "reason": "近52周高-2.3% | 4周新高+1.6% | 偏离25日线+5.6% | 连续2日 | 5日均额7.2亿",
-    "days_since": 4,
-    "post_change_pct": -6.29
+    "days_since": 5,
+    "post_change_pct": -5.8
    },
    {
     "code": "600177",
@@ -115,8 +114,8 @@
     "score": 9.0,
     "tag": "fourweek",
     "reason": "近52周高-0.5% | 4周新高+2.4% | 偏离25日线+8.5% | 连续1日 | 5日均额33.2亿",
-    "days_since": 4,
-    "post_change_pct": -2.96
+    "days_since": 5,
+    "post_change_pct": -4.08
    },
    {
     "code": "000598",
@@ -135,8 +134,8 @@
     "score": 8.7,
     "tag": "fourweek",
     "reason": "近52周高-0.7% | 4周新高+0.7% | 偏离25日线+2.7% | 连续1日 | 5日均额9.3亿",
-    "days_since": 4,
-    "post_change_pct": 1.85
+    "days_since": 5,
+    "post_change_pct": 0.79
    }
   ],
   "2026-12-15": [
@@ -157,8 +156,8 @@
     "score": 9.0,
     "tag": "fourweek",
     "reason": "近52周高-0.5% | 4周新高+1.0% | 偏离25日线+8.9% | 连续2日 | 5日均额34.4亿",
-    "days_since": 3,
-    "post_change_pct": -3.94
+    "days_since": 4,
+    "post_change_pct": -5.05
    },
    {
     "code": "002014",
@@ -177,8 +176,8 @@
     "score": 7.1,
     "tag": "fourweek",
     "reason": "近52周高-1.4% | 4周新高+1.8% | 偏离25日线+8.7% | 连续1日 | 5日均额3.6亿",
-    "days_since": 3,
-    "post_change_pct": 1.99
+    "days_since": 4,
+    "post_change_pct": 0.61
    },
    {
     "code": "002003",
@@ -197,8 +196,8 @@
     "score": 6.0,
     "tag": "fourweek",
     "reason": "近52周高-2.0% | 4周新高+0.7% | 偏离25日线+3.6% | 连续1日 | 5日均额11.4亿",
-    "days_since": 3,
-    "post_change_pct": -3.76
+    "days_since": 4,
+    "post_change_pct": -4.05
    }
   ],
   "2026-12-16": [],
@@ -220,8 +219,11 @@
     "consec_days": 1,
     "score": 8.7,
     "tag": "fourweek",
-    "reason": "近52周高-0.6% | 4周新高+0.7% | 偏离25日线+3.8% | 连续1日 | 5日均额9.2亿"
+    "reason": "近52周高-0.6% | 4周新高+0.7% | 偏离25日线+3.8% | 连续1日 | 5日均额9.2亿",
+    "days_since": 1,
+    "post_change_pct": -1.04
    }
-  ]
+  ],
+  "2026-12-21": []
  }
 }
