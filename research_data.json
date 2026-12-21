@@ -1,12 +1,55 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-20 20:02:44",
+  "updated_at": "2026-12-21 12:39:43",
   "stats": {
-    "processed": 44,
+    "processed": 50,
     "alerts": 0,
-    "filtered": 17
+    "filtered": 19
   },
   "events": [
+    {
+      "time": "2026-12-21 11:46",
+      "type": "archive",
+      "title": "AI制药概念股涨幅居前 金斯瑞生物科技及晶泰控股均涨超12%",
+      "content": "AI制药概念股涨幅居前，截至发稿，金斯瑞生物科技（01548）上涨12.05%，报38.88港元；晶泰控股（02228）上涨12.58%，报5.42港元；康龙化成（03759）上涨8.42%，报37...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-21/doc-inkewkkw8589256.shtml",
+      "stocks": [
+        {
+          "name": "康龙化成",
+          "code": "300759",
+          "match_reason": "直接提及[康龙化成]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-21 11:38",
+      "type": "archive",
+      "title": "提前2年！微软加速切换后量子密码，海能达3连板，这条主线火了",
+      "content": " 据21财经雷达，12月21日，量子科技概念再度狂飙，海能达3连板，安恒信息、三未信安、宇信科技20cm涨停，盛邦安全、山石网科、国芯科技等多股涨超10%。",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-21/doc-inkewece1335877.shtml",
+      "stocks": [
+        {
+          "name": "海能达",
+          "code": "002583",
+          "match_reason": "直接提及[海能达]（选股推荐）"
+        },
+        {
+          "name": "盛邦安全",
+          "code": "688651",
+          "match_reason": "直接提及[盛邦安全]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-20 18:00",
       "type": "archive",
@@ -406,7 +449,7 @@
     ]
   },
   "mode": "scan",
-  "week": 51,
+  "week": 52,
   "stock_meta": {
     "300427": "2026-12-18 16:33",
     "000678": "2026-12-18 16:33",
@@ -427,7 +470,10 @@
     "600809": "2026-12-18 20:05",
     "002467": "2026-12-19 12:05",
     "002119": "2026-12-19 12:05",
-    "603009": "2026-12-19 12:05"
+    "603009": "2026-12-19 12:05",
+    "300759": "2026-12-21 12:42",
+    "002583": "2026-12-21 12:42",
+    "688651": "2026-12-21 12:42"
   },
   "watchlist": [
     {
@@ -436,7 +482,7 @@
       "keywords": "直接提及[国光电器]（选股推荐）",
       "reason": "新闻提及 | 4次",
       "source": "event",
-      "selected_at": "2026-12-20 20:05",
+      "selected_at": "2026-12-21 12:42",
       "first_seen": "2026-12-18 16:33",
       "is_new": false
     },
@@ -446,7 +492,7 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 3次",
       "source": "event",
-      "selected_at": "2026-12-20 20:05",
+      "selected_at": "2026-12-21 12:42",
       "first_seen": "2026-12-18 16:33",
       "is_new": false
     },
@@ -456,7 +502,7 @@
       "keywords": "直接提及[二六三]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-20 20:05",
+      "selected_at": "2026-12-21 12:42",
       "first_seen": "2026-12-19 12:05",
       "is_new": false
     },
@@ -466,7 +512,7 @@
       "keywords": "直接提及[五粮液]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-20 20:05",
+      "selected_at": "2026-12-21 12:42",
       "first_seen": "2026-12-18 20:05",
       "is_new": false
     },
@@ -476,7 +522,7 @@
       "keywords": "直接提及[首开股份]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-20 20:05",
+      "selected_at": "2026-12-21 12:42",
       "first_seen": "2026-12-18 16:33",
       "is_new": false
     },
@@ -486,7 +532,7 @@
       "keywords": "直接提及[荣联科技]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-20 20:05",
+      "selected_at": "2026-12-21 12:42",
       "first_seen": "2026-12-18 16:33",
       "is_new": false
     },
@@ -496,9 +542,39 @@
       "keywords": "直接提及[海洋王]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-20 20:05",
+      "selected_at": "2026-12-21 12:42",
       "first_seen": "2026-12-18 16:33",
       "is_new": false
+    },
+    {
+      "name": "康龙化成",
+      "code": "300759",
+      "keywords": "直接提及[康龙化成]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-21 12:42",
+      "first_seen": "2026-12-21 12:42",
+      "is_new": true
+    },
+    {
+      "name": "海能达",
+      "code": "002583",
+      "keywords": "直接提及[海能达]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-21 12:42",
+      "first_seen": "2026-12-21 12:42",
+      "is_new": true
+    },
+    {
+      "name": "盛邦安全",
+      "code": "688651",
+      "keywords": "直接提及[盛邦安全]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-21 12:42",
+      "first_seen": "2026-12-21 12:42",
+      "is_new": true
     },
     {
       "name": "太极股份",
@@ -506,7 +582,7 @@
       "keywords": "直接提及[太极股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-20 20:05",
+      "selected_at": "2026-12-21 12:42",
       "first_seen": "2026-12-18 16:33",
       "is_new": false
     },
@@ -516,7 +592,7 @@
       "keywords": "直接提及[山西汾酒]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-20 20:05",
+      "selected_at": "2026-12-21 12:42",
       "first_seen": "2026-12-18 20:05",
       "is_new": false
     },
@@ -526,7 +602,7 @@
       "keywords": "直接提及[康强电子]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-20 20:05",
+      "selected_at": "2026-12-21 12:42",
       "first_seen": "2026-12-19 12:05",
       "is_new": false
     },
@@ -536,7 +612,7 @@
       "keywords": "直接提及[北特科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-20 20:05",
+      "selected_at": "2026-12-21 12:42",
       "first_seen": "2026-12-19 12:05",
       "is_new": false
     },
@@ -546,37 +622,7 @@
       "keywords": "直接提及[红相股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-20 20:05",
-      "first_seen": "2026-12-18 16:33",
-      "is_new": false
-    },
-    {
-      "name": "襄阳轴承",
-      "code": "000678",
-      "keywords": "直接提及[襄阳轴承]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-20 20:05",
-      "first_seen": "2026-12-18 16:33",
-      "is_new": false
-    },
-    {
-      "name": "广和通",
-      "code": "300638",
-      "keywords": "直接提及[广和通]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-20 20:05",
-      "first_seen": "2026-12-18 16:33",
-      "is_new": false
-    },
-    {
-      "name": "中兴通讯",
-      "code": "000063",
-      "keywords": "直接提及[中兴通讯]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-20 20:05",
+      "selected_at": "2026-12-21 12:42",
       "first_seen": "2026-12-18 16:33",
       "is_new": false
     }
