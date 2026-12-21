@@ -10,7 +10,7 @@
     "strongbuy": 0.25,
     "daily_picks": 0.2
    },
-   "cash": 46474.64074999997,
+   "cash": 46593.88369999997,
    "positions": [
     {
      "code": "920748",
@@ -112,15 +112,6 @@
      "open_date": "2026-11-27"
     },
     {
-     "code": "300410",
-     "name": "正业科技",
-     "qty": 200,
-     "avg": 6.745,
-     "last": 6.89,
-     "strategy": "strong",
-     "open_date": "2026-12-10"
-    },
-    {
      "code": "920670",
      "name": "数字人",
      "qty": 900,
@@ -134,7 +125,7 @@
      "name": "新宏泽",
      "qty": 1700,
      "avg": 9.1,
-     "last": 8.7,
+     "last": 8.9,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -143,7 +134,7 @@
      "name": "祥和实业",
      "qty": 1300,
      "avg": 12.027,
-     "last": 12.18,
+     "last": 12.12,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -152,7 +143,7 @@
      "name": "津投城开",
      "qty": 200,
      "avg": 2.245,
-     "last": 2.21,
+     "last": 2.22,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -161,7 +152,7 @@
      "name": "拉芳家化",
      "qty": 100,
      "avg": 12.678,
-     "last": 12.65,
+     "last": 12.9,
      "strategy": "strong",
      "open_date": "2026-12-18"
     },
@@ -170,12 +161,21 @@
      "name": "光明地产",
      "qty": 100,
      "avg": 2.065,
-     "last": 2.06,
+     "last": 2.09,
      "strategy": "strong",
      "open_date": "2026-12-18"
+    },
+    {
+     "code": "002331",
+     "name": "皖通科技",
+     "qty": 200,
+     "avg": 6.335,
+     "last": 6.32,
+     "strategy": "strong",
+     "open_date": "2026-12-22"
     }
    ],
-   "realized": 20203.665999999994
+   "realized": 20240.825599999993
   },
   {
    "id": "cloud-sat-B",
@@ -218,7 +218,7 @@
      "name": "新宏泽",
      "qty": 700,
      "avg": 9.1,
-     "last": 8.7,
+     "last": 8.9,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -227,7 +227,7 @@
      "name": "祥和实业",
      "qty": 500,
      "avg": 12.027,
-     "last": 12.18,
+     "last": 12.12,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -236,7 +236,7 @@
      "name": "辽宁能源",
      "qty": 600,
      "avg": 2.857,
-     "last": 2.89,
+     "last": 2.88,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -245,7 +245,7 @@
      "name": "光明地产",
      "qty": 200,
      "avg": 2.065,
-     "last": 2.06,
+     "last": 2.09,
      "strategy": "strong",
      "open_date": "2026-12-18"
     },
@@ -254,7 +254,7 @@
      "name": "浙大网新",
      "qty": 100,
      "avg": 8.609,
-     "last": 8.59,
+     "last": 8.84,
      "strategy": "strongbuy",
      "open_date": "2026-12-18"
     },
@@ -479,31 +479,13 @@
   {
    "ts": "2026-12-18 22:15",
    "equity": 172397.47
+  },
+  {
+   "ts": "2026-12-22 01:05",
+   "equity": 172829.71
   }
  ],
  "trades": [
-  {
-   "date": "2026-10-23",
-   "ts": "2026-10-23 20:45",
-   "code": "300111",
-   "name": "向日葵",
-   "side": "SELL",
-   "qty": 300,
-   "price": 3.523,
-   "reason": "止损 -5.1%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-23",
-   "ts": "2026-10-23 20:45",
-   "code": "300987",
-   "name": "川网传媒",
-   "side": "SELL",
-   "qty": 100,
-   "price": 14.93,
-   "reason": "止损 -5.9%",
-   "account": "cloud-main-A"
-  },
   {
    "date": "2026-10-23",
    "ts": "2026-10-23 20:45",
@@ -3781,7 +3763,29 @@
    "price": 2.745,
    "reason": "strongbuy 信号买入",
    "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-22",
+   "ts": "2026-12-22 01:05",
+   "code": "300410",
+   "name": "正业科技",
+   "side": "SELL",
+   "qty": 200,
+   "price": 6.936,
+   "reason": "持有12天轮出",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-22",
+   "ts": "2026-12-22 01:05",
+   "code": "002331",
+   "name": "皖通科技",
+   "side": "BUY",
+   "qty": 200,
+   "price": 6.333,
+   "reason": "strong 信号买入",
+   "account": "cloud-main-A"
   }
  ],
- "last_run_date": "2026-12-18"
+ "last_run_date": "2026-12-22"
 }
