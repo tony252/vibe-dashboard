@@ -1,8 +1,8 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22 18:18:04",
+  "updated_at": "2026-12-22 18:32:53",
   "stats": {
-    "processed": 8,
+    "processed": 15,
     "alerts": 0,
     "filtered": 8
   },
@@ -199,7 +199,7 @@
       "现金管理"
     ]
   },
-  "mode": "report",
+  "mode": "scan",
   "week": 52,
   "stock_meta": {
     "002368": "2026-12-22 18:18",
@@ -225,9 +225,9 @@
       "keywords": "直接提及[太极股份]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-22 18:18",
+      "selected_at": "2026-12-22 18:35",
       "first_seen": "2026-12-22 18:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "北京银行",
@@ -235,9 +235,9 @@
       "keywords": "直接提及[北京银行]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 18:18",
+      "selected_at": "2026-12-22 18:35",
       "first_seen": "2026-12-22 18:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "电科网安",
@@ -245,9 +245,9 @@
       "keywords": "直接提及[电科网安]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 18:18",
+      "selected_at": "2026-12-22 18:35",
       "first_seen": "2026-12-22 18:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "百傲化学",
@@ -255,9 +255,9 @@
       "keywords": "直接提及[百傲化学]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 18:18",
+      "selected_at": "2026-12-22 18:35",
       "first_seen": "2026-12-22 18:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "海能达",
@@ -265,9 +265,9 @@
       "keywords": "直接提及[海能达]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 18:18",
+      "selected_at": "2026-12-22 18:35",
       "first_seen": "2026-12-22 18:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "三六零",
@@ -275,9 +275,9 @@
       "keywords": "直接提及[三六零]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 18:18",
+      "selected_at": "2026-12-22 18:35",
       "first_seen": "2026-12-22 18:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "国光电器",
@@ -285,9 +285,9 @@
       "keywords": "直接提及[国光电器]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 18:18",
+      "selected_at": "2026-12-22 18:35",
       "first_seen": "2026-12-22 18:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中信证券",
@@ -295,9 +295,9 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 18:18",
+      "selected_at": "2026-12-22 18:35",
       "first_seen": "2026-12-22 18:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "扬州金泉",
@@ -305,9 +305,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.00\">涨幅10.00%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率7.33%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-22 18:18",
+      "selected_at": "2026-12-22 18:35",
       "first_seen": "2026-12-22 18:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "大庆华科",
@@ -315,9 +315,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.02\">涨幅10.02%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.16%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-22 18:18",
+      "selected_at": "2026-12-22 18:35",
       "first_seen": "2026-12-22 18:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "来伊份",
@@ -325,9 +325,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.01\">涨幅10.01%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.79%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-22 18:18",
+      "selected_at": "2026-12-22 18:35",
       "first_seen": "2026-12-22 18:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "利尔化学",
@@ -335,9 +335,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.01\">涨幅10.01%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.11%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-22 18:18",
+      "selected_at": "2026-12-22 18:35",
       "first_seen": "2026-12-22 18:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "安记食品",
@@ -345,9 +345,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率13.87%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-22 18:18",
+      "selected_at": "2026-12-22 18:35",
       "first_seen": "2026-12-22 18:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "英洛华",
@@ -355,9 +355,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.95\">涨幅9.95%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.55%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-22 18:18",
+      "selected_at": "2026-12-22 18:35",
       "first_seen": "2026-12-22 18:18",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "至纯科技",
@@ -365,9 +365,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率12.19%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-22 18:18",
+      "selected_at": "2026-12-22 18:35",
       "first_seen": "2026-12-22 18:18",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
