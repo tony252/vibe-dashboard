@@ -1,12 +1,31 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22 18:32:53",
+  "updated_at": "2026-12-22 20:02:56",
   "stats": {
-    "processed": 15,
+    "processed": 21,
     "alerts": 0,
-    "filtered": 8
+    "filtered": 9
   },
   "events": [
+    {
+      "time": "2026-12-22 19:00",
+      "type": "archive",
+      "title": "茅台酱香酒定调2027！“茅五泸汾洋”集体拉升，食品饮料ETF华宝（515710）标的指数逆市涨超1%",
+      "content": "吃喝板块今日（12月22日）逆市猛拉。截至收盘，一鸣食品涨停，泸州老窖涨超4%，东鹏饮料、迎驾贡酒等涨超3%，贵州茅台、五粮液、山西汾酒、洋河股份等白酒龙头集体收红。",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/money/fund/etf/2026-12-22/doc-inkezefu0965715.shtml",
+      "stocks": [
+        {
+          "name": "泸州老窖",
+          "code": "000568",
+          "match_reason": "直接提及[泸州老窖]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-22 18:16",
       "type": "archive",
@@ -216,7 +235,8 @@
     "002258": "2026-12-22 18:18",
     "603696": "2026-12-22 18:18",
     "000795": "2026-12-22 18:18",
-    "603690": "2026-12-22 18:18"
+    "603690": "2026-12-22 18:18",
+    "000568": "2026-12-22 20:05"
   },
   "watchlist": [
     {
@@ -225,9 +245,19 @@
       "keywords": "直接提及[太极股份]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-22 18:35",
+      "selected_at": "2026-12-22 20:05",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
+    },
+    {
+      "name": "泸州老窖",
+      "code": "000568",
+      "keywords": "直接提及[泸州老窖]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-22 20:05",
+      "first_seen": "2026-12-22 20:05",
+      "is_new": true
     },
     {
       "name": "北京银行",
@@ -235,7 +265,7 @@
       "keywords": "直接提及[北京银行]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 18:35",
+      "selected_at": "2026-12-22 20:05",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     },
@@ -245,7 +275,7 @@
       "keywords": "直接提及[电科网安]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 18:35",
+      "selected_at": "2026-12-22 20:05",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     },
@@ -255,7 +285,7 @@
       "keywords": "直接提及[百傲化学]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 18:35",
+      "selected_at": "2026-12-22 20:05",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     },
@@ -265,7 +295,7 @@
       "keywords": "直接提及[海能达]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 18:35",
+      "selected_at": "2026-12-22 20:05",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     },
@@ -275,7 +305,7 @@
       "keywords": "直接提及[三六零]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 18:35",
+      "selected_at": "2026-12-22 20:05",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     },
@@ -285,7 +315,7 @@
       "keywords": "直接提及[国光电器]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 18:35",
+      "selected_at": "2026-12-22 20:05",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     },
@@ -295,7 +325,7 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 18:35",
+      "selected_at": "2026-12-22 20:05",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     },
@@ -305,7 +335,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.00\">涨幅10.00%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率7.33%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-22 18:35",
+      "selected_at": "2026-12-22 20:05",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     },
@@ -315,7 +345,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.02\">涨幅10.02%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.16%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-22 18:35",
+      "selected_at": "2026-12-22 20:05",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     },
@@ -325,7 +355,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.01\">涨幅10.01%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.79%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-22 18:35",
+      "selected_at": "2026-12-22 20:05",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     },
@@ -335,7 +365,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.01\">涨幅10.01%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.11%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-22 18:35",
+      "selected_at": "2026-12-22 20:05",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     },
@@ -345,7 +375,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率13.87%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-22 18:35",
+      "selected_at": "2026-12-22 20:05",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     },
@@ -355,17 +385,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.95\">涨幅9.95%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.55%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-22 18:35",
-      "first_seen": "2026-12-22 18:18",
-      "is_new": false
-    },
-    {
-      "name": "至纯科技",
-      "code": "603690",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率12.19%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-22 18:35",
+      "selected_at": "2026-12-22 20:05",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     }
