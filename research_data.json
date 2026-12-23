@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-22",
-  "updated_at": "2026-12-23 12:09:48",
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23 16:33:05",
   "stats": {
-    "processed": 29,
+    "processed": 9,
     "alerts": 0,
-    "filtered": 13
+    "filtered": 9
   },
   "events": [
     {
-      "time": "2026-12-23 11:55",
+      "time": "2026-12-23 16:17",
       "type": "archive",
-      "title": "民生银行变更住所获批",
-      "content": " 12月23日金融一线消息，国家金融监督管理总局发布关于民生银行变更住所的批复，同意民生银行将住所变更为北京市朝阳区金和路9号院1号楼。",
+      "title": "002242又启动了，年内涨幅近260%！网友：“跨年妖王”",
+      "content": "来源：华夏时报 12月23日午后，九阳股份涨停，炸板后又回封，截至收盘，报37.03元/股，今日成交额超50亿元，换手率超18%，最新市值为282.55亿元。",
       "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/jryx/bank/2026-12-23/doc-inkfawqr6756731.shtml",
+      "source_url": "https://finance.sina.com.cn/stock/s/2026-12-23/doc-inkfciem6688286.shtml",
       "stocks": [
         {
-          "name": "民生银行",
-          "code": "600016",
-          "match_reason": "直接提及[民生银行]（选股推荐）"
+          "name": "九阳股份",
+          "code": "002242",
+          "match_reason": "直接提及[九阳股份]（选股推荐）"
         }
       ],
       "verification": {
@@ -27,50 +27,12 @@
       }
     },
     {
-      "time": "2026-12-23 10:42",
+      "time": "2026-12-23 16:14",
       "type": "archive",
-      "title": "金力永磁盘中涨超5% 稀土反制预期升温 氧化镨钕价格连涨两日",
-      "content": "金力永磁（06680）今早小幅高开，盘中冲高至15.72港元，上涨5.79%，随后快速回落，涨幅收窄至0.27%，现重新拉升逾3%。截至发稿，股价上涨3.10%，现报15.32港元...",
+      "title": "北京银行首席信息官明立松：传统信贷模式服务科创已失灵，需重构信用评价体系",
+      "content": " 由新浪财经主办的第19届金麒麟论坛·2026金融新动能于2026年12月23日下午在北京举行。在本次论坛上，北京银行首席信息官明立松出席并发表题演讲。",
       "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-23/doc-inkfasia1624076.shtml",
-      "stocks": [
-        {
-          "name": "金力永磁",
-          "code": "300748",
-          "match_reason": "直接提及[金力永磁]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-22 19:00",
-      "type": "archive",
-      "title": "茅台酱香酒定调2027！“茅五泸汾洋”集体拉升，食品饮料ETF华宝（515710）标的指数逆市涨超1%",
-      "content": "吃喝板块今日（12月22日）逆市猛拉。截至收盘，一鸣食品涨停，泸州老窖涨超4%，东鹏饮料、迎驾贡酒等涨超3%，贵州茅台、五粮液、山西汾酒、洋河股份等白酒龙头集体收红。",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/money/fund/etf/2026-12-22/doc-inkezefu0965715.shtml",
-      "stocks": [
-        {
-          "name": "泸州老窖",
-          "code": "000568",
-          "match_reason": "直接提及[泸州老窖]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-22 18:16",
-      "type": "archive",
-      "title": "北京银行：拟斥资49.61亿元购买办公楼",
-      "content": "12月22日金融一线消息，北京银行公告称，公司拟以自有资金49.61亿元，按进度分期付款购买北京京投站城融合置业发展有限公司建设的北京城市副中心0101街区FZX-0101-0502地块...",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/jryx/bank/2026-12-22/doc-inkezefm7162781.shtml",
+      "source_url": "https://finance.sina.com.cn/china/gncj/2026-12-23/doc-inkfcaxe7804057.shtml",
       "stocks": [
         {
           "name": "北京银行",
@@ -84,17 +46,55 @@
       }
     },
     {
-      "time": "2026-12-22 17:42",
+      "time": "2026-12-23 16:14",
       "type": "archive",
-      "title": "不到一个月暴涨1.7倍！电科网安接连提示风险：抗量子密码还没收入",
-      "content": "来源：金融投资报 不到一个月涨幅超过1.7倍，中途短暂震荡后再度强势拉升，电科网安（002268）接连提示交易风险。 在最新风险提示公告发布后，公司股价于12月22日下跌7...",
+      "title": "北京银行首席信息官明立松：科创金融的需求正从个体零散走向体系化",
+      "content": " 由新浪财经主办的第19届金麒麟论坛·2026金融新动能于2026年12月23日下午在北京举行。在本次论坛上，北京银行首席信息官明立松出席并发表题演讲。",
       "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/stock/s/2026-12-22/doc-inkezefv8239143.shtml",
+      "source_url": "https://finance.sina.com.cn/china/gncj/2026-12-23/doc-inkfcaww1629204.shtml",
       "stocks": [
         {
-          "name": "电科网安",
-          "code": "002268",
-          "match_reason": "直接提及[电科网安]（选股推荐）"
+          "name": "北京银行",
+          "code": "601169",
+          "match_reason": "直接提及[北京银行]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-23 16:07",
+      "type": "archive",
+      "title": "002086，强势封板！逾12亿元资金流入",
+      "content": "2只个股分别获得逾12亿元主力资金净流入。 12月23日，A股震荡调整，上证指数失守3600点，科创综指、创业板指、北证50均跌超2%，深证成指、沪深300等也下跌。",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/s/2026-12-23/doc-inkfciem6680859.shtml",
+      "stocks": [
+        {
+          "name": "东方海洋",
+          "code": "002086",
+          "match_reason": "直接提及[东方海洋]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-23 07:00",
+      "type": "archive",
+      "title": "券商晨会精华：Physical Intelligence发布π1，具身模型原生多模态预训练趋势强化",
+      "content": "中信证券认为，Physical Intelligence发布π1，具身模型原生多模态预训练趋势强化；中金公司认为，安防有望成为AI NAS切入的首发场景；国盛证券认为，政策加码提升新能源需求，国内车企加速本地化布局。\n",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2569612",
+      "stocks": [
+        {
+          "name": "中信证券",
+          "code": "600030",
+          "match_reason": "直接提及[中信证券]（选股推荐）"
         }
       ],
       "verification": {
@@ -129,6 +129,11 @@
       "source": "财联社",
       "source_url": "https://www.cls.cn/detail/2569104",
       "stocks": [
+        {
+          "name": "首开股份",
+          "code": "600376",
+          "match_reason": "直接提及[首开股份]（选股推荐）"
+        },
         {
           "name": "国光电器",
           "code": "002045",
@@ -182,87 +187,6 @@
         "memory": false,
         "source": true
       }
-    },
-    {
-      "time": "2026-12-21 17:03",
-      "type": "archive",
-      "title": "【焦点复盘】双创指数再现两极分化，全市场近150股涨超10%，AI应用端掀大面积涨停",
-      "content": "①连板晋级率升至六成，其中5只个股实现二进三。20厘米方向赚钱效应高涨，十余股报收涨停，超50只20厘米个股涨超10%； ②受到多重消息面利好提振，AI应用端集体爆发，其中网络安全、量子科技方向领涨，海能达、太极股份晋级3连板，三未信安等多股20cm涨停。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2567865",
-      "stocks": [
-        {
-          "name": "海能达",
-          "code": "002583",
-          "match_reason": "直接提及[海能达]（选股推荐）"
-        },
-        {
-          "name": "太极股份",
-          "code": "002368",
-          "match_reason": "直接提及[太极股份]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-21 14:28",
-      "type": "archive",
-      "title": "网络安全板块掀涨停潮，背后原因有哪些？",
-      "content": "①12月21日早盘网络安全板块掀起涨停潮，龙头三六零封单量超194万手，安恒信息等多股20%涨停；\n②企业现有网络安全预算正从传统安全产品向AI for Security类产品倾斜。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2567606",
-      "stocks": [
-        {
-          "name": "三六零",
-          "code": "601360",
-          "match_reason": "直接提及[三六零]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-21 12:32",
-      "type": "archive",
-      "title": "【午报】创业板指、深成指均涨超1%，全市场超4600股上涨，网络安全概念集体爆发",
-      "content": "①今日市场震荡走高，创业板指、深成指均涨超1%，全市场超4600只个股上涨，网络安全概念爆发，AI漫剧、机器人概念反复活跃；\n②个股层面，早盘涨停数量为79家，连板股数量为8家，国光电器晋级4连板。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2567504",
-      "stocks": [
-        {
-          "name": "国光电器",
-          "code": "002045",
-          "match_reason": "直接提及[国光电器]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-21 08:34",
-      "type": "archive",
-      "title": "券商晨会精华：新一轮产业热度概率正在明显增加",
-      "content": "中信证券认为，新一轮产业热度概率正在明显增加；开源证券认为，白酒行业供给端的去库存已近尾声；华西证券认为，港股或有超跌发弹。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2567211",
-      "stocks": [
-        {
-          "name": "中信证券",
-          "code": "600030",
-          "match_reason": "直接提及[中信证券]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
     }
   ],
   "keywords": {
@@ -299,102 +223,65 @@
       "现金管理"
     ]
   },
-  "mode": "scan",
+  "mode": "report",
   "week": 52,
   "stock_meta": {
-    "002368": "2026-12-22 18:18",
-    "601169": "2026-12-22 18:18",
-    "002268": "2026-12-22 18:18",
-    "603360": "2026-12-22 18:18",
-    "002583": "2026-12-22 18:18",
-    "601360": "2026-12-22 18:18",
-    "002045": "2026-12-22 18:18",
-    "600030": "2026-12-22 18:18",
-    "603307": "2026-12-22 18:18",
-    "000985": "2026-12-22 18:18",
-    "603777": "2026-12-22 18:18",
-    "002258": "2026-12-22 18:18",
-    "603696": "2026-12-22 18:18",
-    "000795": "2026-12-22 18:18",
-    "603690": "2026-12-22 18:18",
-    "000568": "2026-12-22 20:05",
-    "600016": "2026-12-23 12:12",
-    "300748": "2026-12-23 12:12",
-    "002642": "2026-12-23 12:12",
-    "000721": "2026-12-23 12:12",
-    "603178": "2026-12-23 12:12",
-    "603755": "2026-12-23 12:12"
+    "601169": "2026-12-23 16:33",
+    "002242": "2026-12-23 16:33",
+    "002086": "2026-12-23 16:33",
+    "600030": "2026-12-23 16:33",
+    "002642": "2026-12-23 16:33",
+    "600376": "2026-12-23 16:33",
+    "002045": "2026-12-23 16:33",
+    "000721": "2026-12-23 16:33",
+    "002368": "2026-12-23 16:33",
+    "603360": "2026-12-23 16:33",
+    "603178": "2026-12-23 16:33",
+    "603755": "2026-12-23 16:33",
+    "605118": "2026-12-23 16:33",
+    "000985": "2026-12-23 16:33",
+    "603196": "2026-12-23 16:33"
   },
   "watchlist": [
-    {
-      "name": "国光电器",
-      "code": "002045",
-      "keywords": "直接提及[国光电器]（选股推荐）",
-      "reason": "新闻提及 | 2次",
-      "source": "event",
-      "selected_at": "2026-12-23 12:12",
-      "first_seen": "2026-12-22 18:18",
-      "is_new": false
-    },
-    {
-      "name": "太极股份",
-      "code": "002368",
-      "keywords": "直接提及[太极股份]（选股推荐）",
-      "reason": "新闻提及 | 2次",
-      "source": "event",
-      "selected_at": "2026-12-23 12:12",
-      "first_seen": "2026-12-22 18:18",
-      "is_new": false
-    },
-    {
-      "name": "民生银行",
-      "code": "600016",
-      "keywords": "直接提及[民生银行]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-23 12:12",
-      "first_seen": "2026-12-23 12:12",
-      "is_new": true
-    },
-    {
-      "name": "金力永磁",
-      "code": "300748",
-      "keywords": "直接提及[金力永磁]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-23 12:12",
-      "first_seen": "2026-12-23 12:12",
-      "is_new": true
-    },
-    {
-      "name": "泸州老窖",
-      "code": "000568",
-      "keywords": "直接提及[泸州老窖]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-23 12:12",
-      "first_seen": "2026-12-22 20:05",
-      "is_new": false
-    },
     {
       "name": "北京银行",
       "code": "601169",
       "keywords": "直接提及[北京银行]（选股推荐）",
-      "reason": "新闻提及 | 1次",
+      "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-23 12:12",
-      "first_seen": "2026-12-22 18:18",
-      "is_new": false
+      "selected_at": "2026-12-23 16:33",
+      "first_seen": "2026-12-23 16:33",
+      "is_new": true
     },
     {
-      "name": "电科网安",
-      "code": "002268",
-      "keywords": "直接提及[电科网安]（选股推荐）",
+      "name": "九阳股份",
+      "code": "002242",
+      "keywords": "直接提及[九阳股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-23 12:12",
-      "first_seen": "2026-12-22 18:18",
-      "is_new": false
+      "selected_at": "2026-12-23 16:33",
+      "first_seen": "2026-12-23 16:33",
+      "is_new": true
+    },
+    {
+      "name": "东方海洋",
+      "code": "002086",
+      "keywords": "直接提及[东方海洋]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-23 16:33",
+      "first_seen": "2026-12-23 16:33",
+      "is_new": true
+    },
+    {
+      "name": "中信证券",
+      "code": "600030",
+      "keywords": "直接提及[中信证券]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-23 16:33",
+      "first_seen": "2026-12-23 16:33",
+      "is_new": true
     },
     {
       "name": "荣联科技",
@@ -402,8 +289,28 @@
       "keywords": "直接提及[荣联科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-23 12:12",
-      "first_seen": "2026-12-23 12:12",
+      "selected_at": "2026-12-23 16:33",
+      "first_seen": "2026-12-23 16:33",
+      "is_new": true
+    },
+    {
+      "name": "首开股份",
+      "code": "600376",
+      "keywords": "直接提及[首开股份]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-23 16:33",
+      "first_seen": "2026-12-23 16:33",
+      "is_new": true
+    },
+    {
+      "name": "国光电器",
+      "code": "002045",
+      "keywords": "直接提及[国光电器]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-23 16:33",
+      "first_seen": "2026-12-23 16:33",
       "is_new": true
     },
     {
@@ -412,8 +319,18 @@
       "keywords": "直接提及[西安饮食]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-23 12:12",
-      "first_seen": "2026-12-23 12:12",
+      "selected_at": "2026-12-23 16:33",
+      "first_seen": "2026-12-23 16:33",
+      "is_new": true
+    },
+    {
+      "name": "太极股份",
+      "code": "002368",
+      "keywords": "直接提及[太极股份]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-23 16:33",
+      "first_seen": "2026-12-23 16:33",
       "is_new": true
     },
     {
@@ -422,39 +339,9 @@
       "keywords": "直接提及[百傲化学]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-23 12:12",
-      "first_seen": "2026-12-22 18:18",
-      "is_new": false
-    },
-    {
-      "name": "海能达",
-      "code": "002583",
-      "keywords": "直接提及[海能达]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-23 12:12",
-      "first_seen": "2026-12-22 18:18",
-      "is_new": false
-    },
-    {
-      "name": "三六零",
-      "code": "601360",
-      "keywords": "直接提及[三六零]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-23 12:12",
-      "first_seen": "2026-12-22 18:18",
-      "is_new": false
-    },
-    {
-      "name": "中信证券",
-      "code": "600030",
-      "keywords": "直接提及[中信证券]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-23 12:12",
-      "first_seen": "2026-12-22 18:18",
-      "is_new": false
+      "selected_at": "2026-12-23 16:33",
+      "first_seen": "2026-12-23 16:33",
+      "is_new": true
     },
     {
       "name": "圣龙股份",
@@ -462,8 +349,8 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.64%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-23 12:12",
-      "first_seen": "2026-12-23 12:12",
+      "selected_at": "2026-12-23 16:33",
+      "first_seen": "2026-12-23 16:33",
       "is_new": true
     },
     {
@@ -472,8 +359,38 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.35%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-23 12:12",
-      "first_seen": "2026-12-23 12:12",
+      "selected_at": "2026-12-23 16:33",
+      "first_seen": "2026-12-23 16:33",
+      "is_new": true
+    },
+    {
+      "name": "力鼎光电",
+      "code": "605118",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.02%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-23 16:33",
+      "first_seen": "2026-12-23 16:33",
+      "is_new": true
+    },
+    {
+      "name": "大庆华科",
+      "code": "000985",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.02\">涨幅10.02%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.40%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-23 16:33",
+      "first_seen": "2026-12-23 16:33",
+      "is_new": true
+    },
+    {
+      "name": "璞源材料",
+      "code": "603196",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.00\">涨幅10.00%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.75%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-23 16:33",
+      "first_seen": "2026-12-23 16:33",
       "is_new": true
     }
   ]
