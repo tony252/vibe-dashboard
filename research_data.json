@@ -1,12 +1,50 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22 20:02:56",
+  "updated_at": "2026-12-23 12:09:48",
   "stats": {
-    "processed": 21,
+    "processed": 29,
     "alerts": 0,
-    "filtered": 9
+    "filtered": 13
   },
   "events": [
+    {
+      "time": "2026-12-23 11:55",
+      "type": "archive",
+      "title": "民生银行变更住所获批",
+      "content": " 12月23日金融一线消息，国家金融监督管理总局发布关于民生银行变更住所的批复，同意民生银行将住所变更为北京市朝阳区金和路9号院1号楼。",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/jryx/bank/2026-12-23/doc-inkfawqr6756731.shtml",
+      "stocks": [
+        {
+          "name": "民生银行",
+          "code": "600016",
+          "match_reason": "直接提及[民生银行]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-23 10:42",
+      "type": "archive",
+      "title": "金力永磁盘中涨超5% 稀土反制预期升温 氧化镨钕价格连涨两日",
+      "content": "金力永磁（06680）今早小幅高开，盘中冲高至15.72港元，上涨5.79%，随后快速回落，涨幅收窄至0.27%，现重新拉升逾3%。截至发稿，股价上涨3.10%，现报15.32港元...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-23/doc-inkfasia1624076.shtml",
+      "stocks": [
+        {
+          "name": "金力永磁",
+          "code": "300748",
+          "match_reason": "直接提及[金力永磁]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-22 19:00",
       "type": "archive",
@@ -57,6 +95,49 @@
           "name": "电科网安",
           "code": "002268",
           "match_reason": "直接提及[电科网安]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-22 17:40",
+      "type": "archive",
+      "title": "【数据看盘】江苏路席位1.08亿买入荣联科技，中证500ETF嘉实成交额激增超5倍",
+      "content": "①华为算力概念股荣联科技走出3天2板，获国泰海通证券上海江苏路营业部买入1.08亿。\n②多只宽基ETF成交额大增，其中中证500ETF嘉实（159922）成交额环比增长563%位居首位；沪深300ETF华泰柏瑞（510300）成交额环比增长323%位居次席。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2569167",
+      "stocks": [
+        {
+          "name": "荣联科技",
+          "code": "002642",
+          "match_reason": "直接提及[荣联科技]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-22 17:13",
+      "type": "archive",
+      "title": "【焦点复盘】科创50四连阴创月内新低，全市场超4400股飘绿，网络安全概念大面积退潮",
+      "content": "①连板晋级率降至两成，昨日连板股仅有2股实现晋级。高位股再遭批量补跌，此前4连板的国光电器尾盘跌停，西安饮食、首开股份等前期人气股封跌停； ②今日三大指数均失守日线所有均线支撑位，若沪指后市无法放量收复5、10日均线，则将向下探底考验10月23日低点支撑力度。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2569104",
+      "stocks": [
+        {
+          "name": "国光电器",
+          "code": "002045",
+          "match_reason": "直接提及[国光电器]（选股推荐）"
+        },
+        {
+          "name": "西安饮食",
+          "code": "000721",
+          "match_reason": "直接提及[西安饮食]（选股推荐）"
         }
       ],
       "verification": {
@@ -236,18 +317,54 @@
     "603696": "2026-12-22 18:18",
     "000795": "2026-12-22 18:18",
     "603690": "2026-12-22 18:18",
-    "000568": "2026-12-22 20:05"
+    "000568": "2026-12-22 20:05",
+    "600016": "2026-12-23 12:12",
+    "300748": "2026-12-23 12:12",
+    "002642": "2026-12-23 12:12",
+    "000721": "2026-12-23 12:12",
+    "603178": "2026-12-23 12:12",
+    "603755": "2026-12-23 12:12"
   },
   "watchlist": [
+    {
+      "name": "国光电器",
+      "code": "002045",
+      "keywords": "直接提及[国光电器]（选股推荐）",
+      "reason": "新闻提及 | 2次",
+      "source": "event",
+      "selected_at": "2026-12-23 12:12",
+      "first_seen": "2026-12-22 18:18",
+      "is_new": false
+    },
     {
       "name": "太极股份",
       "code": "002368",
       "keywords": "直接提及[太极股份]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-22 20:05",
+      "selected_at": "2026-12-23 12:12",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
+    },
+    {
+      "name": "民生银行",
+      "code": "600016",
+      "keywords": "直接提及[民生银行]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-23 12:12",
+      "first_seen": "2026-12-23 12:12",
+      "is_new": true
+    },
+    {
+      "name": "金力永磁",
+      "code": "300748",
+      "keywords": "直接提及[金力永磁]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-23 12:12",
+      "first_seen": "2026-12-23 12:12",
+      "is_new": true
     },
     {
       "name": "泸州老窖",
@@ -255,9 +372,9 @@
       "keywords": "直接提及[泸州老窖]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 20:05",
+      "selected_at": "2026-12-23 12:12",
       "first_seen": "2026-12-22 20:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "北京银行",
@@ -265,7 +382,7 @@
       "keywords": "直接提及[北京银行]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 20:05",
+      "selected_at": "2026-12-23 12:12",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     },
@@ -275,9 +392,29 @@
       "keywords": "直接提及[电科网安]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 20:05",
+      "selected_at": "2026-12-23 12:12",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
+    },
+    {
+      "name": "荣联科技",
+      "code": "002642",
+      "keywords": "直接提及[荣联科技]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-23 12:12",
+      "first_seen": "2026-12-23 12:12",
+      "is_new": true
+    },
+    {
+      "name": "西安饮食",
+      "code": "000721",
+      "keywords": "直接提及[西安饮食]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-23 12:12",
+      "first_seen": "2026-12-23 12:12",
+      "is_new": true
     },
     {
       "name": "百傲化学",
@@ -285,7 +422,7 @@
       "keywords": "直接提及[百傲化学]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 20:05",
+      "selected_at": "2026-12-23 12:12",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     },
@@ -295,7 +432,7 @@
       "keywords": "直接提及[海能达]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 20:05",
+      "selected_at": "2026-12-23 12:12",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     },
@@ -305,17 +442,7 @@
       "keywords": "直接提及[三六零]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 20:05",
-      "first_seen": "2026-12-22 18:18",
-      "is_new": false
-    },
-    {
-      "name": "国光电器",
-      "code": "002045",
-      "keywords": "直接提及[国光电器]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-22 20:05",
+      "selected_at": "2026-12-23 12:12",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     },
@@ -325,69 +452,29 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-22 20:05",
+      "selected_at": "2026-12-23 12:12",
       "first_seen": "2026-12-22 18:18",
       "is_new": false
     },
     {
-      "name": "扬州金泉",
-      "code": "603307",
+      "name": "圣龙股份",
+      "code": "603178",
       "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.00\">涨幅10.00%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率7.33%</span>",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.64%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-22 20:05",
-      "first_seen": "2026-12-22 18:18",
-      "is_new": false
+      "selected_at": "2026-12-23 12:12",
+      "first_seen": "2026-12-23 12:12",
+      "is_new": true
     },
     {
-      "name": "大庆华科",
-      "code": "000985",
+      "name": "日辰股份",
+      "code": "603755",
       "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.02\">涨幅10.02%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.16%</span>",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.35%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-22 20:05",
-      "first_seen": "2026-12-22 18:18",
-      "is_new": false
-    },
-    {
-      "name": "来伊份",
-      "code": "603777",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.01\">涨幅10.01%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.79%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-22 20:05",
-      "first_seen": "2026-12-22 18:18",
-      "is_new": false
-    },
-    {
-      "name": "利尔化学",
-      "code": "002258",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.01\">涨幅10.01%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.11%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-22 20:05",
-      "first_seen": "2026-12-22 18:18",
-      "is_new": false
-    },
-    {
-      "name": "安记食品",
-      "code": "603696",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率13.87%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-22 20:05",
-      "first_seen": "2026-12-22 18:18",
-      "is_new": false
-    },
-    {
-      "name": "英洛华",
-      "code": "000795",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.95\">涨幅9.95%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.55%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-22 20:05",
-      "first_seen": "2026-12-22 18:18",
-      "is_new": false
+      "selected_at": "2026-12-23 12:12",
+      "first_seen": "2026-12-23 12:12",
+      "is_new": true
     }
   ]
 }
