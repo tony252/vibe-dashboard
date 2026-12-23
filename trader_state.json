@@ -10,7 +10,7 @@
     "strongbuy": 0.25,
     "daily_picks": 0.2
    },
-   "cash": 46766.45417499997,
+   "cash": 46612.11559999997,
    "positions": [
     {
      "code": "920748",
@@ -116,7 +116,7 @@
      "name": "新宏泽",
      "qty": 1700,
      "avg": 9.1,
-     "last": 9.05,
+     "last": 9.03,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -125,7 +125,7 @@
      "name": "祥和实业",
      "qty": 1300,
      "avg": 12.027,
-     "last": 12.09,
+     "last": 11.84,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -143,7 +143,7 @@
      "name": "拉芳家化",
      "qty": 100,
      "avg": 12.678,
-     "last": 12.78,
+     "last": 12.83,
      "strategy": "strong",
      "open_date": "2026-12-18"
     },
@@ -161,9 +161,18 @@
      "name": "皖通科技",
      "qty": 200,
      "avg": 6.335,
-     "last": 6.61,
+     "last": 6.53,
      "strategy": "strong",
      "open_date": "2026-12-22"
+    },
+    {
+     "code": "600325",
+     "name": "华发股份",
+     "qty": 100,
+     "avg": 1.543,
+     "last": 1.54,
+     "strategy": "strong",
+     "open_date": "2026-12-23"
     }
    ],
    "realized": 20229.996074999992
@@ -175,7 +184,7 @@
     "strong": 0.3,
     "strongbuy": 0.2
    },
-   "cash": 29044.218899999963,
+   "cash": 28025.964399999964,
    "positions": [
     {
      "code": "000735",
@@ -209,7 +218,7 @@
      "name": "新宏泽",
      "qty": 700,
      "avg": 9.1,
-     "last": 9.05,
+     "last": 9.03,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -218,7 +227,7 @@
      "name": "祥和实业",
      "qty": 500,
      "avg": 12.027,
-     "last": 12.09,
+     "last": 11.84,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -227,7 +236,7 @@
      "name": "辽宁能源",
      "qty": 600,
      "avg": 2.857,
-     "last": 2.84,
+     "last": 2.83,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -245,9 +254,18 @@
      "name": "思创智联",
      "qty": 100,
      "avg": 2.746,
-     "last": 2.74,
+     "last": 2.69,
      "strategy": "strongbuy",
      "open_date": "2026-12-18"
+    },
+    {
+     "code": "000721",
+     "name": "西安饮食",
+     "qty": 100,
+     "avg": 10.183,
+     "last": 10.16,
+     "strategy": "strongbuy",
+     "open_date": "2026-12-23"
     }
    ],
    "realized": 3039.4554000000053
@@ -465,31 +483,13 @@
   {
    "ts": "2026-12-22 23:16",
    "equity": 173186.67
+  },
+  {
+   "ts": "2026-12-23 23:06",
+   "equity": 172664.08
   }
  ],
  "trades": [
-  {
-   "date": "2026-10-23",
-   "ts": "2026-10-23 20:45",
-   "code": "600322",
-   "name": "津投城开",
-   "side": "BUY",
-   "qty": 200,
-   "price": 2.395,
-   "reason": "strong 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-23",
-   "ts": "2026-10-23 20:45",
-   "code": "603089",
-   "name": "正裕工业",
-   "side": "BUY",
-   "qty": 100,
-   "price": 10.832,
-   "reason": "daily_picks 信号买入",
-   "account": "cloud-main-A"
-  },
   {
    "date": "2026-10-23",
    "ts": "2026-10-23 20:45",
@@ -3767,7 +3767,29 @@
    "price": 9.431,
    "reason": "止盈 +9.8%",
    "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-23",
+   "ts": "2026-12-23 23:06",
+   "code": "600325",
+   "name": "华发股份",
+   "side": "BUY",
+   "qty": 100,
+   "price": 1.543,
+   "reason": "strong 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-23",
+   "ts": "2026-12-23 23:06",
+   "code": "000721",
+   "name": "西安饮食",
+   "side": "BUY",
+   "qty": 100,
+   "price": 10.18,
+   "reason": "strongbuy 信号买入",
+   "account": "cloud-sat-B"
   }
  ],
- "last_run_date": "2026-12-22"
+ "last_run_date": "2026-12-23"
 }
