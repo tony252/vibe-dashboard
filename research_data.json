@@ -1,12 +1,50 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23 20:02:48",
+  "updated_at": "2026-12-24 12:17:50",
   "stats": {
-    "processed": 15,
+    "processed": 21,
     "alerts": 0,
-    "filtered": 11
+    "filtered": 15
   },
   "events": [
+    {
+      "time": "2026-12-24 11:04",
+      "type": "archive",
+      "title": "北京银行首席信息明立松：用更加开放的心态拥抱未来，用更加审慎的原则确保安全发展",
+      "content": " 12月24日金融一线消息，由新浪财经主办的第19届金麒麟论坛·2026金融新动能于2026年12月23日下午在北京举行。在本次论坛上，北京银行首席信息官明立松出席并发表主题演讲。",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/jryx/2026-12-24/doc-inkfezqp7043115.shtml",
+      "stocks": [
+        {
+          "name": "北京银行",
+          "code": "601169",
+          "match_reason": "直接提及[北京银行]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-24 10:49",
+      "type": "archive",
+      "title": "机器人股早盘涨幅居前 凯乐士科技大涨超51%来福谐波涨逾29%",
+      "content": "机器人股早盘涨幅居前，截至发稿，凯乐士科技（02729）大涨51.69%，报8.99港元；来福谐波（03952）上涨28.95%，报39.02港元；兆威机电（02692）上涨10.98%，报40...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-24/doc-inkfezqp7049877.shtml",
+      "stocks": [
+        {
+          "name": "兆威机电",
+          "code": "003021",
+          "match_reason": "直接提及[兆威机电]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-23 19:52",
       "type": "archive",
@@ -38,6 +76,49 @@
           "name": "海油工程",
           "code": "600583",
           "match_reason": "直接提及[海油工程]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-23 17:38",
+      "type": "archive",
+      "title": "【数据看盘】沪深300ETF易方达成交额激增超14倍，多路资金联手抢筹东方海洋",
+      "content": "①沪深300ETF易方达（510310）全天成交162.5亿元创年内次高，成交额环比增长1426%。\n② “羊字辈”叠加水产概念的东方海洋逆势涨停，获一家机构买入7240万，同时深股通买入2.99亿，国泰海通证券上海江苏路营业部买入7817万。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2570577",
+      "stocks": [
+        {
+          "name": "东方海洋",
+          "code": "002086",
+          "match_reason": "直接提及[东方海洋]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-23 17:22",
+      "type": "archive",
+      "title": "【焦点复盘】市场全天陷缩量普跌，两市成交创年内次低，多只红利股逆势创阶段新高",
+      "content": "①连板股晋级率跌破一成，仅有晋级5连板的粤宏远A实现连板晋级； 高位股两极分化，国光电器等多股连续2日跌停。资金抱团玄学炒作方向，九阳股份等逆势涨停；②今日沪指跌破日线布林中轨线，MACD向下死叉，短线仍需警惕指数加速向下展开二次探底风险。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2570534",
+      "stocks": [
+        {
+          "name": "国光电器",
+          "code": "002045",
+          "match_reason": "直接提及[国光电器]（选股推荐）"
+        },
+        {
+          "name": "九阳股份",
+          "code": "002242",
+          "match_reason": "直接提及[九阳股份]（选股推荐）"
         }
       ],
       "verification": {
@@ -280,46 +361,18 @@
     "000985": "2026-12-23 16:33",
     "603196": "2026-12-23 16:33",
     "603880": "2026-12-23 20:05",
-    "600583": "2026-12-23 20:05"
+    "600583": "2026-12-23 20:05",
+    "003021": "2026-12-24 12:20",
+    "002708": "2026-12-24 12:20"
   },
   "watchlist": [
     {
       "name": "北京银行",
       "code": "601169",
       "keywords": "直接提及[北京银行]（选股推荐）",
-      "reason": "新闻提及 | 2次",
+      "reason": "新闻提及 | 3次",
       "source": "event",
-      "selected_at": "2026-12-23 20:05",
-      "first_seen": "2026-12-23 16:33",
-      "is_new": false
-    },
-    {
-      "name": "南卫股份",
-      "code": "603880",
-      "keywords": "直接提及[南卫股份]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-23 20:05",
-      "first_seen": "2026-12-23 20:05",
-      "is_new": true
-    },
-    {
-      "name": "海油工程",
-      "code": "600583",
-      "keywords": "直接提及[海油工程]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-23 20:05",
-      "first_seen": "2026-12-23 20:05",
-      "is_new": true
-    },
-    {
-      "name": "九阳股份",
-      "code": "002242",
-      "keywords": "直接提及[九阳股份]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-23 20:05",
+      "selected_at": "2026-12-24 12:20",
       "first_seen": "2026-12-23 16:33",
       "is_new": false
     },
@@ -327,10 +380,60 @@
       "name": "东方海洋",
       "code": "002086",
       "keywords": "直接提及[东方海洋]（选股推荐）",
+      "reason": "新闻提及 | 2次",
+      "source": "event",
+      "selected_at": "2026-12-24 12:20",
+      "first_seen": "2026-12-23 16:33",
+      "is_new": false
+    },
+    {
+      "name": "国光电器",
+      "code": "002045",
+      "keywords": "直接提及[国光电器]（选股推荐）",
+      "reason": "新闻提及 | 2次",
+      "source": "event",
+      "selected_at": "2026-12-24 12:20",
+      "first_seen": "2026-12-23 16:33",
+      "is_new": false
+    },
+    {
+      "name": "九阳股份",
+      "code": "002242",
+      "keywords": "直接提及[九阳股份]（选股推荐）",
+      "reason": "新闻提及 | 2次",
+      "source": "event",
+      "selected_at": "2026-12-24 12:20",
+      "first_seen": "2026-12-23 16:33",
+      "is_new": false
+    },
+    {
+      "name": "兆威机电",
+      "code": "003021",
+      "keywords": "直接提及[兆威机电]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-23 20:05",
-      "first_seen": "2026-12-23 16:33",
+      "selected_at": "2026-12-24 12:20",
+      "first_seen": "2026-12-24 12:20",
+      "is_new": true
+    },
+    {
+      "name": "南卫股份",
+      "code": "603880",
+      "keywords": "直接提及[南卫股份]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-24 12:20",
+      "first_seen": "2026-12-23 20:05",
+      "is_new": false
+    },
+    {
+      "name": "海油工程",
+      "code": "600583",
+      "keywords": "直接提及[海油工程]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-24 12:20",
+      "first_seen": "2026-12-23 20:05",
       "is_new": false
     },
     {
@@ -339,7 +442,7 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-23 20:05",
+      "selected_at": "2026-12-24 12:20",
       "first_seen": "2026-12-23 16:33",
       "is_new": false
     },
@@ -349,7 +452,7 @@
       "keywords": "直接提及[荣联科技]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-23 20:05",
+      "selected_at": "2026-12-24 12:20",
       "first_seen": "2026-12-23 16:33",
       "is_new": false
     },
@@ -359,17 +462,7 @@
       "keywords": "直接提及[首开股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-23 20:05",
-      "first_seen": "2026-12-23 16:33",
-      "is_new": false
-    },
-    {
-      "name": "国光电器",
-      "code": "002045",
-      "keywords": "直接提及[国光电器]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-23 20:05",
+      "selected_at": "2026-12-24 12:20",
       "first_seen": "2026-12-23 16:33",
       "is_new": false
     },
@@ -379,7 +472,7 @@
       "keywords": "直接提及[西安饮食]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-23 20:05",
+      "selected_at": "2026-12-24 12:20",
       "first_seen": "2026-12-23 16:33",
       "is_new": false
     },
@@ -389,7 +482,7 @@
       "keywords": "直接提及[太极股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-23 20:05",
+      "selected_at": "2026-12-24 12:20",
       "first_seen": "2026-12-23 16:33",
       "is_new": false
     },
@@ -399,9 +492,19 @@
       "keywords": "直接提及[百傲化学]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-23 20:05",
+      "selected_at": "2026-12-24 12:20",
       "first_seen": "2026-12-23 16:33",
       "is_new": false
+    },
+    {
+      "name": "光洋股份",
+      "code": "002708",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.56%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-24 12:20",
+      "first_seen": "2026-12-24 12:20",
+      "is_new": true
     },
     {
       "name": "圣龙股份",
@@ -409,27 +512,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.64%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-23 20:05",
-      "first_seen": "2026-12-23 16:33",
-      "is_new": false
-    },
-    {
-      "name": "日辰股份",
-      "code": "603755",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.35%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-23 20:05",
-      "first_seen": "2026-12-23 16:33",
-      "is_new": false
-    },
-    {
-      "name": "力鼎光电",
-      "code": "605118",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.02%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-23 20:05",
+      "selected_at": "2026-12-24 12:20",
       "first_seen": "2026-12-23 16:33",
       "is_new": false
     }
