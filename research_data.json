@@ -1,12 +1,50 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-24 16:34:41",
+  "updated_at": "2026-12-24 20:02:50",
   "stats": {
-    "processed": 11,
+    "processed": 16,
     "alerts": 0,
-    "filtered": 11
+    "filtered": 13
   },
   "events": [
+    {
+      "time": "2026-12-24 19:02",
+      "type": "archive",
+      "title": "资金硬顶一字板！恒宝股份等5股涨停，金融科技ETF华宝（159851）标的指数涨近3%，基金经理火速解读",
+      "content": " 周四（12月24日），金融科技板块反复活跃，人气风向标——金融科技ETF华宝（159851）标的指数高开高走，收涨2.91%，资金关注度较高。",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/money/fund/etf/2026-12-24/doc-inkffsni7605100.shtml",
+      "stocks": [
+        {
+          "name": "恒宝股份",
+          "code": "002104",
+          "match_reason": "直接提及[恒宝股份]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-24 18:25",
+      "type": "archive",
+      "title": "300056，2天经历“涨停→跌停”！AI制药加速应用落地，布局公司曝光，股息率最高近15%",
+      "content": "AI驱动的医药研发体系变革正在加速。 中创环保2天经历“涨停→跌停” 今日（12月24日），上证指数微涨0.14%，最新指数报3583.72点。",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/stock/s/2026-12-24/doc-inkffsni7578061.shtml",
+      "stocks": [
+        {
+          "name": "中创环保",
+          "code": "300056",
+          "match_reason": "直接提及[中创环保]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-24 16:33",
       "type": "archive",
@@ -261,7 +299,7 @@
       "现金管理"
     ]
   },
-  "mode": "report",
+  "mode": "scan",
   "week": 52,
   "stock_meta": {
     "600030": "2026-12-24 16:34",
@@ -278,7 +316,9 @@
     "603755": "2026-12-24 16:34",
     "605118": "2026-12-24 16:34",
     "002903": "2026-12-24 16:34",
-    "300100": "2026-12-24 16:34"
+    "300100": "2026-12-24 16:34",
+    "002104": "2026-12-24 20:05",
+    "300056": "2026-12-24 20:05"
   },
   "watchlist": [
     {
@@ -287,9 +327,9 @@
       "keywords": "直接提及[中信证券]（选股推荐）",
       "reason": "新闻提及 | 3次",
       "source": "event",
-      "selected_at": "2026-12-24 16:34",
+      "selected_at": "2026-12-24 20:05",
       "first_seen": "2026-12-24 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "康芝药业",
@@ -297,9 +337,9 @@
       "keywords": "直接提及[康芝药业]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-24 16:34",
+      "selected_at": "2026-12-24 20:05",
       "first_seen": "2026-12-24 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中信建投",
@@ -307,8 +347,28 @@
       "keywords": "直接提及[中信建投]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-24 16:34",
+      "selected_at": "2026-12-24 20:05",
       "first_seen": "2026-12-24 16:34",
+      "is_new": false
+    },
+    {
+      "name": "恒宝股份",
+      "code": "002104",
+      "keywords": "直接提及[恒宝股份]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-24 20:05",
+      "first_seen": "2026-12-24 20:05",
+      "is_new": true
+    },
+    {
+      "name": "中创环保",
+      "code": "300056",
+      "keywords": "直接提及[中创环保]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-24 20:05",
+      "first_seen": "2026-12-24 20:05",
       "is_new": true
     },
     {
@@ -317,9 +377,9 @@
       "keywords": "直接提及[民生银行]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-24 16:34",
+      "selected_at": "2026-12-24 20:05",
       "first_seen": "2026-12-24 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "信雅达",
@@ -327,9 +387,9 @@
       "keywords": "直接提及[信雅达]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-24 16:34",
+      "selected_at": "2026-12-24 20:05",
       "first_seen": "2026-12-24 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "证通电子",
@@ -337,9 +397,9 @@
       "keywords": "直接提及[证通电子]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-24 16:34",
+      "selected_at": "2026-12-24 20:05",
       "first_seen": "2026-12-24 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "东方海洋",
@@ -347,9 +407,9 @@
       "keywords": "直接提及[东方海洋]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-24 16:34",
+      "selected_at": "2026-12-24 20:05",
       "first_seen": "2026-12-24 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "国光电器",
@@ -357,9 +417,9 @@
       "keywords": "直接提及[国光电器]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-24 16:34",
+      "selected_at": "2026-12-24 20:05",
       "first_seen": "2026-12-24 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "九阳股份",
@@ -367,9 +427,9 @@
       "keywords": "直接提及[九阳股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-24 16:34",
+      "selected_at": "2026-12-24 20:05",
       "first_seen": "2026-12-24 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "光洋股份",
@@ -377,9 +437,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.56%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-24 16:34",
+      "selected_at": "2026-12-24 20:05",
       "first_seen": "2026-12-24 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "圣龙股份",
@@ -387,9 +447,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.64%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-24 16:34",
+      "selected_at": "2026-12-24 20:05",
       "first_seen": "2026-12-24 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "日辰股份",
@@ -397,9 +457,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.35%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-24 16:34",
+      "selected_at": "2026-12-24 20:05",
       "first_seen": "2026-12-24 16:34",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "力鼎光电",
@@ -407,29 +467,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.02%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-24 16:34",
+      "selected_at": "2026-12-24 20:05",
       "first_seen": "2026-12-24 16:34",
-      "is_new": true
-    },
-    {
-      "name": "宇环数控",
-      "code": "002903",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率9.63%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-24 16:34",
-      "first_seen": "2026-12-24 16:34",
-      "is_new": true
-    },
-    {
-      "name": "双林股份",
-      "code": "300100",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"11.03\">涨幅11.03%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.44%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-24 16:34",
-      "first_seen": "2026-12-24 16:34",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
