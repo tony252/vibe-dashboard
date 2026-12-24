@@ -6212,12 +6212,22 @@
       {
         "code": "301229",
         "name": "纽泰格",
-        "buy_price": 13.16,
+        "buy_price": 13.2,
         "buy_date": "2026-12-24",
         "shares": 700,
-        "cost": 9212.0,
+        "cost": 9240.0,
         "reason": "黄金区间3-6%",
-        "change_at_buy": 15.337
+        "change_at_buy": 15.688
+      },
+      {
+        "code": "688556",
+        "name": "高测股份",
+        "buy_price": 8.72,
+        "buy_date": "2026-12-24",
+        "shares": 1100,
+        "cost": 9592.0,
+        "reason": "黄金区间3-6%",
+        "change_at_buy": 11.509
       },
       {
         "code": "002005",
@@ -6270,6 +6280,16 @@
         "change_at_buy": 9.959
       },
       {
+        "code": "603135",
+        "name": "中重科技",
+        "buy_price": 10.38,
+        "buy_date": "2026-12-24",
+        "shares": 900,
+        "cost": 9342.0,
+        "reason": "黄金区间3-6%",
+        "change_at_buy": 9.958
+      },
+      {
         "code": "600376",
         "name": "首开股份",
         "buy_price": 3.22,
@@ -6280,36 +6300,16 @@
         "change_at_buy": 9.898
       },
       {
-        "code": "688556",
-        "name": "高测股份",
-        "buy_price": 8.5,
+        "code": "300258",
+        "name": "精锻科技",
+        "buy_price": 13.04,
         "buy_date": "2026-12-24",
-        "shares": 1100,
-        "cost": 9350.0,
+        "shares": 700,
+        "cost": 9128.0,
         "reason": "黄金区间3-6%",
-        "change_at_buy": 8.696
-      },
-      {
-        "code": "002021",
-        "name": "中捷资源",
-        "buy_price": 2.43,
-        "buy_date": "2026-12-24",
-        "shares": 4100,
-        "cost": 9963.0,
-        "reason": "黄金区间3-6%",
-        "change_at_buy": 7.522
-      },
-      {
-        "code": "301588",
-        "name": "美新科技",
-        "buy_price": 20.21,
-        "buy_date": "2026-12-24",
-        "shares": 400,
-        "cost": 8084.0,
-        "reason": "黄金区间3-6%",
-        "change_at_buy": 10.619
+        "change_at_buy": 9.213
       }
     ],
-    "total_cost": 94817.0
+    "total_cost": 95510.0
   }
 }
