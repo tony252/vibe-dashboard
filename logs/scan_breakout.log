@@ -1094,3 +1094,15 @@
 [2026-12-24 22:02:59] [INFO] 已写入 /home/runner/work/vibe-dashboard/vibe-dashboard/daily_picks.json [2026-12-24][高欣唯科科技形态]: 10 只
 [2026-12-24 22:02:59] [INFO] 完成！共找到 10 只
 [2026-12-24 22:02:59] [INFO] ===== 结束 =====
+[2026-12-24 22:55:38] [INFO] ===== 高欣唯科科技形态选股开始 =====
+[2026-12-24 22:55:38] [INFO] 进入云端扫描模式（无本地TDX，使用网络行情）
+[2026-12-24 22:55:53] [INFO] 候选池 301 只
+[2026-12-24 22:56:07] [INFO] 网络K线获取失败 300488: Expecting value: line 1 column 1 (char 0)
+[2026-12-24 22:58:34] [INFO] 云端已扫描 100/301...
+[2026-12-24 23:00:36] [INFO] 网络K线获取失败 601360: Expecting value: line 1 column 1 (char 0)
+[2026-12-24 23:01:01] [INFO] 云端已扫描 200/301...
+[2026-12-24 23:03:21] [INFO] 云端已扫描 300/301...
+[2026-12-24 23:03:23] [INFO] 结果已保存到: /home/runner/work/vibe-dashboard/vibe-dashboard/breakout_stocks.txt
+[2026-12-24 23:03:23] [INFO] 已写入 /home/runner/work/vibe-dashboard/vibe-dashboard/daily_picks.json [2026-12-24][高欣唯科科技形态]: 10 只
+[2026-12-24 23:03:23] [INFO] 完成！共找到 10 只
+[2026-12-24 23:03:23] [INFO] ===== 结束 =====
