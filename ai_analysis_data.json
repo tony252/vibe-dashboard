@@ -42,112 +42,13 @@
         "pct": 1.17
       }
     ],
-    "top_gainers": [
-      {
-        "name": "南模生物",
-        "code": "688265",
-        "price": 47.56,
-        "change_pct": 20.01,
-        "turnover": 6.34
-      },
-      {
-        "name": "翔楼新材",
-        "code": "301160",
-        "price": 36.42,
-        "change_pct": 20.0,
-        "turnover": 14.55
-      },
-      {
-        "name": "恒工精密",
-        "code": "301261",
-        "price": 88.2,
-        "change_pct": 20.0,
-        "turnover": 8.39
-      },
-      {
-        "name": "斯菱智驱",
-        "code": "301550",
-        "price": 138.92,
-        "change_pct": 20.0,
-        "turnover": 9.08
-      },
-      {
-        "name": "正强股份",
-        "code": "301119",
-        "price": 32.36,
-        "change_pct": 19.98,
-        "turnover": 9.85
-      },
-      {
-        "name": "恒锋工具",
-        "code": "300488",
-        "price": 48.21,
-        "change_pct": 19.16,
-        "turnover": 15.5
-      },
-      {
-        "name": "震裕科技",
-        "code": "300953",
-        "price": 120.25,
-        "change_pct": 17.88,
-        "turnover": 13.25
-      },
-      {
-        "name": "云天励飞",
-        "code": "688343",
-        "price": 56.49,
-        "change_pct": 17.79,
-        "turnover": 8.32
-      },
-      {
-        "name": "华曙高科",
-        "code": "688433",
-        "price": 65.82,
-        "change_pct": 17.68,
-        "turnover": 3.23
-      },
-      {
-        "name": "纽泰格",
-        "code": "301229",
-        "price": 13.3,
-        "change_pct": 16.56,
-        "turnover": 17.66
-      },
-      {
-        "name": "宇信科技",
-        "code": "300674",
-        "price": 22.7,
-        "change_pct": 15.52,
-        "turnover": 20.94
-      },
-      {
-        "name": "恒帅股份",
-        "code": "300969",
-        "price": 101.37,
-        "change_pct": 15.23,
-        "turnover": 8.26
-      },
-      {
-        "name": "福赛科技",
-        "code": "301529",
-        "price": 204.68,
-        "change_pct": 14.12,
-        "turnover": 9.07
-      }
-    ],
+    "top_gainers": [],
     "sectors": [
       {
         "name": "通用设备制造业",
         "code": "ZC34",
         "pct": 3.28,
         "amount_yi": 610.3,
-        "net_inflow_yi": 0
-      },
-      {
-        "name": "食品制造业",
-        "code": "ZC14",
-        "pct": 3.23,
-        "amount_yi": 10.1,
         "net_inflow_yi": 0
       },
       {
@@ -172,10 +73,10 @@
         "net_inflow_yi": 0
       },
       {
-        "name": "铁路船舶航天业",
-        "code": "ZC37",
-        "pct": 1.42,
-        "amount_yi": 9.3,
+        "name": "专用设备制造业",
+        "code": "ZC35",
+        "pct": 1.05,
+        "amount_yi": 858.1,
         "net_inflow_yi": 0
       },
       {
@@ -214,108 +115,23 @@
         "net_inflow_yi": 0
       },
       {
-        "name": "黑色金属冶炼业",
-        "code": "ZC31",
-        "pct": 0.37,
-        "amount_yi": 45.9,
+        "name": "纺织业",
+        "code": "ZC17",
+        "pct": 0.24,
+        "amount_yi": 33.0,
+        "net_inflow_yi": 0
+      },
+      {
+        "name": "其他制造业",
+        "code": "ZC41",
+        "pct": 0.06,
+        "amount_yi": 13.8,
         "net_inflow_yi": 0
       }
     ],
     "us_stocks": [],
     "us_indices": [],
-    "strong_stocks": [
-      {
-        "name": "南模生物",
-        "code": "688265",
-        "price": 47.56,
-        "change_pct": 20.01,
-        "turnover": 6.34
-      },
-      {
-        "name": "翔楼新材",
-        "code": "301160",
-        "price": 36.42,
-        "change_pct": 20.0,
-        "turnover": 14.55
-      },
-      {
-        "name": "恒工精密",
-        "code": "301261",
-        "price": 88.2,
-        "change_pct": 20.0,
-        "turnover": 8.39
-      },
-      {
-        "name": "斯菱智驱",
-        "code": "301550",
-        "price": 138.92,
-        "change_pct": 20.0,
-        "turnover": 9.08
-      },
-      {
-        "name": "正强股份",
-        "code": "301119",
-        "price": 32.36,
-        "change_pct": 19.98,
-        "turnover": 9.85
-      },
-      {
-        "name": "恒锋工具",
-        "code": "300488",
-        "price": 48.21,
-        "change_pct": 19.16,
-        "turnover": 15.5
-      },
-      {
-        "name": "震裕科技",
-        "code": "300953",
-        "price": 120.25,
-        "change_pct": 17.88,
-        "turnover": 13.25
-      },
-      {
-        "name": "云天励飞",
-        "code": "688343",
-        "price": 56.49,
-        "change_pct": 17.79,
-        "turnover": 8.32
-      },
-      {
-        "name": "华曙高科",
-        "code": "688433",
-        "price": 65.82,
-        "change_pct": 17.68,
-        "turnover": 3.23
-      },
-      {
-        "name": "纽泰格",
-        "code": "301229",
-        "price": 13.3,
-        "change_pct": 16.56,
-        "turnover": 17.66
-      },
-      {
-        "name": "宇信科技",
-        "code": "300674",
-        "price": 22.7,
-        "change_pct": 15.52,
-        "turnover": 20.94
-      },
-      {
-        "name": "恒帅股份",
-        "code": "300969",
-        "price": 101.37,
-        "change_pct": 15.23,
-        "turnover": 8.26
-      },
-      {
-        "name": "福赛科技",
-        "code": "301529",
-        "price": 204.68,
-        "change_pct": 14.12,
-        "turnover": 9.07
-      }
-    ],
+    "strong_stocks": [],
     "yimeng_stocks": [
       {
         "name": "百洋股份",
@@ -593,5 +409,5 @@
       }
     ]
   },
-  "timestamp": "2026-12-24T17:23:28"
+  "timestamp": "2026-12-24T23:57:43"
 }
