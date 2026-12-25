@@ -3,54 +3,84 @@
   "capital": 100000,
   "positions": [
     {
-      "code": "600579",
-      "name": "中化装备",
-      "buy_price": 6.96,
+      "code": "000980",
+      "name": "众泰汽车",
+      "buy_price": 1.28,
       "buy_date": "2026-12-25",
-      "shares": 1400,
-      "cost": 9744.0,
+      "shares": 7800,
+      "cost": 9984.0,
       "reason": "黄金区间3-6%",
-      "change_at_buy": 4.977
+      "change_at_buy": 5.785
     },
     {
-      "code": "300490",
-      "name": "华自科技",
-      "buy_price": 8.77,
+      "code": "300237",
+      "name": "美晨科技",
+      "buy_price": 2.66,
+      "buy_date": "2026-12-25",
+      "shares": 3700,
+      "cost": 9842.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 4.724
+    },
+    {
+      "code": "002693",
+      "name": "双成药业",
+      "buy_price": 8.55,
       "buy_date": "2026-12-25",
       "shares": 1100,
-      "cost": 9647.0,
+      "cost": 9405.0,
       "reason": "黄金区间3-6%",
-      "change_at_buy": 4.157
+      "change_at_buy": 4.523
     },
     {
-      "code": "002733",
-      "name": "雄韬股份",
-      "buy_price": 14.48,
+      "code": "000032",
+      "name": "深桑达Ａ",
+      "buy_price": 11.24,
       "buy_date": "2026-12-25",
-      "shares": 600,
-      "cost": 8688.0,
+      "shares": 800,
+      "cost": 8992.0,
       "reason": "黄金区间3-6%",
-      "change_at_buy": 4.098
+      "change_at_buy": 4.364
+    },
+    {
+      "code": "688077",
+      "name": "大地熊",
+      "buy_price": 25.59,
+      "buy_date": "2026-12-25",
+      "shares": 300,
+      "cost": 7677.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 5.831
     },
     {
       "code": "300456",
       "name": "赛微电子",
-      "buy_price": 27.92,
+      "buy_price": 27.88,
       "buy_date": "2026-12-25",
       "shares": 300,
-      "cost": 8376.0,
+      "cost": 8364.0,
       "reason": "黄金区间3-6%",
-      "change_at_buy": 5.838
+      "change_at_buy": 5.686
+    },
+    {
+      "code": "603383",
+      "name": "顶点软件",
+      "buy_price": 29.94,
+      "buy_date": "2026-12-25",
+      "shares": 300,
+      "cost": 8982.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 5.126
     },
     {
       "code": "300768",
       "name": "迪普科技",
-      "buy_price": 18.67,
+      "buy_price": 18.72,
       "buy_date": "2026-12-25",
       "shares": 500,
-      "cost": 9335.0,
+      "cost": 9360.0,
       "reason": "黄金区间3-6%",
-      "change_at_buy": 4.829
+      "change_at_buy": 5.109
     },
     {
       "code": "002912",
@@ -63,45 +93,15 @@
       "change_at_buy": 4.598
     },
     {
-      "code": "603383",
-      "name": "顶点软件",
-      "buy_price": 29.62,
-      "buy_date": "2026-12-25",
-      "shares": 300,
-      "cost": 8886.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 4.003
-    },
-    {
-      "code": "300369",
-      "name": "绿盟科技",
-      "buy_price": 15.67,
-      "buy_date": "2026-12-25",
-      "shares": 600,
-      "cost": 9402.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 3.844
-    },
-    {
-      "code": "000837",
-      "name": "秦川机床",
-      "buy_price": 13.15,
-      "buy_date": "2026-12-25",
-      "shares": 700,
-      "cost": 9205.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 5.792
-    },
-    {
-      "code": "601696",
-      "name": "中银证券",
-      "buy_price": 10.21,
+      "code": "002414",
+      "name": "高德红外",
+      "buy_price": 10.5,
       "buy_date": "2026-12-25",
       "shares": 900,
-      "cost": 9189.0,
+      "cost": 9450.0,
       "reason": "黄金区间3-6%",
-      "change_at_buy": 5.475
+      "change_at_buy": 5.954
     }
   ],
-  "total_cost": 91572.0
+  "total_cost": 91156.0
 }
