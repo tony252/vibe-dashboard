@@ -177,23 +177,23 @@
     {
       "code": "688815",
       "name": "N羲禾",
-      "price": 266.1,
-      "change_pct": 200.0,
-      "turnover": 68.8,
-      "change_5d": 120.0,
-      "volume": 50.36,
+      "price": 260.68,
+      "change_pct": 193.89,
+      "turnover": 71.5,
+      "change_5d": 116.3,
+      "volume": 52.163,
       "tag": "newhigh",
       "score": 5,
-      "reason": "涨幅榜前列(第1名),飙升200.0%"
+      "reason": "涨幅榜前列(第1名),飙升193.9%"
     },
     {
       "code": "300340",
       "name": "科恒股份",
       "price": 8.21,
       "change_pct": 20.03,
-      "turnover": 15.5,
+      "turnover": 15.6,
       "change_5d": 12.0,
-      "volume": 3.297,
+      "volume": 3.328,
       "tag": "newhigh",
       "score": 5,
       "reason": "涨幅榜前列(第2名),飙升20.0%"
@@ -201,15 +201,87 @@
     {
       "code": "300066",
       "name": "三川智慧",
-      "price": 4.71,
-      "change_pct": 16.01,
-      "turnover": 9.9,
-      "change_5d": 9.6,
-      "volume": 4.726,
+      "price": 4.66,
+      "change_pct": 14.78,
+      "turnover": 10.1,
+      "change_5d": 8.9,
+      "volume": 4.812,
       "tag": "newhigh",
       "score": 5,
-      "reason": "涨幅榜前列(第3名),飙升16.0%"
+      "reason": "涨幅榜前列(第3名),飙升14.8%"
+    },
+    {
+      "code": "002268",
+      "name": "电科网安",
+      "price": 28.39,
+      "change_pct": 4.57,
+      "turnover": 21.3,
+      "change_5d": 2.7,
+      "volume": 50.529,
+      "tag": "volume",
+      "score": 5,
+      "reason": "量价齐升,换手21.3%,成交50.5亿"
+    },
+    {
+      "code": "300386",
+      "name": "飞天诚信",
+      "price": 14.2,
+      "change_pct": 4.11,
+      "turnover": 19.6,
+      "change_5d": 2.5,
+      "volume": 7.067,
+      "tag": "volume",
+      "score": 5,
+      "reason": "量价齐升,换手19.6%,成交7.1亿"
+    },
+    {
+      "code": "920627",
+      "name": "力王股份",
+      "price": 18.81,
+      "change_pct": 3.46,
+      "turnover": 16.2,
+      "change_5d": 2.1,
+      "volume": 1.493,
+      "tag": "volume",
+      "score": 5,
+      "reason": "量价齐升,换手16.2%,成交1.5亿"
+    },
+    {
+      "code": "001326",
+      "name": "联域股份",
+      "price": 65.5,
+      "change_pct": 2.54,
+      "turnover": 31.0,
+      "change_5d": 1.5,
+      "volume": 6.003,
+      "tag": "resilient",
+      "score": 4,
+      "reason": "高换手31.0%,成交6.0亿"
+    },
+    {
+      "code": "002872",
+      "name": "天圣制药",
+      "price": 8.01,
+      "change_pct": 2.43,
+      "turnover": 34.8,
+      "change_5d": 1.5,
+      "volume": 5.953,
+      "tag": "resilient",
+      "score": 4,
+      "reason": "高换手34.8%,成交6.0亿"
+    },
+    {
+      "code": "002119",
+      "name": "康强电子",
+      "price": 22.58,
+      "change_pct": 2.31,
+      "turnover": 20.7,
+      "change_5d": 1.4,
+      "volume": 17.507,
+      "tag": "resilient",
+      "score": 4,
+      "reason": "高换手20.7%,成交17.5亿"
     }
   ],
-  "updated_at": "2026-12-25 14:34:08"
+  "updated_at": "2026-12-25 14:48:38"
 }
