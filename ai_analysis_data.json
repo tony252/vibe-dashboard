@@ -3,17 +3,17 @@
     "indices": [
       {
         "name": "上证指数",
-        "current": 3568.55,
+        "current": 3568.51,
         "pct": -0.42
       },
       {
         "name": "深证成指",
-        "current": 10358.83,
+        "current": 10358.98,
         "pct": -1.14
       },
       {
         "name": "创业板指",
-        "current": 2204.04,
+        "current": 2204.08,
         "pct": -1.52
       },
       {
@@ -23,22 +23,22 @@
       },
       {
         "name": "科创50",
-        "current": 1230.72,
-        "pct": -2.56
+        "current": 1230.92,
+        "pct": -2.54
       },
       {
         "name": "上证50",
-        "current": 2755.85,
+        "current": 2755.87,
         "pct": -0.12
       },
       {
         "name": "中证500",
-        "current": 6356.47,
+        "current": 6356.81,
         "pct": -0.86
       },
       {
         "name": "中证1000",
-        "current": 5972.1,
+        "current": 5972.19,
         "pct": -1.52
       }
     ],
@@ -214,10 +214,10 @@
         "net_inflow_yi": 0
       },
       {
-        "name": "石油炼焦加工业",
-        "code": "ZC25",
-        "pct": -0.99,
-        "amount_yi": 1.5,
+        "name": "医药制造业",
+        "code": "ZC27",
+        "pct": -0.93,
+        "amount_yi": 183.6,
         "net_inflow_yi": 0
       }
     ],
@@ -593,5 +593,5 @@
       }
     ]
   },
-  "timestamp": "2026-12-25T11:30:00"
+  "timestamp": "2026-12-25T12:00:51"
 }
