@@ -10,7 +10,7 @@
     "strongbuy": 0.25,
     "daily_picks": 0.2
    },
-   "cash": 46272.55334999997,
+   "cash": 46262.502524999974,
    "positions": [
     {
      "code": "920748",
@@ -116,16 +116,7 @@
      "name": "新宏泽",
      "qty": 1700,
      "avg": 9.1,
-     "last": 8.9,
-     "strategy": "strong",
-     "open_date": "2026-12-15"
-    },
-    {
-     "code": "600322",
-     "name": "津投城开",
-     "qty": 200,
-     "avg": 2.245,
-     "last": 2.16,
+     "last": 8.78,
      "strategy": "strong",
      "open_date": "2026-12-15"
     },
@@ -134,16 +125,7 @@
      "name": "拉芳家化",
      "qty": 100,
      "avg": 12.678,
-     "last": 12.67,
-     "strategy": "strong",
-     "open_date": "2026-12-18"
-    },
-    {
-     "code": "600708",
-     "name": "光明地产",
-     "qty": 100,
-     "avg": 2.065,
-     "last": 1.98,
+     "last": 12.44,
      "strategy": "strong",
      "open_date": "2026-12-18"
     },
@@ -152,25 +134,16 @@
      "name": "皖通科技",
      "qty": 200,
      "avg": 6.335,
-     "last": 6.39,
+     "last": 6.26,
      "strategy": "strong",
      "open_date": "2026-12-22"
-    },
-    {
-     "code": "600325",
-     "name": "华发股份",
-     "qty": 100,
-     "avg": 1.543,
-     "last": 1.53,
-     "strategy": "strong",
-     "open_date": "2026-12-23"
     },
     {
      "code": "603598",
      "name": "引力传媒",
      "qty": 800,
      "avg": 17.81,
-     "last": 17.77,
+     "last": 18.11,
      "strategy": "strong",
      "open_date": "2026-12-24"
     },
@@ -179,7 +152,7 @@
      "name": "时代万恒",
      "qty": 100,
      "avg": 6.996,
-     "last": 6.98,
+     "last": 7.07,
      "strategy": "strong",
      "open_date": "2026-12-24"
     },
@@ -188,12 +161,21 @@
      "name": "辽宁能源",
      "qty": 100,
      "avg": 2.616,
-     "last": 2.61,
+     "last": 2.63,
      "strategy": "strong",
      "open_date": "2026-12-24"
+    },
+    {
+     "code": "601588",
+     "name": "北辰实业",
+     "qty": 600,
+     "avg": 1.263,
+     "last": 1.26,
+     "strategy": "strong",
+     "open_date": "2026-12-25"
     }
    ],
-   "realized": 19464.83524999999
+   "realized": 19402.97387499999
   },
   {
    "id": "cloud-sat-B",
@@ -202,7 +184,7 @@
     "strong": 0.3,
     "strongbuy": 0.2
    },
-   "cash": 27702.461474999964,
+   "cash": 27848.48882499996,
    "positions": [
     {
      "code": "000735",
@@ -236,43 +218,16 @@
      "name": "新宏泽",
      "qty": 700,
      "avg": 9.1,
-     "last": 8.9,
+     "last": 8.78,
      "strategy": "strong",
      "open_date": "2026-12-15"
-    },
-    {
-     "code": "600758",
-     "name": "辽宁能源",
-     "qty": 600,
-     "avg": 2.857,
-     "last": 2.75,
-     "strategy": "strong",
-     "open_date": "2026-12-15"
-    },
-    {
-     "code": "600708",
-     "name": "光明地产",
-     "qty": 200,
-     "avg": 2.065,
-     "last": 1.98,
-     "strategy": "strong",
-     "open_date": "2026-12-18"
-    },
-    {
-     "code": "300078",
-     "name": "思创智联",
-     "qty": 100,
-     "avg": 2.746,
-     "last": 2.63,
-     "strategy": "strongbuy",
-     "open_date": "2026-12-18"
     },
     {
      "code": "000721",
      "name": "西安饮食",
      "qty": 100,
      "avg": 10.183,
-     "last": 10.5,
+     "last": 9.84,
      "strategy": "strongbuy",
      "open_date": "2026-12-23"
     },
@@ -281,7 +236,7 @@
      "name": "引力传媒",
      "qty": 300,
      "avg": 17.81,
-     "last": 17.77,
+     "last": 18.11,
      "strategy": "strong",
      "open_date": "2026-12-24"
     },
@@ -290,12 +245,30 @@
      "name": "时代万恒",
      "qty": 100,
      "avg": 6.996,
-     "last": 6.98,
+     "last": 7.07,
      "strategy": "strong",
      "open_date": "2026-12-24"
+    },
+    {
+     "code": "301081",
+     "name": "严牌股份",
+     "qty": 100,
+     "avg": 11.777,
+     "last": 11.75,
+     "strategy": "strong",
+     "open_date": "2026-12-25"
+    },
+    {
+     "code": "601588",
+     "name": "北辰实业",
+     "qty": 700,
+     "avg": 1.263,
+     "last": 1.26,
+     "strategy": "strong",
+     "open_date": "2026-12-25"
     }
    ],
-   "realized": 2745.1627750000052
+   "realized": 2551.405500000005
   }
  ],
  "history": [
@@ -518,108 +491,13 @@
   {
    "ts": "2026-12-24 23:02",
    "equity": 171494.01
+  },
+  {
+   "ts": "2026-12-25 23:02",
+   "equity": 171341.99
   }
  ],
  "trades": [
-  {
-   "date": "2026-10-26",
-   "ts": "2026-10-26 22:28",
-   "code": "002712",
-   "name": "思美传媒",
-   "side": "SELL",
-   "qty": 400,
-   "price": 4.99,
-   "reason": "止损 -8.8%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-26",
-   "ts": "2026-10-26 22:28",
-   "code": "002836",
-   "name": "新宏泽",
-   "side": "SELL",
-   "qty": 100,
-   "price": 10.549,
-   "reason": "止损 -11.0%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-26",
-   "ts": "2026-10-26 22:28",
-   "code": "603116",
-   "name": "红蜻蜓",
-   "side": "SELL",
-   "qty": 100,
-   "price": 6.108,
-   "reason": "止损 -4.9%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-26",
-   "ts": "2026-10-26 22:28",
-   "code": "920285",
-   "name": "N远大",
-   "side": "SELL",
-   "qty": 400,
-   "price": 47.565,
-   "reason": "止盈 +34.6%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-26",
-   "ts": "2026-10-26 22:28",
-   "code": "300781",
-   "name": "因赛集团",
-   "side": "BUY",
-   "qty": 500,
-   "price": 28.317,
-   "reason": "strong 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-26",
-   "ts": "2026-10-26 22:28",
-   "code": "300805",
-   "name": "电声股份",
-   "side": "BUY",
-   "qty": 300,
-   "price": 8.707,
-   "reason": "strong 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-26",
-   "ts": "2026-10-26 22:28",
-   "code": "688327",
-   "name": "云从科技",
-   "side": "BUY",
-   "qty": 100,
-   "price": 10.341,
-   "reason": "daily_picks 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-26",
-   "ts": "2026-10-26 22:28",
-   "code": "600010",
-   "name": "包钢股份",
-   "side": "BUY",
-   "qty": 100,
-   "price": 2.074,
-   "reason": "daily_picks 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-26",
-   "ts": "2026-10-26 22:28",
-   "code": "688648",
-   "name": "中邮科技",
-   "side": "BUY",
-   "qty": 400,
-   "price": 34.729,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-main-A"
-  },
   {
    "date": "2026-10-26",
    "ts": "2026-10-26 22:28",
@@ -3820,7 +3698,106 @@
    "price": 6.994,
    "reason": "strong 信号买入",
    "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "600322",
+   "name": "津投城开",
+   "side": "SELL",
+   "qty": 200,
+   "price": 2.116,
+   "reason": "止损 -5.6%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "600708",
+   "name": "光明地产",
+   "side": "SELL",
+   "qty": 100,
+   "price": 1.886,
+   "reason": "止损 -8.5%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "600325",
+   "name": "华发股份",
+   "side": "SELL",
+   "qty": 100,
+   "price": 1.367,
+   "reason": "止损 -11.2%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "601588",
+   "name": "北辰实业",
+   "side": "BUY",
+   "qty": 600,
+   "price": 1.263,
+   "reason": "strong 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "600758",
+   "name": "辽宁能源",
+   "side": "SELL",
+   "qty": 600,
+   "price": 2.625,
+   "reason": "止损 -7.9%",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "600708",
+   "name": "光明地产",
+   "side": "SELL",
+   "qty": 200,
+   "price": 1.886,
+   "reason": "止损 -8.5%",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "300078",
+   "name": "思创智联",
+   "side": "SELL",
+   "qty": 100,
+   "price": 2.575,
+   "reason": "止损 -6.0%",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "301081",
+   "name": "严牌股份",
+   "side": "BUY",
+   "qty": 100,
+   "price": 11.774,
+   "reason": "strong 信号买入",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "601588",
+   "name": "北辰实业",
+   "side": "BUY",
+   "qty": 700,
+   "price": 1.263,
+   "reason": "strong 信号买入",
+   "account": "cloud-sat-B"
   }
  ],
- "last_run_date": "2026-12-24"
+ "last_run_date": "2026-12-25"
 }

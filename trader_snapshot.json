@@ -2,21 +2,21 @@
  "mode": "cloud-daily",
  "live": true,
  "start_capital": 150000.0,
- "equity": 171494.01,
- "cash": 73975.01,
- "exposure": 97519.0,
- "ret_pct": 14.33,
+ "equity": 171341.99,
+ "cash": 74110.99,
+ "exposure": 97231.0,
+ "ret_pct": 14.23,
  "regime": "NEUTRAL",
- "regime_detail": "2026-12-23 净持仓均值 -0.05%（IF -0.0%，IH -0.1%，IC -0.0%，IM -0.1%）",
+ "regime_detail": "2026-12-24 净持仓均值 -0.05%（IF -0.0%，IH -0.1%，IC -0.0%，IM -0.1%）",
  "adaptive": {
   "regime": "NEUTRAL",
-  "regime_detail": "2026-12-23 净持仓均值 -0.05%（IF -0.0%，IH -0.1%，IC -0.0%，IM -0.1%）",
+  "regime_detail": "2026-12-24 净持仓均值 -0.05%（IF -0.0%，IH -0.1%，IC -0.0%，IM -0.1%）",
   "mood_trend": "FLAT",
   "mood_slope": 0.0001,
   "mood_vol": 0.0016,
   "year_end": true,
   "quarter_end": false,
-  "cffex_days": 135,
+  "cffex_days": 136,
   "params": {
    "exposure_cap": 0.612,
    "single_cap": 0.135,
@@ -94,21 +94,21 @@
    }
   ]
  },
- "updated": "2026-12-24 23:02",
- "run_date": "2026-12-24",
+ "updated": "2026-12-25 23:02",
+ "run_date": "2026-12-25",
  "source_freshness": {
   "strong_stocks": {
-   "updated": "2026-12-24 01:01",
+   "updated": "2026-12-25 01:06",
    "used": true,
    "stale_days": 0
   },
   "strongbuy_data": {
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "used": true,
    "stale_days": 0
   },
   "daily_picks": {
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "used": true,
    "stale_days": null
   }
@@ -117,10 +117,10 @@
   {
    "id": "cloud-main-A",
    "mandate": 100000.0,
-   "equity": 118984.55,
-   "cash": 46272.55,
-   "exposure": 72712.0,
-   "pnl": 18984.55,
+   "equity": 118977.5,
+   "cash": 46262.5,
+   "exposure": 72715.0,
+   "pnl": 18977.5,
    "pnl_pct": 18.98,
    "status": "盈利追加",
    "strategies": "strong,strongbuy,daily_picks"
@@ -128,11 +128,11 @@
   {
    "id": "cloud-sat-B",
    "mandate": 50000.0,
-   "equity": 52509.46,
-   "cash": 27702.46,
-   "exposure": 24807.0,
-   "pnl": 2509.46,
-   "pnl_pct": 5.02,
+   "equity": 52364.49,
+   "cash": 27848.49,
+   "exposure": 24516.0,
+   "pnl": 2364.49,
+   "pnl_pct": 4.73,
    "status": "盈利追加",
    "strategies": "strong,strongbuy"
   }
@@ -275,22 +275,10 @@
    "name": "新宏泽",
    "qty": 1700,
    "avg": 9.1,
-   "last": 8.9,
-   "value": 15130.0,
-   "pnl": -340.0,
-   "pnl_pct": -2.2,
-   "strategy": "strong",
-   "account": "cloud-main-A"
-  },
-  {
-   "code": "600322",
-   "name": "津投城开",
-   "qty": 200,
-   "avg": 2.245,
-   "last": 2.16,
-   "value": 432.0,
-   "pnl": -17.0,
-   "pnl_pct": -3.79,
+   "last": 8.78,
+   "value": 14926.0,
+   "pnl": -544.0,
+   "pnl_pct": -3.52,
    "strategy": "strong",
    "account": "cloud-main-A"
   },
@@ -299,22 +287,10 @@
    "name": "拉芳家化",
    "qty": 100,
    "avg": 12.678,
-   "last": 12.67,
-   "value": 1267.0,
-   "pnl": -0.8,
-   "pnl_pct": -0.06,
-   "strategy": "strong",
-   "account": "cloud-main-A"
-  },
-  {
-   "code": "600708",
-   "name": "光明地产",
-   "qty": 100,
-   "avg": 2.065,
-   "last": 1.98,
-   "value": 198.0,
-   "pnl": -8.5,
-   "pnl_pct": -4.12,
+   "last": 12.44,
+   "value": 1244.0,
+   "pnl": -23.8,
+   "pnl_pct": -1.88,
    "strategy": "strong",
    "account": "cloud-main-A"
   },
@@ -323,22 +299,10 @@
    "name": "皖通科技",
    "qty": 200,
    "avg": 6.335,
-   "last": 6.39,
-   "value": 1278.0,
-   "pnl": 11.0,
-   "pnl_pct": 0.87,
-   "strategy": "strong",
-   "account": "cloud-main-A"
-  },
-  {
-   "code": "600325",
-   "name": "华发股份",
-   "qty": 100,
-   "avg": 1.543,
-   "last": 1.53,
-   "value": 153.0,
-   "pnl": -1.3,
-   "pnl_pct": -0.84,
+   "last": 6.26,
+   "value": 1252.0,
+   "pnl": -15.0,
+   "pnl_pct": -1.18,
    "strategy": "strong",
    "account": "cloud-main-A"
   },
@@ -347,10 +311,10 @@
    "name": "引力传媒",
    "qty": 800,
    "avg": 17.81,
-   "last": 17.77,
-   "value": 14216.0,
-   "pnl": -32.0,
-   "pnl_pct": -0.22,
+   "last": 18.11,
+   "value": 14488.0,
+   "pnl": 240.0,
+   "pnl_pct": 1.68,
    "strategy": "strong",
    "account": "cloud-main-A"
   },
@@ -359,10 +323,10 @@
    "name": "时代万恒",
    "qty": 100,
    "avg": 6.996,
-   "last": 6.98,
-   "value": 698.0,
-   "pnl": -1.6,
-   "pnl_pct": -0.23,
+   "last": 7.07,
+   "value": 707.0,
+   "pnl": 7.4,
+   "pnl_pct": 1.06,
    "strategy": "strong",
    "account": "cloud-main-A"
   },
@@ -371,10 +335,22 @@
    "name": "辽宁能源",
    "qty": 100,
    "avg": 2.616,
-   "last": 2.61,
-   "value": 261.0,
-   "pnl": -0.6,
-   "pnl_pct": -0.23,
+   "last": 2.63,
+   "value": 263.0,
+   "pnl": 1.4,
+   "pnl_pct": 0.54,
+   "strategy": "strong",
+   "account": "cloud-main-A"
+  },
+  {
+   "code": "601588",
+   "name": "北辰实业",
+   "qty": 600,
+   "avg": 1.263,
+   "last": 1.26,
+   "value": 756.0,
+   "pnl": -1.8,
+   "pnl_pct": -0.24,
    "strategy": "strong",
    "account": "cloud-main-A"
   },
@@ -419,47 +395,11 @@
    "name": "新宏泽",
    "qty": 700,
    "avg": 9.1,
-   "last": 8.9,
-   "value": 6230.0,
-   "pnl": -140.0,
-   "pnl_pct": -2.2,
+   "last": 8.78,
+   "value": 6146.0,
+   "pnl": -224.0,
+   "pnl_pct": -3.52,
    "strategy": "strong",
-   "account": "cloud-sat-B"
-  },
-  {
-   "code": "600758",
-   "name": "辽宁能源",
-   "qty": 600,
-   "avg": 2.857,
-   "last": 2.75,
-   "value": 1650.0,
-   "pnl": -64.2,
-   "pnl_pct": -3.75,
-   "strategy": "strong",
-   "account": "cloud-sat-B"
-  },
-  {
-   "code": "600708",
-   "name": "光明地产",
-   "qty": 200,
-   "avg": 2.065,
-   "last": 1.98,
-   "value": 396.0,
-   "pnl": -17.0,
-   "pnl_pct": -4.12,
-   "strategy": "strong",
-   "account": "cloud-sat-B"
-  },
-  {
-   "code": "300078",
-   "name": "思创智联",
-   "qty": 100,
-   "avg": 2.746,
-   "last": 2.63,
-   "value": 263.0,
-   "pnl": -11.6,
-   "pnl_pct": -4.22,
-   "strategy": "strongbuy",
    "account": "cloud-sat-B"
   },
   {
@@ -467,10 +407,10 @@
    "name": "西安饮食",
    "qty": 100,
    "avg": 10.183,
-   "last": 10.5,
-   "value": 1050.0,
-   "pnl": 31.7,
-   "pnl_pct": 3.11,
+   "last": 9.84,
+   "value": 984.0,
+   "pnl": -34.3,
+   "pnl_pct": -3.37,
    "strategy": "strongbuy",
    "account": "cloud-sat-B"
   },
@@ -479,10 +419,10 @@
    "name": "引力传媒",
    "qty": 300,
    "avg": 17.81,
-   "last": 17.77,
-   "value": 5331.0,
-   "pnl": -12.0,
-   "pnl_pct": -0.22,
+   "last": 18.11,
+   "value": 5433.0,
+   "pnl": 90.0,
+   "pnl_pct": 1.68,
    "strategy": "strong",
    "account": "cloud-sat-B"
   },
@@ -491,114 +431,39 @@
    "name": "时代万恒",
    "qty": 100,
    "avg": 6.996,
-   "last": 6.98,
-   "value": 698.0,
-   "pnl": -1.6,
+   "last": 7.07,
+   "value": 707.0,
+   "pnl": 7.4,
+   "pnl_pct": 1.06,
+   "strategy": "strong",
+   "account": "cloud-sat-B"
+  },
+  {
+   "code": "301081",
+   "name": "严牌股份",
+   "qty": 100,
+   "avg": 11.777,
+   "last": 11.75,
+   "value": 1175.0,
+   "pnl": -2.7,
    "pnl_pct": -0.23,
+   "strategy": "strong",
+   "account": "cloud-sat-B"
+  },
+  {
+   "code": "601588",
+   "name": "北辰实业",
+   "qty": 700,
+   "avg": 1.263,
+   "last": 1.26,
+   "value": 882.0,
+   "pnl": -2.1,
+   "pnl_pct": -0.24,
    "strategy": "strong",
    "account": "cloud-sat-B"
   }
  ],
  "trades": [
-  {
-   "date": "2026-11-13",
-   "ts": "2026-11-13 00:07",
-   "code": "002278",
-   "name": "神开股份",
-   "side": "SELL",
-   "qty": 100,
-   "price": 7.964,
-   "reason": "止盈 +11.0%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-11-13",
-   "ts": "2026-11-13 00:07",
-   "code": "000892",
-   "name": "欢瑞世纪",
-   "side": "SELL",
-   "qty": 100,
-   "price": 5.419,
-   "reason": "止盈 +7.9%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-11-13",
-   "ts": "2026-11-13 00:07",
-   "code": "688159",
-   "name": "有方科技",
-   "side": "BUY",
-   "qty": 500,
-   "price": 29.058,
-   "reason": "strong 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-11-13",
-   "ts": "2026-11-13 00:07",
-   "code": "688216",
-   "name": "气派科技",
-   "side": "BUY",
-   "qty": 100,
-   "price": 28.667,
-   "reason": "strong 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-11-13",
-   "ts": "2026-11-13 00:07",
-   "code": "603110",
-   "name": "东方材料",
-   "side": "SELL",
-   "qty": 300,
-   "price": 24.431,
-   "reason": "止盈 +10.3%",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-11-13",
-   "ts": "2026-11-13 00:07",
-   "code": "688159",
-   "name": "有方科技",
-   "side": "BUY",
-   "qty": 200,
-   "price": 29.058,
-   "reason": "strong 信号买入",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-11-13",
-   "ts": "2026-11-13 00:07",
-   "code": "300270",
-   "name": "中威电子",
-   "side": "BUY",
-   "qty": 100,
-   "price": 8.868,
-   "reason": "strong 信号买入",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-11-13",
-   "ts": "2026-11-13 23:35",
-   "code": "300071",
-   "name": "福石控股",
-   "side": "SELL",
-   "qty": 300,
-   "price": 4.87,
-   "reason": "止盈 +11.4%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-11-13",
-   "ts": "2026-11-13 23:35",
-   "code": "300071",
-   "name": "福石控股",
-   "side": "SELL",
-   "qty": 600,
-   "price": 4.87,
-   "reason": "止盈 +11.4%",
-   "account": "cloud-sat-B"
-  },
   {
    "date": "2026-11-17",
    "ts": "2026-11-17 01:17",
@@ -2699,6 +2564,105 @@
    "price": 6.994,
    "reason": "strong 信号买入",
    "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "600322",
+   "name": "津投城开",
+   "side": "SELL",
+   "qty": 200,
+   "price": 2.116,
+   "reason": "止损 -5.6%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "600708",
+   "name": "光明地产",
+   "side": "SELL",
+   "qty": 100,
+   "price": 1.886,
+   "reason": "止损 -8.5%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "600325",
+   "name": "华发股份",
+   "side": "SELL",
+   "qty": 100,
+   "price": 1.367,
+   "reason": "止损 -11.2%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "601588",
+   "name": "北辰实业",
+   "side": "BUY",
+   "qty": 600,
+   "price": 1.263,
+   "reason": "strong 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "600758",
+   "name": "辽宁能源",
+   "side": "SELL",
+   "qty": 600,
+   "price": 2.625,
+   "reason": "止损 -7.9%",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "600708",
+   "name": "光明地产",
+   "side": "SELL",
+   "qty": 200,
+   "price": 1.886,
+   "reason": "止损 -8.5%",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "300078",
+   "name": "思创智联",
+   "side": "SELL",
+   "qty": 100,
+   "price": 2.575,
+   "reason": "止损 -6.0%",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "301081",
+   "name": "严牌股份",
+   "side": "BUY",
+   "qty": 100,
+   "price": 11.774,
+   "reason": "strong 信号买入",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-25",
+   "ts": "2026-12-25 23:02",
+   "code": "601588",
+   "name": "北辰实业",
+   "side": "BUY",
+   "qty": 700,
+   "price": 1.263,
+   "reason": "strong 信号买入",
+   "account": "cloud-sat-B"
   }
  ],
  "history": [
@@ -2921,18 +2885,22 @@
   {
    "ts": "2026-12-24 23:02",
    "equity": 171494.01
+  },
+  {
+   "ts": "2026-12-25 23:02",
+   "equity": 171341.99
   }
  ],
  "allocations": {
   "strong": {
    "alloc_total": 50000.0,
    "assigned": 50000.0,
-   "deployed": 48525.0
+   "deployed": 48566.0
   },
   "strongbuy": {
    "alloc_total": 35000.0,
    "assigned": 35000.0,
-   "deployed": 29009.0
+   "deployed": 28680.0
   },
   "daily_picks": {
    "alloc_total": 20000.0,
