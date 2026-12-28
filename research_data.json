@@ -1,82 +1,24 @@
 {
-  "date": "2026-12-25",
-  "updated_at": "2026-12-28 12:02:53",
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28 16:32:57",
   "stats": {
-    "processed": 50,
+    "processed": 5,
     "alerts": 0,
-    "filtered": 15
+    "filtered": 5
   },
   "events": [
     {
-      "time": "2026-12-27 19:16",
+      "time": "2026-12-28 16:06",
       "type": "archive",
-      "title": "网络安全逆市爆发，启明星辰登顶A股吸金榜首！信创ETF华宝（562030）跟踪指数最高上探2.5%！",
-      "content": "周五（12月25日）市场盘整，A股主要指数悉数收绿，网络安全概念持续活跃，天融信再度一字涨停，格尔软件尾盘涨停，启明星辰同步涨停，博睿数据、亚信集团、安恒信息...",
+      "title": "一篇风险提示反复用？中信建投交运分析师韩军遭网友质疑",
+      "content": "12月28日，有博主在社交平台发文，对中信建投分析师韩军团队铁路行业研报中的风险提示内容提出质疑。 据该博主发布的内容，韩军团队不同时间发布的研报...",
       "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/money/fund/etf/2026-12-27/doc-inkfqpxc5730802.shtml",
+      "source_url": "https://finance.sina.com.cn/stock/observe/2026-12-28/doc-inkfsnqf5218408.shtml",
       "stocks": [
         {
-          "name": "格尔软件",
-          "code": "603232",
-          "match_reason": "直接提及[格尔软件]（选股推荐）"
-        },
-        {
-          "name": "亚信集团",
-          "code": "688225",
-          "match_reason": "直接提及[亚信集团]（选股推荐）"
-        },
-        {
-          "name": "启明星辰",
-          "code": "002439",
-          "match_reason": "直接提及[启明星辰]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-25 19:34",
-      "type": "archive",
-      "title": "网络安全+国产替代双重共振，信创ETF华宝（562030）跟踪指数最高上探2.5%！启明星辰登顶A股吸金榜首！",
-      "content": "周五（12月25日）市场盘整，A股主要指数悉数收绿，网络安全概念持续活跃，天融信再度一字涨停，格尔软件尾盘涨停，启明星辰同步涨停，博睿数据、亚信集团、安恒信息...",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/money/fund/etf/2026-12-25/doc-inkfiztc6465723.shtml",
-      "stocks": [
-        {
-          "name": "格尔软件",
-          "code": "603232",
-          "match_reason": "直接提及[格尔软件]（选股推荐）"
-        },
-        {
-          "name": "亚信集团",
-          "code": "688225",
-          "match_reason": "直接提及[亚信集团]（选股推荐）"
-        },
-        {
-          "name": "启明星辰",
-          "code": "002439",
-          "match_reason": "直接提及[启明星辰]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-25 19:24",
-      "type": "archive",
-      "title": "一品红累计回购472.3万股股份，占公司总股本的1.04%",
-      "content": "北京商报讯（记者董亮实习记者胡庆姝）12月25日晚间，一品红（300723）披露公告称，截至当日，公司通过回购专用证券账户以集中竞价交易方式累计回购公司股份数量为472...",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-25/doc-inkfiztc6471114.shtml",
-      "stocks": [
-        {
-          "name": "一品红",
-          "code": "300723",
-          "match_reason": "直接提及[一品红]（选股推荐）"
+          "name": "中信建投",
+          "code": "601066",
+          "match_reason": "直接提及[中信建投]（选股推荐）"
         }
       ],
       "verification": {
@@ -93,11 +35,6 @@
       "source_url": "https://www.cls.cn/detail/2573053",
       "stocks": [
         {
-          "name": "广东鸿图",
-          "code": "002101",
-          "match_reason": "直接提及[广东鸿图]（选股推荐）"
-        },
-        {
           "name": "英洛华",
           "code": "000795",
           "match_reason": "直接提及[英洛华]（选股推荐）"
@@ -106,44 +43,11 @@
           "name": "英方软件",
           "code": "688435",
           "match_reason": "直接提及[英方软件]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-25 19:05",
-      "type": "archive",
-      "title": "吃喝板块午后拉升，食品饮料ETF华宝（515710）标的指数逆市收红！战略看多条件具备？",
-      "content": "吃喝板块今日（12月25日）逆市走高。截至收盘，梅花生物、泸州老窖双双涨超2%，今世缘、山西汾酒、伊利股份涨超1%，贵州茅台、东鹏饮料、涪陵榨菜等亦小幅飘红。",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/money/fund/etf/2026-12-25/doc-inkfiztf7046371.shtml",
-      "stocks": [
+        },
         {
-          "name": "泸州老窖",
-          "code": "000568",
-          "match_reason": "直接提及[泸州老窖]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-25 18:01",
-      "type": "archive",
-      "title": "东方海洋大涨300%之后，谁还在涨？这些正在创历史新高！",
-      "content": "来源：证券市场周刊杂志市场号 文 |水岸 12月25日的市场，又是一个“熬人”的行情，但A股还有机会。当天，中信银行、青岛港、招商港口等齐创历史新高。",
-      "source": "新浪财经",
-      "source_url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfivky7114161.shtml",
-      "stocks": [
-        {
-          "name": "东方海洋",
-          "code": "002086",
-          "match_reason": "直接提及[东方海洋]（选股推荐）"
+          "name": "广东鸿图",
+          "code": "002101",
+          "match_reason": "直接提及[广东鸿图]（选股推荐）"
         }
       ],
       "verification": {
@@ -212,135 +116,6 @@
         "memory": false,
         "source": true
       }
-    },
-    {
-      "time": "2026-12-25 08:17",
-      "type": "archive",
-      "title": "券商晨会精华：脑机接口投资地图2.0-技术拐点与临床突破共振，产业链加速成型",
-      "content": "中信建投认为，脑机接口投资地图2.0-技术拐点与临床突破共振，产业链加速成型；中信证券认为，金价底部渐明，重视黄金板块配置；中金公司认为，农林牧渔乘周期，创新局。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2572333",
-      "stocks": [
-        {
-          "name": "中信建投",
-          "code": "601066",
-          "match_reason": "直接提及[中信建投]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-25 08:11",
-      "type": "archive",
-      "title": "12月25日投资避雷针：人气股东信和平、恒宝股份提示风险 尚无量子密码领域收入",
-      "content": "①金科股份之后，荣盛发展、*ST发展两只房企股锁定退市；\n②12天6板东信和平表示，截至目前尚未产生后量子密码领域相关收入；\n③配合美国封锁措施，以色列据称正筹划对伊军事行动。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2572344",
-      "stocks": [
-        {
-          "name": "东信和平",
-          "code": "002017",
-          "match_reason": "直接提及[东信和平]（选股推荐）"
-        },
-        {
-          "name": "恒宝股份",
-          "code": "002104",
-          "match_reason": "直接提及[恒宝股份]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-24 17:39",
-      "type": "archive",
-      "title": "【数据看盘】多路资金激烈博弈东方海洋，西大街席位1.06亿元买入模塑科技",
-      "content": "①“羊字辈”炒作火热，东方海洋走出2连板再创阶段新高，获一家机构买入1.74亿，同时遭一家机构卖出2766万，深股通卖出1.54亿。\n②人形机器人概念今日爆发，模塑科技涨停，获开源证券西安西大街营业部买入1.06亿。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2571939",
-      "stocks": [
-        {
-          "name": "东方海洋",
-          "code": "002086",
-          "match_reason": "直接提及[东方海洋]（选股推荐）"
-        },
-        {
-          "name": "模塑科技",
-          "code": "000700",
-          "match_reason": "直接提及[模塑科技]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-24 17:31",
-      "type": "archive",
-      "title": "【焦点复盘】科创50涨超1%终结日线五连阴，两市成交创1年半地量，网络安全概念卷土重来",
-      "content": "①连板晋级率两成，此前最高标粤宏远A止步5连板，连板高度降至3连板。玄学投机方向分化，东方海洋晋级2连板，但九阳股份遭遇跌停； ②当前多空双方仍围绕沪指5周均线展开争夺，若最终失守该点位，指数中期向下探底仍难避免。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2571913",
-      "stocks": [
-        {
-          "name": "东方海洋",
-          "code": "002086",
-          "match_reason": "直接提及[东方海洋]（选股推荐）"
-        },
-        {
-          "name": "九阳股份",
-          "code": "002242",
-          "match_reason": "直接提及[九阳股份]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-24 16:03",
-      "type": "archive",
-      "title": "中信建投产融策略会传递哪些信号？2027年宏观三大转折，AI行情或告别“算力独舞”",
-      "content": "①12月23日，“长风万里·科技鹏城”产融策略会暨中信建投未来产业研究深圳行于深圳举办；\n②黄文涛研判2027年全球宏观三大转折，AI行情有望从“算力独舞”走向应用扩散；\n③中信建投深化“四投联动”，推动科技金融服务从“通道式”向“陪伴式”转变。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2571812",
-      "stocks": [
-        {
-          "name": "中信建投",
-          "code": "601066",
-          "match_reason": "直接提及[中信建投]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
-    },
-    {
-      "time": "2026-12-24 07:00",
-      "type": "archive",
-      "title": "券商晨会精华：Skydive拓展AI互动方式，Oracle算力提速",
-      "content": "中信建投认为，Skydive拓展AI互动方式，Oracle算力提速；中信证券认为，创新药首发价格机制正式落地，源头创新有望获得更高定价；华泰证券认为，进入成本与提价的新一轮博弈期。",
-      "source": "财联社",
-      "source_url": "https://www.cls.cn/detail/2571114",
-      "stocks": [
-        {
-          "name": "中信建投",
-          "code": "601066",
-          "match_reason": "直接提及[中信建投]（选股推荐）"
-        }
-      ],
-      "verification": {
-        "memory": false,
-        "source": true
-      }
     }
   ],
   "keywords": {
@@ -377,113 +152,45 @@
       "现金管理"
     ]
   },
-  "mode": "scan",
+  "mode": "report",
   "week": 53,
   "stock_meta": {
-    "601066": "2026-12-25 16:33",
-    "002086": "2026-12-25 16:33",
-    "002017": "2026-12-25 16:33",
-    "002104": "2026-12-25 16:33",
-    "000700": "2026-12-25 16:33",
-    "002242": "2026-12-25 16:33",
-    "600392": "2026-12-25 16:33",
-    "603138": "2026-12-25 16:33",
-    "000837": "2026-12-25 16:33",
-    "002708": "2026-12-25 16:33",
-    "603178": "2026-12-25 16:33",
-    "603755": "2026-12-25 16:33",
-    "605118": "2026-12-25 16:33",
-    "002903": "2026-12-25 16:33",
-    "688225": "2026-12-25 16:33",
-    "603232": "2026-12-25 20:05",
-    "002439": "2026-12-25 20:05",
-    "300723": "2026-12-25 20:05",
-    "000568": "2026-12-25 20:05",
-    "002101": "2026-12-25 20:05",
-    "000795": "2026-12-26 12:05",
-    "688435": "2026-12-26 12:05",
-    "600801": "2026-12-26 12:05"
+    "002101": "2026-12-28 16:32",
+    "601066": "2026-12-28 16:32",
+    "000795": "2026-12-28 16:32",
+    "688435": "2026-12-28 16:32",
+    "002242": "2026-12-28 16:32",
+    "600801": "2026-12-28 16:32",
+    "002439": "2026-12-28 16:32",
+    "002882": "2026-12-28 16:32",
+    "600392": "2026-12-28 16:32",
+    "603138": "2026-12-28 16:32",
+    "002645": "2026-12-28 16:32",
+    "300341": "2026-12-28 16:32",
+    "600058": "2026-12-28 16:32",
+    "600152": "2026-12-28 16:32",
+    "600084": "2026-12-28 16:32"
   },
   "watchlist": [
-    {
-      "name": "启明星辰",
-      "code": "002439",
-      "keywords": "直接提及[启明星辰]（选股推荐）",
-      "reason": "新闻提及 | 3次",
-      "source": "event",
-      "selected_at": "2026-12-28 12:05",
-      "first_seen": "2026-12-25 20:05",
-      "is_new": false
-    },
-    {
-      "name": "东方海洋",
-      "code": "002086",
-      "keywords": "直接提及[东方海洋]（选股推荐）",
-      "reason": "新闻提及 | 3次",
-      "source": "event",
-      "selected_at": "2026-12-28 12:05",
-      "first_seen": "2026-12-25 16:33",
-      "is_new": false
-    },
-    {
-      "name": "中信建投",
-      "code": "601066",
-      "keywords": "直接提及[中信建投]（选股推荐）",
-      "reason": "新闻提及 | 3次",
-      "source": "event",
-      "selected_at": "2026-12-28 12:05",
-      "first_seen": "2026-12-25 16:33",
-      "is_new": false
-    },
-    {
-      "name": "格尔软件",
-      "code": "603232",
-      "keywords": "直接提及[格尔软件]（选股推荐）",
-      "reason": "新闻提及 | 2次",
-      "source": "event",
-      "selected_at": "2026-12-28 12:05",
-      "first_seen": "2026-12-25 20:05",
-      "is_new": false
-    },
-    {
-      "name": "亚信集团",
-      "code": "688225",
-      "keywords": "直接提及[亚信集团]（选股推荐）",
-      "reason": "新闻提及 | 2次",
-      "source": "event",
-      "selected_at": "2026-12-28 12:05",
-      "first_seen": "2026-12-25 16:33",
-      "is_new": false
-    },
     {
       "name": "广东鸿图",
       "code": "002101",
       "keywords": "直接提及[广东鸿图]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-28 12:05",
-      "first_seen": "2026-12-25 20:05",
-      "is_new": false
+      "selected_at": "2026-12-28 16:32",
+      "first_seen": "2026-12-28 16:32",
+      "is_new": true
     },
     {
-      "name": "九阳股份",
-      "code": "002242",
-      "keywords": "直接提及[九阳股份]（选股推荐）",
-      "reason": "新闻提及 | 2次",
-      "source": "event",
-      "selected_at": "2026-12-28 12:05",
-      "first_seen": "2026-12-25 16:33",
-      "is_new": false
-    },
-    {
-      "name": "一品红",
-      "code": "300723",
-      "keywords": "直接提及[一品红]（选股推荐）",
+      "name": "中信建投",
+      "code": "601066",
+      "keywords": "直接提及[中信建投]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-28 12:05",
-      "first_seen": "2026-12-25 20:05",
-      "is_new": false
+      "selected_at": "2026-12-28 16:32",
+      "first_seen": "2026-12-28 16:32",
+      "is_new": true
     },
     {
       "name": "英洛华",
@@ -491,9 +198,9 @@
       "keywords": "直接提及[英洛华]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-28 12:05",
-      "first_seen": "2026-12-26 12:05",
-      "is_new": false
+      "selected_at": "2026-12-28 16:32",
+      "first_seen": "2026-12-28 16:32",
+      "is_new": true
     },
     {
       "name": "英方软件",
@@ -501,19 +208,19 @@
       "keywords": "直接提及[英方软件]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-28 12:05",
-      "first_seen": "2026-12-26 12:05",
-      "is_new": false
+      "selected_at": "2026-12-28 16:32",
+      "first_seen": "2026-12-28 16:32",
+      "is_new": true
     },
     {
-      "name": "泸州老窖",
-      "code": "000568",
-      "keywords": "直接提及[泸州老窖]（选股推荐）",
+      "name": "九阳股份",
+      "code": "002242",
+      "keywords": "直接提及[九阳股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-28 12:05",
-      "first_seen": "2026-12-25 20:05",
-      "is_new": false
+      "selected_at": "2026-12-28 16:32",
+      "first_seen": "2026-12-28 16:32",
+      "is_new": true
     },
     {
       "name": "华新建材",
@@ -521,39 +228,99 @@
       "keywords": "直接提及[华新建材]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-28 12:05",
-      "first_seen": "2026-12-26 12:05",
-      "is_new": false
+      "selected_at": "2026-12-28 16:32",
+      "first_seen": "2026-12-28 16:32",
+      "is_new": true
     },
     {
-      "name": "东信和平",
-      "code": "002017",
-      "keywords": "直接提及[东信和平]（选股推荐）",
+      "name": "启明星辰",
+      "code": "002439",
+      "keywords": "直接提及[启明星辰]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-28 12:05",
-      "first_seen": "2026-12-25 16:33",
-      "is_new": false
+      "selected_at": "2026-12-28 16:32",
+      "first_seen": "2026-12-28 16:32",
+      "is_new": true
     },
     {
-      "name": "恒宝股份",
-      "code": "002104",
-      "keywords": "直接提及[恒宝股份]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-28 12:05",
-      "first_seen": "2026-12-25 16:33",
-      "is_new": false
+      "name": "金龙羽",
+      "code": "002882",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.76%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-28 16:32",
+      "first_seen": "2026-12-28 16:32",
+      "is_new": true
     },
     {
-      "name": "模塑科技",
-      "code": "000700",
-      "keywords": "直接提及[模塑科技]（选股推荐）",
-      "reason": "新闻提及 | 1次",
-      "source": "event",
-      "selected_at": "2026-12-28 12:05",
-      "first_seen": "2026-12-25 16:33",
-      "is_new": false
+      "name": "盛和资源",
+      "code": "600392",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.48%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-28 16:32",
+      "first_seen": "2026-12-28 16:32",
+      "is_new": true
+    },
+    {
+      "name": "海量数据",
+      "code": "603138",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.30%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-28 16:32",
+      "first_seen": "2026-12-28 16:32",
+      "is_new": true
+    },
+    {
+      "name": "华宏科技",
+      "code": "002645",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率9.32%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-28 16:32",
+      "first_seen": "2026-12-28 16:32",
+      "is_new": true
+    },
+    {
+      "name": "麦克奥迪",
+      "code": "300341",
+      "keywords": "涨停",
+      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"12.39\">涨幅12.39%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率5.95%</span>",
+      "source": "杰克",
+      "selected_at": "2026-12-28 16:32",
+      "first_seen": "2026-12-28 16:32",
+      "is_new": true
+    },
+    {
+      "name": "五矿发展",
+      "code": "600058",
+      "keywords": "放量",
+      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"6.1\">量比6.1</span> | <span class=\"turnover-val\">换手率0.00%</span>",
+      "source": "菠菜",
+      "selected_at": "2026-12-28 16:32",
+      "first_seen": "2026-12-28 16:32",
+      "is_new": true
+    },
+    {
+      "name": "维科技术",
+      "code": "600152",
+      "keywords": "菠菜",
+      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"2.5\">量比2.5</span> | <span class=\"turnover-val\">换手率0.00%</span>",
+      "source": "菠菜",
+      "selected_at": "2026-12-28 16:32",
+      "first_seen": "2026-12-28 16:32",
+      "is_new": true
+    },
+    {
+      "name": "*ST尼雅",
+      "code": "600084",
+      "keywords": "菠菜",
+      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"2.6\">量比2.6</span> | <span class=\"turnover-val\">换手率0.00%</span>",
+      "source": "菠菜",
+      "selected_at": "2026-12-28 16:32",
+      "first_seen": "2026-12-28 16:32",
+      "is_new": true
     }
   ]
 }
