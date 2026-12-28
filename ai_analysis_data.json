@@ -193,6 +193,13 @@
         "net_inflow_yi": 0
       },
       {
+        "name": "化学原料制品业",
+        "code": "ZC26",
+        "pct": 0.03,
+        "amount_yi": 481.8,
+        "net_inflow_yi": 0
+      },
+      {
         "name": "纺织业",
         "code": "ZC17",
         "pct": -0.0,
@@ -218,13 +225,6 @@
         "code": "ZC31",
         "pct": -0.09,
         "amount_yi": 39.8,
-        "net_inflow_yi": 0
-      },
-      {
-        "name": "有色金属冶炼业",
-        "code": "ZC32",
-        "pct": -0.27,
-        "amount_yi": 311.1,
         "net_inflow_yi": 0
       }
     ],
@@ -593,5 +593,5 @@
       }
     ]
   },
-  "timestamp": "2026-12-28T15:07:00"
+  "timestamp": "2026-12-28T15:22:54"
 }
