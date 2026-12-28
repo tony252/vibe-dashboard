@@ -3,43 +3,43 @@
     "indices": [
       {
         "name": "上证指数",
-        "current": 3549.92,
-        "pct": -0.22
+        "current": 3550.11,
+        "pct": -0.21
       },
       {
         "name": "深证成指",
-        "current": 10249.19,
-        "pct": -0.59
+        "current": 10245.08,
+        "pct": -0.63
       },
       {
         "name": "创业板指",
-        "current": 2175.35,
-        "pct": -0.64
+        "current": 2176.69,
+        "pct": -0.58
       },
       {
         "name": "沪深300",
-        "current": 3896.85,
-        "pct": -0.15
+        "current": 3888.41,
+        "pct": -0.37
       },
       {
         "name": "科创50",
-        "current": 1215.17,
-        "pct": -1.58
+        "current": 1210.64,
+        "pct": -1.94
       },
       {
         "name": "上证50",
-        "current": 2754.65,
-        "pct": 0.11
+        "current": 2745.68,
+        "pct": -0.22
       },
       {
         "name": "中证500",
-        "current": 6291.91,
-        "pct": -0.41
+        "current": 6293.44,
+        "pct": -0.39
       },
       {
         "name": "中证1000",
-        "current": 5881.51,
-        "pct": -0.83
+        "current": 5914.29,
+        "pct": -0.27
       }
     ],
     "top_gainers": [
@@ -48,28 +48,56 @@
         "code": "000488",
         "price": 1.52,
         "change_pct": 10.14,
-        "turnover": 0.86
+        "turnover": 0.9
       },
       {
         "name": "天融信",
         "code": "002212",
         "price": 9.32,
         "change_pct": 10.04,
-        "turnover": 20.93
+        "turnover": 21.11
       },
       {
         "name": "国光电器",
         "code": "002045",
         "price": 12.83,
         "change_pct": 10.03,
-        "turnover": 26.61
+        "turnover": 28.31
+      },
+      {
+        "name": "爱仕达",
+        "code": "002403",
+        "price": 10.64,
+        "change_pct": 10.03,
+        "turnover": 3.65
       },
       {
         "name": "滨海能源",
         "code": "000695",
         "price": 10.43,
         "change_pct": 10.02,
-        "turnover": 2.04
+        "turnover": 2.2
+      },
+      {
+        "name": "秦川机床",
+        "code": "000837",
+        "price": 14.62,
+        "change_pct": 10.01,
+        "turnover": 14.65
+      },
+      {
+        "name": "海陆重工",
+        "code": "002255",
+        "price": 7.26,
+        "change_pct": 10.0,
+        "turnover": 4.71
+      },
+      {
+        "name": "锡装股份",
+        "code": "001332",
+        "price": 22.22,
+        "change_pct": 10.0,
+        "turnover": 2.49
       },
       {
         "name": "*ST西旅",
@@ -83,155 +111,127 @@
         "code": "002520",
         "price": 7.93,
         "change_pct": 9.99,
-        "turnover": 6.03
+        "turnover": 6.33
       },
       {
         "name": "浙江众成",
         "code": "002522",
         "price": 4.63,
         "change_pct": 9.98,
-        "turnover": 3.87
+        "turnover": 4.06
       },
       {
         "name": "华宏科技",
         "code": "002645",
         "price": 14.89,
         "change_pct": 9.97,
-        "turnover": 5.02
+        "turnover": 5.22
       },
       {
         "name": "石药景峰",
         "code": "000908",
         "price": 5.19,
         "change_pct": 9.96,
-        "turnover": 2.56
+        "turnover": 2.88
       },
       {
         "name": "法尔胜",
         "code": "000890",
         "price": 3.78,
         "change_pct": 9.88,
-        "turnover": 4.97
+        "turnover": 5.13
       },
       {
         "name": "ST棕榈",
         "code": "002431",
         "price": 1.14,
         "change_pct": 9.62,
-        "turnover": 0.33
-      },
-      {
-        "name": "*ST春兴",
-        "code": "002547",
-        "price": 1.66,
-        "change_pct": 9.21,
-        "turnover": 3.15
-      },
-      {
-        "name": "九鼎新材",
-        "code": "002201",
-        "price": 7.17,
-        "change_pct": 7.66,
-        "turnover": 1.73
-      },
-      {
-        "name": "钱江摩托",
-        "code": "000913",
-        "price": 11.59,
-        "change_pct": 7.31,
-        "turnover": 1.07
-      },
-      {
-        "name": "*ST美丽",
-        "code": "000010",
-        "price": 1.4,
-        "change_pct": 6.87,
-        "turnover": 1.79
+        "turnover": 0.34
       }
     ],
     "sectors": [
       {
-        "name": "其他制造业",
-        "code": "ZC41",
-        "pct": 1.1,
-        "amount_yi": 5.9,
-        "net_inflow_yi": 0
-      },
-      {
         "name": "木材加工业",
         "code": "ZC20",
-        "pct": 0.86,
-        "amount_yi": 1.6,
+        "pct": 1.01,
+        "amount_yi": 2.2,
         "net_inflow_yi": 0
       },
       {
-        "name": "化学纤维制造业",
-        "code": "ZC28",
-        "pct": 0.58,
-        "amount_yi": 10.2,
+        "name": "金属制品业",
+        "code": "ZC33",
+        "pct": 0.92,
+        "amount_yi": 93.1,
         "net_inflow_yi": 0
       },
       {
-        "name": "石油炼焦加工业",
-        "code": "ZC25",
-        "pct": 0.48,
-        "amount_yi": 0.9,
-        "net_inflow_yi": 0
-      },
-      {
-        "name": "酒饮料茶制造业",
-        "code": "ZC15",
-        "pct": 0.33,
-        "amount_yi": 32.8,
+        "name": "其他制造业",
+        "code": "ZC41",
+        "pct": 0.87,
+        "amount_yi": 7.9,
         "net_inflow_yi": 0
       },
       {
         "name": "非金属矿物制品业",
         "code": "ZC30",
-        "pct": 0.27,
-        "amount_yi": 71.1,
+        "pct": 0.75,
+        "amount_yi": 92.8,
         "net_inflow_yi": 0
       },
       {
-        "name": "金属制品修理业",
-        "code": "ZC43",
-        "pct": 0.24,
-        "amount_yi": 90.8,
+        "name": "石油炼焦加工业",
+        "code": "ZC25",
+        "pct": 0.71,
+        "amount_yi": 1.2,
+        "net_inflow_yi": 0
+      },
+      {
+        "name": "食品制造业",
+        "code": "ZC14",
+        "pct": 0.57,
+        "amount_yi": 2.4,
+        "net_inflow_yi": 0
+      },
+      {
+        "name": "通用设备制造业",
+        "code": "ZC34",
+        "pct": 0.57,
+        "amount_yi": 214.2,
         "net_inflow_yi": 0
       },
       {
         "name": "废弃资源利用业",
         "code": "ZC42",
-        "pct": 0.15,
-        "amount_yi": 8.9,
-        "net_inflow_yi": 0
-      },
-      {
-        "name": "黑色金属冶炼业",
-        "code": "ZC31",
-        "pct": 0.11,
-        "amount_yi": 15.8,
-        "net_inflow_yi": 0
-      },
-      {
-        "name": "化学原料制品业",
-        "code": "ZC26",
-        "pct": 0.09,
-        "amount_yi": 142.6,
-        "net_inflow_yi": 0
-      },
-      {
-        "name": "电气机械器材业",
-        "code": "ZC38",
-        "pct": -0.12,
-        "amount_yi": 226.8,
+        "pct": 0.45,
+        "amount_yi": 10.6,
         "net_inflow_yi": 0
       },
       {
         "name": "纺织业",
         "code": "ZC17",
-        "pct": -0.13,
-        "amount_yi": 8.9,
+        "pct": 0.2,
+        "amount_yi": 11.9,
+        "net_inflow_yi": 0
+      },
+      {
+        "name": "化学原料制品业",
+        "code": "ZC26",
+        "pct": 0.19,
+        "amount_yi": 191.3,
+        "net_inflow_yi": 0
+      },
+      {
+        "name": "金属制品修理业",
+        "code": "ZC43",
+        "pct": 0.17,
+        "amount_yi": 121.8,
+        "net_inflow_yi": 0
+      },
+      {
+        "name": "有色金属冶炼业",
+        "code": "ZC32",
+        "pct": 0.05,
+        "amount_yi": 128.4,
         "net_inflow_yi": 0
       }
     ],
@@ -243,28 +243,56 @@
         "code": "000488",
         "price": 1.52,
         "change_pct": 10.14,
-        "turnover": 0.86
+        "turnover": 0.9
       },
       {
         "name": "天融信",
         "code": "002212",
         "price": 9.32,
         "change_pct": 10.04,
-        "turnover": 20.93
+        "turnover": 21.11
       },
       {
         "name": "国光电器",
         "code": "002045",
         "price": 12.83,
         "change_pct": 10.03,
-        "turnover": 26.61
+        "turnover": 28.31
+      },
+      {
+        "name": "爱仕达",
+        "code": "002403",
+        "price": 10.64,
+        "change_pct": 10.03,
+        "turnover": 3.65
       },
       {
         "name": "滨海能源",
         "code": "000695",
         "price": 10.43,
         "change_pct": 10.02,
-        "turnover": 2.04
+        "turnover": 2.2
+      },
+      {
+        "name": "秦川机床",
+        "code": "000837",
+        "price": 14.62,
+        "change_pct": 10.01,
+        "turnover": 14.65
+      },
+      {
+        "name": "海陆重工",
+        "code": "002255",
+        "price": 7.26,
+        "change_pct": 10.0,
+        "turnover": 4.71
+      },
+      {
+        "name": "锡装股份",
+        "code": "001332",
+        "price": 22.22,
+        "change_pct": 10.0,
+        "turnover": 2.49
       },
       {
         "name": "*ST西旅",
@@ -278,70 +306,42 @@
         "code": "002520",
         "price": 7.93,
         "change_pct": 9.99,
-        "turnover": 6.03
+        "turnover": 6.33
       },
       {
         "name": "浙江众成",
         "code": "002522",
         "price": 4.63,
         "change_pct": 9.98,
-        "turnover": 3.87
+        "turnover": 4.06
       },
       {
         "name": "华宏科技",
         "code": "002645",
         "price": 14.89,
         "change_pct": 9.97,
-        "turnover": 5.02
+        "turnover": 5.22
       },
       {
         "name": "石药景峰",
         "code": "000908",
         "price": 5.19,
         "change_pct": 9.96,
-        "turnover": 2.56
+        "turnover": 2.88
       },
       {
         "name": "法尔胜",
         "code": "000890",
         "price": 3.78,
         "change_pct": 9.88,
-        "turnover": 4.97
+        "turnover": 5.13
       },
       {
         "name": "ST棕榈",
         "code": "002431",
         "price": 1.14,
         "change_pct": 9.62,
-        "turnover": 0.33
-      },
-      {
-        "name": "*ST春兴",
-        "code": "002547",
-        "price": 1.66,
-        "change_pct": 9.21,
-        "turnover": 3.15
-      },
-      {
-        "name": "九鼎新材",
-        "code": "002201",
-        "price": 7.17,
-        "change_pct": 7.66,
-        "turnover": 1.73
-      },
-      {
-        "name": "钱江摩托",
-        "code": "000913",
-        "price": 11.59,
-        "change_pct": 7.31,
-        "turnover": 1.07
-      },
-      {
-        "name": "*ST美丽",
-        "code": "000010",
-        "price": 1.4,
-        "change_pct": 6.87,
-        "turnover": 1.79
+        "turnover": 0.34
       }
     ],
     "yimeng_stocks": [
@@ -607,5 +607,5 @@
       }
     ]
   },
-  "timestamp": "2026-12-28T09:51:47"
+  "timestamp": "2026-12-28T10:06:51"
 }
