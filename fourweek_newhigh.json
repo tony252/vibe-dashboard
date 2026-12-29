@@ -1,4 +1,41 @@
 {
- "date": "2026-12-28",
- "picks": []
+ "date": "2026-12-29",
+ "picks": [
+  {
+   "code": "600717",
+   "name": "天津港",
+   "price": 4.96,
+   "change_pct": 0.81,
+   "change_5d": 8.53,
+   "dist_52w_pct": -0.4,
+   "break_pct": 0.81,
+   "dev25_pct": 10.05,
+   "ma25": 4.51,
+   "ma60": 4.41,
+   "trend": true,
+   "amount_5d_yi": 8.43,
+   "consec_days": 1,
+   "score": 9.2,
+   "tag": "fourweek",
+   "reason": "近52周高-0.4% | 4周新高+0.8% | 偏离25日线+10.0% | 连续1日 | 5日均额8.4亿"
+  },
+  {
+   "code": "002142",
+   "name": "宁波银行",
+   "price": 36.31,
+   "change_pct": 2.25,
+   "change_5d": 4.25,
+   "dist_52w_pct": -0.55,
+   "break_pct": 1.42,
+   "dev25_pct": 3.48,
+   "ma25": 35.09,
+   "ma60": 34.87,
+   "trend": true,
+   "amount_5d_yi": 52.68,
+   "consec_days": 1,
+   "score": 8.9,
+   "tag": "fourweek",
+   "reason": "近52周高-0.5% | 4周新高+1.4% | 偏离25日线+3.5% | 连续1日 | 5日均额52.7亿"
+  }
+ ]
 }
