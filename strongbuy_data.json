@@ -178,14 +178,14 @@
     {
       "code": "920171",
       "name": "志晟信息",
-      "price": 14.51,
-      "change_pct": 20.52,
-      "turnover": 18.8,
-      "change_5d": 12.3,
-      "volume": 1.856,
+      "price": 14.82,
+      "change_pct": 23.09,
+      "turnover": 19.1,
+      "change_5d": 13.9,
+      "volume": 1.884,
       "tag": "newhigh",
       "score": 5,
-      "reason": "涨幅榜前列(第1名),飙升20.5%"
+      "reason": "涨幅榜前列(第1名),飙升23.1%"
     },
     {
       "code": "300521",
@@ -194,7 +194,7 @@
       "change_pct": 20.02,
       "turnover": 4.9,
       "change_5d": 12.0,
-      "volume": 1.354,
+      "volume": 1.361,
       "tag": "newhigh",
       "score": 5,
       "reason": "涨幅榜前列(第2名),飙升20.0%"
@@ -204,13 +204,85 @@
       "name": "永信至诚",
       "price": 19.07,
       "change_pct": 20.01,
-      "turnover": 12.4,
+      "turnover": 12.5,
       "change_5d": 12.0,
-      "volume": 3.253,
+      "volume": 3.281,
       "tag": "newhigh",
       "score": 5,
       "reason": "涨幅榜前列(第3名),飙升20.0%"
+    },
+    {
+      "code": "603696",
+      "name": "安记食品",
+      "price": 15.31,
+      "change_pct": 8.58,
+      "turnover": 16.4,
+      "change_5d": 5.1,
+      "volume": 5.636,
+      "tag": "volume",
+      "score": 5,
+      "reason": "量价齐升,换手16.4%,成交5.6亿"
+    },
+    {
+      "code": "301229",
+      "name": "纽泰格",
+      "price": 12.98,
+      "change_pct": 7.99,
+      "turnover": 15.7,
+      "change_5d": 4.8,
+      "volume": 2.6,
+      "tag": "volume",
+      "score": 5,
+      "reason": "量价齐升,换手15.7%,成交2.6亿"
+    },
+    {
+      "code": "688023",
+      "name": "安恒信息",
+      "price": 62.8,
+      "change_pct": 7.44,
+      "turnover": 14.4,
+      "change_5d": 4.5,
+      "volume": 9.191,
+      "tag": "volume",
+      "score": 5,
+      "reason": "量价齐升,换手14.4%,成交9.2亿"
+    },
+    {
+      "code": "600410",
+      "name": "华胜天成",
+      "price": 16.95,
+      "change_pct": 2.73,
+      "turnover": 14.3,
+      "change_5d": 1.6,
+      "volume": 26.606,
+      "tag": "resilient",
+      "score": 4,
+      "reason": "高换手14.3%,成交26.6亿"
+    },
+    {
+      "code": "002017",
+      "name": "东信和平",
+      "price": 20.91,
+      "change_pct": 2.45,
+      "turnover": 18.8,
+      "change_5d": 1.5,
+      "volume": 22.413,
+      "tag": "resilient",
+      "score": 4,
+      "reason": "高换手18.8%,成交22.4亿"
+    },
+    {
+      "code": "688827",
+      "name": "钶锐锶",
+      "price": 91.08,
+      "change_pct": 2.34,
+      "turnover": 18.1,
+      "change_5d": 1.4,
+      "volume": 2.149,
+      "tag": "resilient",
+      "score": 4,
+      "reason": "高换手18.1%,成交2.1亿"
     }
   ],
-  "updated_at": "2026-12-29 14:04:24"
+  "updated_at": "2026-12-29 14:18:55"
 }
