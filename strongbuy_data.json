@@ -77,9 +77,9 @@
       "name": "惠城环保",
       "price": 32.39,
       "change_pct": 20.01,
-      "turnover": 4.1,
+      "turnover": 4.2,
       "change_5d": 12.0,
-      "volume": 3.222,
+      "volume": 3.3,
       "tag": "newhigh",
       "score": 5,
       "reason": "涨幅榜前列(第1名),飙升20.0%"
@@ -87,27 +87,75 @@
     {
       "code": "300374",
       "name": "中铁装配",
-      "price": 8.79,
-      "change_pct": 16.12,
-      "turnover": 1.9,
-      "change_5d": 9.7,
-      "volume": 0.385,
+      "price": 9.08,
+      "change_pct": 19.95,
+      "turnover": 4.3,
+      "change_5d": 12.0,
+      "volume": 0.93,
       "tag": "newhigh",
       "score": 5,
-      "reason": "涨幅榜前列(第2名),飙升16.1%"
+      "reason": "涨幅榜前列(第2名),飙升19.9%"
     },
     {
-      "code": "688489",
-      "name": "三未信安",
-      "price": 66.43,
-      "change_pct": 12.98,
-      "turnover": 3.9,
-      "change_5d": 7.8,
-      "volume": 4.124,
+      "code": "920122",
+      "name": "中纺标",
+      "price": 21.69,
+      "change_pct": 17.62,
+      "turnover": 6.9,
+      "change_5d": 10.6,
+      "volume": 0.54,
       "tag": "newhigh",
       "score": 5,
-      "reason": "涨幅榜前列(第3名),飙升13.0%"
+      "reason": "涨幅榜前列(第3名),飙升17.6%"
+    },
+    {
+      "code": "300340",
+      "name": "科恒股份",
+      "price": 8.94,
+      "change_pct": 3.95,
+      "turnover": 8.3,
+      "change_5d": 2.4,
+      "volume": 1.998,
+      "tag": "volume",
+      "score": 5,
+      "reason": "量价齐升,换手8.3%,成交2.0亿"
+    },
+    {
+      "code": "300311",
+      "name": "任子行",
+      "price": 5.99,
+      "change_pct": 4.72,
+      "turnover": 7.4,
+      "change_5d": 2.8,
+      "volume": 2.326,
+      "tag": "resilient",
+      "score": 4,
+      "reason": "高换手7.4%,成交2.3亿"
+    },
+    {
+      "code": "300056",
+      "name": "中创环保",
+      "price": 6.6,
+      "change_pct": 3.12,
+      "turnover": 5.3,
+      "change_5d": 1.9,
+      "volume": 1.33,
+      "tag": "resilient",
+      "score": 4,
+      "reason": "高换手5.3%,成交1.3亿"
+    },
+    {
+      "code": "002735",
+      "name": "王子新材",
+      "price": 11.08,
+      "change_pct": 2.97,
+      "turnover": 10.4,
+      "change_5d": 1.8,
+      "volume": 3.337,
+      "tag": "resilient",
+      "score": 4,
+      "reason": "高换手10.4%,成交3.3亿"
     }
   ],
-  "updated_at": "2026-12-30 09:34:35"
+  "updated_at": "2026-12-30 09:48:41"
 }
