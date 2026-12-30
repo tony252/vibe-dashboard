@@ -2,10 +2,10 @@
  "mode": "cloud-daily",
  "live": true,
  "start_capital": 150000.0,
- "equity": 170052.48,
- "cash": 95633.48,
- "exposure": 74419.0,
- "ret_pct": 13.37,
+ "equity": 169428.26,
+ "cash": 72924.26,
+ "exposure": 96504.0,
+ "ret_pct": 12.95,
  "regime": "NEUTRAL",
  "regime_detail": "2026-12-28 净持仓均值 -0.05%（IF -0.0%，IH -0.1%，IC -0.0%，IM -0.0%）",
  "adaptive": {
@@ -94,21 +94,21 @@
    }
   ]
  },
- "updated": "2026-12-29 23:57",
- "run_date": "2026-12-29",
+ "updated": "2026-12-30 23:29",
+ "run_date": "2026-12-30",
  "source_freshness": {
   "strong_stocks": {
-   "updated": "2026-12-29 04:32",
+   "updated": "2026-12-30 01:54",
    "used": true,
    "stale_days": 0
   },
   "strongbuy_data": {
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "used": true,
    "stale_days": 0
   },
   "daily_picks": {
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "used": true,
    "stale_days": null
   }
@@ -117,22 +117,22 @@
   {
    "id": "cloud-main-A",
    "mandate": 100000.0,
-   "equity": 118091.17,
-   "cash": 61263.17,
-   "exposure": 56828.0,
-   "pnl": 18091.17,
-   "pnl_pct": 18.09,
+   "equity": 117645.93,
+   "cash": 45677.93,
+   "exposure": 71968.0,
+   "pnl": 17645.93,
+   "pnl_pct": 17.65,
    "status": "盈利追加",
    "strategies": "strong,strongbuy,daily_picks"
   },
   {
    "id": "cloud-sat-B",
    "mandate": 50000.0,
-   "equity": 51961.31,
-   "cash": 34370.31,
-   "exposure": 17591.0,
-   "pnl": 1961.31,
-   "pnl_pct": 3.92,
+   "equity": 51782.33,
+   "cash": 27246.33,
+   "exposure": 24536.0,
+   "pnl": 1782.33,
+   "pnl_pct": 3.56,
    "status": "盈利追加",
    "strategies": "strong,strongbuy"
   }
@@ -275,10 +275,10 @@
    "name": "皖通科技",
    "qty": 200,
    "avg": 6.335,
-   "last": 6.09,
-   "value": 1218.0,
-   "pnl": -49.0,
-   "pnl_pct": -3.87,
+   "last": 6.19,
+   "value": 1238.0,
+   "pnl": -29.0,
+   "pnl_pct": -2.29,
    "strategy": "strong",
    "account": "cloud-main-A"
   },
@@ -287,22 +287,10 @@
    "name": "时代万恒",
    "qty": 100,
    "avg": 6.996,
-   "last": 7.33,
-   "value": 733.0,
-   "pnl": 33.4,
-   "pnl_pct": 4.77,
-   "strategy": "strong",
-   "account": "cloud-main-A"
-  },
-  {
-   "code": "600758",
-   "name": "辽宁能源",
-   "qty": 100,
-   "avg": 2.616,
-   "last": 2.51,
-   "value": 251.0,
-   "pnl": -10.6,
-   "pnl_pct": -4.05,
+   "last": 7.25,
+   "value": 725.0,
+   "pnl": 25.4,
+   "pnl_pct": 3.63,
    "strategy": "strong",
    "account": "cloud-main-A"
   },
@@ -311,10 +299,10 @@
    "name": "上海亚虹",
    "qty": 700,
    "avg": 20.796,
-   "last": 21.77,
-   "value": 15239.0,
-   "pnl": 681.8,
-   "pnl_pct": 4.68,
+   "last": 21.18,
+   "value": 14826.0,
+   "pnl": 268.8,
+   "pnl_pct": 1.85,
    "strategy": "strong",
    "account": "cloud-main-A"
   },
@@ -323,10 +311,34 @@
    "name": "湖北广电",
    "qty": 100,
    "avg": 3.077,
-   "last": 3.08,
-   "value": 308.0,
-   "pnl": 0.3,
-   "pnl_pct": 0.1,
+   "last": 3.03,
+   "value": 303.0,
+   "pnl": -4.7,
+   "pnl_pct": -1.53,
+   "strategy": "strong",
+   "account": "cloud-main-A"
+  },
+  {
+   "code": "688039",
+   "name": "当虹科技",
+   "qty": 500,
+   "avg": 29.606,
+   "last": 29.54,
+   "value": 14770.0,
+   "pnl": -33.0,
+   "pnl_pct": -0.22,
+   "strategy": "strong",
+   "account": "cloud-main-A"
+  },
+  {
+   "code": "603037",
+   "name": "凯众股份",
+   "qty": 100,
+   "avg": 10.294,
+   "last": 10.27,
+   "value": 1027.0,
+   "pnl": -2.4,
+   "pnl_pct": -0.23,
    "strategy": "strong",
    "account": "cloud-main-A"
   },
@@ -371,10 +383,10 @@
    "name": "时代万恒",
    "qty": 100,
    "avg": 6.996,
-   "last": 7.33,
-   "value": 733.0,
-   "pnl": 33.4,
-   "pnl_pct": 4.77,
+   "last": 7.25,
+   "value": 725.0,
+   "pnl": 25.4,
+   "pnl_pct": 3.63,
    "strategy": "strong",
    "account": "cloud-sat-B"
   },
@@ -383,10 +395,10 @@
    "name": "严牌股份",
    "qty": 100,
    "avg": 11.777,
-   "last": 11.38,
-   "value": 1138.0,
-   "pnl": -39.7,
-   "pnl_pct": -3.37,
+   "last": 11.6,
+   "value": 1160.0,
+   "pnl": -17.7,
+   "pnl_pct": -1.5,
    "strategy": "strong",
    "account": "cloud-sat-B"
   },
@@ -395,81 +407,51 @@
    "name": "上海亚虹",
    "qty": 300,
    "avg": 20.796,
-   "last": 21.77,
-   "value": 6531.0,
-   "pnl": 292.2,
-   "pnl_pct": 4.68,
+   "last": 21.18,
+   "value": 6354.0,
+   "pnl": 115.2,
+   "pnl_pct": 1.85,
    "strategy": "strong",
+   "account": "cloud-sat-B"
+  },
+  {
+   "code": "688039",
+   "name": "当虹科技",
+   "qty": 200,
+   "avg": 29.606,
+   "last": 29.54,
+   "value": 5908.0,
+   "pnl": -13.2,
+   "pnl_pct": -0.22,
+   "strategy": "strong",
+   "account": "cloud-sat-B"
+  },
+  {
+   "code": "600622",
+   "name": "光大嘉宝",
+   "qty": 100,
+   "avg": 1.573,
+   "last": 1.57,
+   "value": 157.0,
+   "pnl": -0.3,
+   "pnl_pct": -0.19,
+   "strategy": "strong",
+   "account": "cloud-sat-B"
+  },
+  {
+   "code": "002212",
+   "name": "天融信",
+   "qty": 100,
+   "avg": 10.454,
+   "last": 10.43,
+   "value": 1043.0,
+   "pnl": -2.4,
+   "pnl_pct": -0.23,
+   "strategy": "strongbuy",
    "account": "cloud-sat-B"
   }
  ],
  "trades": [
-  {
-   "date": "2026-11-18",
-   "ts": "2026-11-18 01:00",
-   "code": "688159",
-   "name": "有方科技",
-   "side": "SELL",
-   "qty": 500,
-   "price": 26.956,
-   "reason": "止损 -7.1%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-11-18",
-   "ts": "2026-11-18 01:00",
-   "code": "688216",
-   "name": "气派科技",
-   "side": "SELL",
-   "qty": 100,
-   "price": 26.846,
-   "reason": "止损 -6.2%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-11-18",
-   "ts": "2026-11-18 01:00",
-   "code": "001358",
-   "name": "兴欣新材",
-   "side": "SELL",
-   "qty": 100,
-   "price": 29.241,
-   "reason": "止盈 +9.7%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-11-18",
-   "ts": "2026-11-18 01:00",
-   "code": "300977",
-   "name": "深圳瑞捷",
-   "side": "BUY",
-   "qty": 900,
-   "price": 16.052,
-   "reason": "strong 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-11-18",
-   "ts": "2026-11-18 01:00",
-   "code": "002771",
-   "name": "真视通",
-   "side": "BUY",
-   "qty": 200,
-   "price": 10.822,
-   "reason": "strong 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-11-18",
-   "ts": "2026-11-18 01:00",
-   "code": "600758",
-   "name": "辽宁能源",
-   "side": "BUY",
-   "qty": 100,
-   "price": 3.056,
-   "reason": "strong 信号买入",
-   "account": "cloud-main-A"
-  },
   {
    "date": "2026-11-18",
    "ts": "2026-11-18 01:00",
@@ -2603,6 +2585,72 @@
    "price": 3.653,
    "reason": "止盈 +8.0%",
    "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-30",
+   "ts": "2026-12-30 23:29",
+   "code": "600758",
+   "name": "辽宁能源",
+   "side": "SELL",
+   "qty": 100,
+   "price": 2.475,
+   "reason": "止损 -5.2%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-30",
+   "ts": "2026-12-30 23:29",
+   "code": "688039",
+   "name": "当虹科技",
+   "side": "BUY",
+   "qty": 500,
+   "price": 29.599,
+   "reason": "strong 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-30",
+   "ts": "2026-12-30 23:29",
+   "code": "603037",
+   "name": "凯众股份",
+   "side": "BUY",
+   "qty": 100,
+   "price": 10.291,
+   "reason": "strong 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-30",
+   "ts": "2026-12-30 23:29",
+   "code": "688039",
+   "name": "当虹科技",
+   "side": "BUY",
+   "qty": 200,
+   "price": 29.599,
+   "reason": "strong 信号买入",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-30",
+   "ts": "2026-12-30 23:29",
+   "code": "600622",
+   "name": "光大嘉宝",
+   "side": "BUY",
+   "qty": 100,
+   "price": 1.573,
+   "reason": "strong 信号买入",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-30",
+   "ts": "2026-12-30 23:29",
+   "code": "002212",
+   "name": "天融信",
+   "side": "BUY",
+   "qty": 100,
+   "price": 10.451,
+   "reason": "strongbuy 信号买入",
+   "account": "cloud-sat-B"
   }
  ],
  "history": [
@@ -2833,18 +2881,22 @@
   {
    "ts": "2026-12-29 23:57",
    "equity": 170052.48
+  },
+  {
+   "ts": "2026-12-30 23:29",
+   "equity": 169428.26
   }
  ],
  "allocations": {
   "strong": {
    "alloc_total": 50000.0,
    "assigned": 50000.0,
-   "deployed": 26738.0
+   "deployed": 47780.0
   },
   "strongbuy": {
    "alloc_total": 35000.0,
    "assigned": 35000.0,
-   "deployed": 27696.0
+   "deployed": 28739.0
   },
   "daily_picks": {
    "alloc_total": 20000.0,

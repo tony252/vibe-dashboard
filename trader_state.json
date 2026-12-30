@@ -10,7 +10,7 @@
     "strongbuy": 0.25,
     "daily_picks": 0.2
    },
-   "cash": 61263.17112499998,
+   "cash": 45677.92834999998,
    "positions": [
     {
      "code": "920748",
@@ -116,7 +116,7 @@
      "name": "皖通科技",
      "qty": 200,
      "avg": 6.335,
-     "last": 6.09,
+     "last": 6.19,
      "strategy": "strong",
      "open_date": "2026-12-22"
     },
@@ -125,16 +125,7 @@
      "name": "时代万恒",
      "qty": 100,
      "avg": 6.996,
-     "last": 7.33,
-     "strategy": "strong",
-     "open_date": "2026-12-24"
-    },
-    {
-     "code": "600758",
-     "name": "辽宁能源",
-     "qty": 100,
-     "avg": 2.616,
-     "last": 2.51,
+     "last": 7.25,
      "strategy": "strong",
      "open_date": "2026-12-24"
     },
@@ -143,7 +134,7 @@
      "name": "上海亚虹",
      "qty": 700,
      "avg": 20.796,
-     "last": 21.77,
+     "last": 21.18,
      "strategy": "strong",
      "open_date": "2026-12-29"
     },
@@ -152,12 +143,30 @@
      "name": "湖北广电",
      "qty": 100,
      "avg": 3.077,
-     "last": 3.08,
+     "last": 3.03,
      "strategy": "strong",
      "open_date": "2026-12-29"
+    },
+    {
+     "code": "688039",
+     "name": "当虹科技",
+     "qty": 500,
+     "avg": 29.606,
+     "last": 29.54,
+     "strategy": "strong",
+     "open_date": "2026-12-30"
+    },
+    {
+     "code": "603037",
+     "name": "凯众股份",
+     "qty": 100,
+     "avg": 10.294,
+     "last": 10.27,
+     "strategy": "strong",
+     "open_date": "2026-12-30"
     }
    ],
-   "realized": 17525.057799999988
+   "realized": 17510.772174999987
   },
   {
    "id": "cloud-sat-B",
@@ -166,7 +175,7 @@
     "strong": 0.3,
     "strongbuy": 0.2
    },
-   "cash": 34370.31284999996,
+   "cash": 27246.33229999996,
    "positions": [
     {
      "code": "000735",
@@ -200,7 +209,7 @@
      "name": "时代万恒",
      "qty": 100,
      "avg": 6.996,
-     "last": 7.33,
+     "last": 7.25,
      "strategy": "strong",
      "open_date": "2026-12-24"
     },
@@ -209,7 +218,7 @@
      "name": "严牌股份",
      "qty": 100,
      "avg": 11.777,
-     "last": 11.38,
+     "last": 11.6,
      "strategy": "strong",
      "open_date": "2026-12-25"
     },
@@ -218,9 +227,36 @@
      "name": "上海亚虹",
      "qty": 300,
      "avg": 20.796,
-     "last": 21.77,
+     "last": 21.18,
      "strategy": "strong",
      "open_date": "2026-12-29"
+    },
+    {
+     "code": "688039",
+     "name": "当虹科技",
+     "qty": 200,
+     "avg": 29.606,
+     "last": 29.54,
+     "strategy": "strong",
+     "open_date": "2026-12-30"
+    },
+    {
+     "code": "600622",
+     "name": "光大嘉宝",
+     "qty": 100,
+     "avg": 1.573,
+     "last": 1.57,
+     "strategy": "strong",
+     "open_date": "2026-12-30"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "qty": 100,
+     "avg": 10.454,
+     "last": 10.43,
+     "strategy": "strongbuy",
+     "open_date": "2026-12-30"
     }
    ],
    "realized": 1696.6735250000038
@@ -454,75 +490,13 @@
   {
    "ts": "2026-12-29 23:57",
    "equity": 170052.48
+  },
+  {
+   "ts": "2026-12-30 23:29",
+   "equity": 169428.26
   }
  ],
  "trades": [
-  {
-   "date": "2026-10-28",
-   "ts": "2026-10-28 22:17",
-   "code": "920220",
-   "name": "朗信电气",
-   "side": "BUY",
-   "qty": 200,
-   "price": 54.709,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-28",
-   "ts": "2026-10-28 22:17",
-   "code": "920896",
-   "name": "旺成科技",
-   "side": "BUY",
-   "qty": 100,
-   "price": 16.262,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-28",
-   "ts": "2026-10-28 22:17",
-   "code": "002696",
-   "name": "百洋股份",
-   "side": "BUY",
-   "qty": 100,
-   "price": 11.794,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-28",
-   "ts": "2026-10-28 22:17",
-   "code": "300839",
-   "name": "博汇股份",
-   "side": "SELL",
-   "qty": 100,
-   "price": 21.736,
-   "reason": "止盈 +9.1%",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-10-28",
-   "ts": "2026-10-28 22:17",
-   "code": "920896",
-   "name": "旺成科技",
-   "side": "BUY",
-   "qty": 100,
-   "price": 16.262,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-sat-B"
-  },
-  {
-   "date": "2026-10-30",
-   "ts": "2026-10-30 22:27",
-   "code": "000514",
-   "name": "渝 开 发",
-   "side": "SELL",
-   "qty": 100,
-   "price": 3.852,
-   "reason": "止损 -5.1%",
-   "account": "cloud-main-A"
-  },
   {
    "date": "2026-10-30",
    "ts": "2026-10-30 22:27",
@@ -3756,7 +3730,73 @@
    "price": 3.653,
    "reason": "止盈 +8.0%",
    "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-30",
+   "ts": "2026-12-30 23:29",
+   "code": "600758",
+   "name": "辽宁能源",
+   "side": "SELL",
+   "qty": 100,
+   "price": 2.475,
+   "reason": "止损 -5.2%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-30",
+   "ts": "2026-12-30 23:29",
+   "code": "688039",
+   "name": "当虹科技",
+   "side": "BUY",
+   "qty": 500,
+   "price": 29.599,
+   "reason": "strong 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-30",
+   "ts": "2026-12-30 23:29",
+   "code": "603037",
+   "name": "凯众股份",
+   "side": "BUY",
+   "qty": 100,
+   "price": 10.291,
+   "reason": "strong 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-30",
+   "ts": "2026-12-30 23:29",
+   "code": "688039",
+   "name": "当虹科技",
+   "side": "BUY",
+   "qty": 200,
+   "price": 29.599,
+   "reason": "strong 信号买入",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-30",
+   "ts": "2026-12-30 23:29",
+   "code": "600622",
+   "name": "光大嘉宝",
+   "side": "BUY",
+   "qty": 100,
+   "price": 1.573,
+   "reason": "strong 信号买入",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-30",
+   "ts": "2026-12-30 23:29",
+   "code": "002212",
+   "name": "天融信",
+   "side": "BUY",
+   "qty": 100,
+   "price": 10.451,
+   "reason": "strongbuy 信号买入",
+   "account": "cloud-sat-B"
   }
  ],
- "last_run_date": "2026-12-29"
+ "last_run_date": "2026-12-30"
 }
