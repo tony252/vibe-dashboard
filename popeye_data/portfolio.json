@@ -3,34 +3,64 @@
   "capital": 100000,
   "positions": [
     {
-      "code": "300389",
-      "name": "艾比森",
-      "buy_price": 12.58,
+      "code": "003010",
+      "name": "若羽臣",
+      "buy_price": 28.68,
       "buy_date": "2026-12-30",
-      "shares": 700,
-      "cost": 8806.0,
+      "shares": 300,
+      "cost": 8604.0,
       "reason": "黄金区间3-6%",
-      "change_at_buy": 5.626
+      "change_at_buy": 5.987
     },
     {
-      "code": "603106",
-      "name": "恒银科技",
-      "buy_price": 7.71,
+      "code": "688030",
+      "name": "山石网科",
+      "buy_price": 23.62,
       "buy_date": "2026-12-30",
-      "shares": 1200,
-      "cost": 9252.0,
+      "shares": 400,
+      "cost": 9448.0,
       "reason": "黄金区间3-6%",
-      "change_at_buy": 5.472
+      "change_at_buy": 5.919
     },
     {
-      "code": "002040",
-      "name": "南 京 港",
-      "buy_price": 7.78,
+      "code": "301331",
+      "name": "恩威医药",
+      "buy_price": 24.79,
       "buy_date": "2026-12-30",
-      "shares": 1200,
-      "cost": 9336.0,
+      "shares": 400,
+      "cost": 9916.0,
       "reason": "黄金区间3-6%",
-      "change_at_buy": 5.42
+      "change_at_buy": 5.669
+    },
+    {
+      "code": "600392",
+      "name": "盛和资源",
+      "buy_price": 17.41,
+      "buy_date": "2026-12-30",
+      "shares": 500,
+      "cost": 8705.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 5.643
+    },
+    {
+      "code": "000069",
+      "name": "华侨城Ａ",
+      "buy_price": 1.07,
+      "buy_date": "2026-12-30",
+      "shares": 9300,
+      "cost": 9951.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 5.941
+    },
+    {
+      "code": "002440",
+      "name": "闰土股份",
+      "buy_price": 11.12,
+      "buy_date": "2026-12-30",
+      "shares": 800,
+      "cost": 8896.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 5.503
     },
     {
       "code": "300769",
@@ -43,24 +73,14 @@
       "change_at_buy": 5.713
     },
     {
-      "code": "003010",
-      "name": "若羽臣",
-      "buy_price": 28.64,
+      "code": "002396",
+      "name": "星网锐捷",
+      "buy_price": 27.76,
       "buy_date": "2026-12-30",
       "shares": 300,
-      "cost": 8592.0,
+      "cost": 8328.0,
       "reason": "黄金区间3-6%",
-      "change_at_buy": 5.839
-    },
-    {
-      "code": "600444",
-      "name": "国机通用",
-      "buy_price": 16.12,
-      "buy_date": "2026-12-30",
-      "shares": 600,
-      "cost": 9672.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 5.774
+      "change_at_buy": 5.591
     },
     {
       "code": "300374",
@@ -81,27 +101,7 @@
       "cost": 9906.0,
       "reason": "黄金区间3-6%",
       "change_at_buy": 10.435
-    },
-    {
-      "code": "000839",
-      "name": "国安股份",
-      "buy_price": 2.6,
-      "buy_date": "2026-12-30",
-      "shares": 3800,
-      "cost": 9880.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 10.169
-    },
-    {
-      "code": "002221",
-      "name": "东华能源",
-      "buy_price": 2.95,
-      "buy_date": "2026-12-30",
-      "shares": 3300,
-      "cost": 9735.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 10.075
     }
   ],
-  "total_cost": 94992.0
+  "total_cost": 93567.0
 }
