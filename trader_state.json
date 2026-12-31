@@ -10,7 +10,7 @@
     "strongbuy": 0.25,
     "daily_picks": 0.2
    },
-   "cash": 45677.92834999998,
+   "cash": 45642.15809999998,
    "positions": [
     {
      "code": "920748",
@@ -116,25 +116,16 @@
      "name": "皖通科技",
      "qty": 200,
      "avg": 6.335,
-     "last": 6.19,
+     "last": 6.12,
      "strategy": "strong",
      "open_date": "2026-12-22"
-    },
-    {
-     "code": "600241",
-     "name": "时代万恒",
-     "qty": 100,
-     "avg": 6.996,
-     "last": 7.25,
-     "strategy": "strong",
-     "open_date": "2026-12-24"
     },
     {
      "code": "603159",
      "name": "上海亚虹",
      "qty": 700,
      "avg": 20.796,
-     "last": 21.18,
+     "last": 20.97,
      "strategy": "strong",
      "open_date": "2026-12-29"
     },
@@ -143,7 +134,7 @@
      "name": "湖北广电",
      "qty": 100,
      "avg": 3.077,
-     "last": 3.03,
+     "last": 3.04,
      "strategy": "strong",
      "open_date": "2026-12-29"
     },
@@ -152,7 +143,7 @@
      "name": "当虹科技",
      "qty": 500,
      "avg": 29.606,
-     "last": 29.54,
+     "last": 29.63,
      "strategy": "strong",
      "open_date": "2026-12-30"
     },
@@ -161,12 +152,21 @@
      "name": "凯众股份",
      "qty": 100,
      "avg": 10.294,
-     "last": 10.27,
+     "last": 10.4,
      "strategy": "strong",
      "open_date": "2026-12-30"
+    },
+    {
+     "code": "600622",
+     "name": "光大嘉宝",
+     "qty": 500,
+     "avg": 1.593,
+     "last": 1.59,
+     "strategy": "strong",
+     "open_date": "2026-12-31"
     }
    ],
-   "realized": 17510.772174999987
+   "realized": 17572.101049999987
   },
   {
    "id": "cloud-sat-B",
@@ -175,7 +175,7 @@
     "strong": 0.3,
     "strongbuy": 0.2
    },
-   "cash": 27246.33229999996,
+   "cash": 27591.860274999963,
    "positions": [
     {
      "code": "000735",
@@ -205,20 +205,11 @@
      "open_date": "2026-12-11"
     },
     {
-     "code": "600241",
-     "name": "时代万恒",
-     "qty": 100,
-     "avg": 6.996,
-     "last": 7.25,
-     "strategy": "strong",
-     "open_date": "2026-12-24"
-    },
-    {
      "code": "301081",
      "name": "严牌股份",
      "qty": 100,
      "avg": 11.777,
-     "last": 11.6,
+     "last": 11.45,
      "strategy": "strong",
      "open_date": "2026-12-25"
     },
@@ -227,7 +218,7 @@
      "name": "上海亚虹",
      "qty": 300,
      "avg": 20.796,
-     "last": 21.18,
+     "last": 20.97,
      "strategy": "strong",
      "open_date": "2026-12-29"
     },
@@ -236,30 +227,30 @@
      "name": "当虹科技",
      "qty": 200,
      "avg": 29.606,
-     "last": 29.54,
+     "last": 29.63,
      "strategy": "strong",
      "open_date": "2026-12-30"
     },
     {
-     "code": "600622",
-     "name": "光大嘉宝",
-     "qty": 100,
-     "avg": 1.573,
-     "last": 1.57,
+     "code": "000897",
+     "name": "津滨发展",
+     "qty": 600,
+     "avg": 1.543,
+     "last": 1.54,
      "strategy": "strong",
-     "open_date": "2026-12-30"
+     "open_date": "2026-12-31"
     },
     {
-     "code": "002212",
-     "name": "天融信",
+     "code": "002474",
+     "name": "榕基软件",
      "qty": 100,
-     "avg": 10.454,
-     "last": 10.43,
+     "avg": 7.858,
+     "last": 7.84,
      "strategy": "strongbuy",
-     "open_date": "2026-12-30"
+     "open_date": "2026-12-31"
     }
    ],
-   "realized": 1696.6735250000038
+   "realized": 1851.7293500000037
   }
  ],
  "history": [
@@ -494,86 +485,13 @@
   {
    "ts": "2026-12-30 23:29",
    "equity": 169428.26
+  },
+  {
+   "ts": "2026-12-31 23:40",
+   "equity": 169429.02
   }
  ],
  "trades": [
-  {
-   "date": "2026-10-30",
-   "ts": "2026-10-30 22:27",
-   "code": "300490",
-   "name": "华自科技",
-   "side": "SELL",
-   "qty": 100,
-   "price": 8.533,
-   "reason": "止损 -5.3%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-30",
-   "ts": "2026-10-30 22:27",
-   "code": "300781",
-   "name": "因赛集团",
-   "side": "SELL",
-   "qty": 500,
-   "price": 26.906,
-   "reason": "止损 -4.8%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-30",
-   "ts": "2026-10-30 22:27",
-   "code": "002086",
-   "name": "东方海洋",
-   "side": "SELL",
-   "qty": 500,
-   "price": 2.565,
-   "reason": "止盈 +7.3%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-30",
-   "ts": "2026-10-30 22:27",
-   "code": "002696",
-   "name": "百洋股份",
-   "side": "SELL",
-   "qty": 100,
-   "price": 12.914,
-   "reason": "止盈 +9.7%",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-30",
-   "ts": "2026-10-30 22:27",
-   "code": "300069",
-   "name": "金利华电",
-   "side": "BUY",
-   "qty": 600,
-   "price": 22.325,
-   "reason": "strong 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-30",
-   "ts": "2026-10-30 22:27",
-   "code": "002712",
-   "name": "思美传媒",
-   "side": "BUY",
-   "qty": 400,
-   "price": 5.0,
-   "reason": "strong 信号买入",
-   "account": "cloud-main-A"
-  },
-  {
-   "date": "2026-10-30",
-   "ts": "2026-10-30 22:27",
-   "code": "300030",
-   "name": "阳普医疗",
-   "side": "BUY",
-   "qty": 200,
-   "price": 7.325,
-   "reason": "strongbuy 信号买入",
-   "account": "cloud-main-A"
-  },
   {
    "date": "2026-10-30",
    "ts": "2026-10-30 22:27",
@@ -3796,7 +3714,84 @@
    "price": 10.451,
    "reason": "strongbuy 信号买入",
    "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-31",
+   "ts": "2026-12-31 23:40",
+   "code": "600241",
+   "name": "时代万恒",
+   "side": "SELL",
+   "qty": 100,
+   "price": 7.615,
+   "reason": "止盈 +9.1%",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-31",
+   "ts": "2026-12-31 23:40",
+   "code": "600622",
+   "name": "光大嘉宝",
+   "side": "BUY",
+   "qty": 500,
+   "price": 1.593,
+   "reason": "strong 信号买入",
+   "account": "cloud-main-A"
+  },
+  {
+   "date": "2026-12-31",
+   "ts": "2026-12-31 23:40",
+   "code": "600241",
+   "name": "时代万恒",
+   "side": "SELL",
+   "qty": 100,
+   "price": 7.615,
+   "reason": "止盈 +9.1%",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-31",
+   "ts": "2026-12-31 23:40",
+   "code": "600622",
+   "name": "光大嘉宝",
+   "side": "SELL",
+   "qty": 100,
+   "price": 1.717,
+   "reason": "止盈 +9.3%",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-31",
+   "ts": "2026-12-31 23:40",
+   "code": "002212",
+   "name": "天融信",
+   "side": "SELL",
+   "qty": 100,
+   "price": 11.257,
+   "reason": "止盈 +7.9%",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-31",
+   "ts": "2026-12-31 23:40",
+   "code": "000897",
+   "name": "津滨发展",
+   "side": "BUY",
+   "qty": 600,
+   "price": 1.543,
+   "reason": "strong 信号买入",
+   "account": "cloud-sat-B"
+  },
+  {
+   "date": "2026-12-31",
+   "ts": "2026-12-31 23:40",
+   "code": "002474",
+   "name": "榕基软件",
+   "side": "BUY",
+   "qty": 100,
+   "price": 7.856,
+   "reason": "strongbuy 信号买入",
+   "account": "cloud-sat-B"
   }
  ],
- "last_run_date": "2026-12-30"
+ "last_run_date": "2026-12-31"
 }
