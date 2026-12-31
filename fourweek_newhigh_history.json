@@ -1,19 +1,18 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "window_days": 8,
  "formula": "{================ 四周新高（近52周高 + 温和突破 + 连续5日）================}\nN52:=250; N4W:=20;\nHH52:=HHV(H,N52);                         {近52周最高价}\nNEAR52:=C>=HH52*0.95;                     {收盘在近一年高位(距高≤5%)}\nBRKREF:=HHV(REF(C,1),N4W);                {前20日(4周)最高收盘}\nBRK:=C>BRKREF;                           {今日创4周新高}\nGENTLE:=C/BRKREF<=1.035;                 {突破幅度≤3.5%(温和，不透支)}\nMA25V:=MA(C,25);\nIND25:=C/MA25V>0.92 AND C/MA25V<1.12;    {不远离25日线(±区间)}\nTREND:=MA(C,25)>MA(C,60);                {中期多头}\nAMT5:=MA(VOL,5)*C*100/1e8;               {近5日均额(亿)}\nLIQ:=AMT5>=1;                            {流动性过滤}\nHOLD:=COUNT(C>=BRKREF,5)=5;              {连续5日收盘守住突破位(未回落)}\nXG:=NEAR52 AND BRK AND GENTLE AND IND25 AND TREND AND LIQ AND HOLD;\n{说明：本公式为日线形态，与 gen_fourweek_newhigh.py 口径一致；北交所流动性多数不达标自然剔除。}",
  "dates": [
-  "2026-12-21",
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "data": {
-  "2026-12-21": [],
   "2026-12-22": [
    {
     "code": "000088",
@@ -32,8 +31,8 @@
     "score": 8.8,
     "tag": "fourweek",
     "reason": "近52周高-0.6% | 4周新高+0.6% | 偏离25日线+5.1% | 连续1日 | 5日均额11.9亿",
-    "days_since": 6,
-    "post_change_pct": 13.14
+    "days_since": 7,
+    "post_change_pct": 14.78
    }
   ],
   "2026-12-23": [
@@ -54,8 +53,8 @@
     "score": 9.2,
     "tag": "fourweek",
     "reason": "近52周高-0.4% | 4周新高+0.6% | 偏离25日线+4.1% | 连续1日 | 5日均额7.1亿",
-    "days_since": 5,
-    "post_change_pct": 2.45
+    "days_since": 6,
+    "post_change_pct": null
    }
   ],
   "2026-12-24": [],
@@ -79,8 +78,8 @@
     "score": 9.2,
     "tag": "fourweek",
     "reason": "近52周高-0.4% | 4周新高+0.8% | 偏离25日线+10.0% | 连续1日 | 5日均额8.4亿",
-    "days_since": 1,
-    "post_change_pct": -0.2
+    "days_since": 2,
+    "post_change_pct": 0.0
    },
    {
     "code": "002142",
@@ -99,10 +98,11 @@
     "score": 8.9,
     "tag": "fourweek",
     "reason": "近52周高-0.5% | 4周新高+1.4% | 偏离25日线+3.5% | 连续1日 | 5日均额52.7亿",
-    "days_since": 1,
-    "post_change_pct": 0.52
+    "days_since": 2,
+    "post_change_pct": -0.85
    }
   ],
-  "2026-12-30": []
+  "2026-12-30": [],
+  "2026-12-31": []
  }
 }
