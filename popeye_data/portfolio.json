@@ -3,6 +3,66 @@
   "capital": 100000,
   "positions": [
     {
+      "code": "300231",
+      "name": "银信科技",
+      "buy_price": 9.07,
+      "buy_date": "2026-12-31",
+      "shares": 1100,
+      "cost": 9977.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 11.288
+    },
+    {
+      "code": "300188",
+      "name": "国投智能",
+      "buy_price": 13.58,
+      "buy_date": "2026-12-31",
+      "shares": 700,
+      "cost": 9506.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 11.129
+    },
+    {
+      "code": "300229",
+      "name": "拓尔思",
+      "buy_price": 14.78,
+      "buy_date": "2026-12-31",
+      "shares": 600,
+      "cost": 8868.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 10.381
+    },
+    {
+      "code": "300872",
+      "name": "天阳科技",
+      "buy_price": 11.73,
+      "buy_date": "2026-12-31",
+      "shares": 800,
+      "cost": 9384.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 10.244
+    },
+    {
+      "code": "300163",
+      "name": "先锋新材",
+      "buy_price": 4.12,
+      "buy_date": "2026-12-31",
+      "shares": 2400,
+      "cost": 9888.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 10.16
+    },
+    {
+      "code": "002253",
+      "name": "川大智胜",
+      "buy_price": 7.43,
+      "buy_date": "2026-12-31",
+      "shares": 1300,
+      "cost": 9659.0,
+      "reason": "黄金区间3-6%",
+      "change_at_buy": 10.074
+    },
+    {
       "code": "603803",
       "name": "瑞斯康达",
       "buy_price": 8.53,
@@ -23,16 +83,6 @@
       "change_at_buy": 10.064
     },
     {
-      "code": "000020",
-      "name": "深华发Ａ",
-      "buy_price": 10.62,
-      "buy_date": "2026-12-31",
-      "shares": 900,
-      "cost": 9558.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 10.052
-    },
-    {
       "code": "000017",
       "name": "深中华A",
       "buy_price": 5.37,
@@ -51,57 +101,7 @@
       "cost": 8832.0,
       "reason": "黄金区间3-6%",
       "change_at_buy": 10.015
-    },
-    {
-      "code": "000547",
-      "name": "航天发展",
-      "buy_price": 10.66,
-      "buy_date": "2026-12-31",
-      "shares": 900,
-      "cost": 9594.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 10.01
-    },
-    {
-      "code": "001208",
-      "name": "华菱线缆",
-      "buy_price": 11.77,
-      "buy_date": "2026-12-31",
-      "shares": 800,
-      "cost": 9416.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 10.0
-    },
-    {
-      "code": "002292",
-      "name": "奥飞娱乐",
-      "buy_price": 8.91,
-      "buy_date": "2026-12-31",
-      "shares": 1100,
-      "cost": 9801.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 10.0
-    },
-    {
-      "code": "600571",
-      "name": "信雅达",
-      "buy_price": 12.79,
-      "buy_date": "2026-12-31",
-      "shares": 700,
-      "cost": 8953.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 9.974
-    },
-    {
-      "code": "601360",
-      "name": "三六零",
-      "buy_price": 11.04,
-      "buy_date": "2026-12-31",
-      "shares": 900,
-      "cost": 9936.0,
-      "reason": "黄金区间3-6%",
-      "change_at_buy": 9.96
     }
   ],
-  "total_cost": 94643.0
+  "total_cost": 94667.0
 }
