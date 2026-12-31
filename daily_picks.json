@@ -608559,5 +608559,72 @@
         }
       ]
     }
+  },
+  "2026-12-31": {
+    "高欣资金净流入": {
+      "time": "08:25",
+      "picks": [
+        {
+          "code": "000858",
+          "name": "五粮液",
+          "net_amount_5d": -397205.0,
+          "net_ratio_avg": -1.45,
+          "positive_days": 2,
+          "change_pct": -1.12,
+          "price": 9660.51,
+          "score": 10.34
+        },
+        {
+          "code": "000066",
+          "name": "中国长城",
+          "net_amount_5d": -203755.0,
+          "net_ratio_avg": -1.48,
+          "positive_days": 1,
+          "change_pct": 1.73,
+          "price": 3190.57,
+          "score": 6.3
+        },
+        {
+          "code": "000063",
+          "name": "中兴通讯",
+          "net_amount_5d": -284608.0,
+          "net_ratio_avg": -1.16,
+          "positive_days": 1,
+          "change_pct": 1.57,
+          "price": 3733.48,
+          "score": 6.18
+        },
+        {
+          "code": "000100",
+          "name": "TCL科技",
+          "net_amount_5d": -1306702.0,
+          "net_ratio_avg": -1.32,
+          "positive_days": 1,
+          "change_pct": 1.47,
+          "price": 5975.04,
+          "score": 6.1
+        },
+        {
+          "code": "000001",
+          "name": "平安银行",
+          "net_amount_5d": -2722148.0,
+          "net_ratio_avg": -0.99,
+          "positive_days": 1,
+          "change_pct": 0.59,
+          "price": 3583.57,
+          "score": 5.44
+        },
+        {
+          "code": "000002",
+          "name": "万科A",
+          "net_amount_5d": -2722127.0,
+          "net_ratio_avg": -0.99,
+          "positive_days": 1,
+          "change_pct": 0.59,
+          "price": 3757.37,
+          "score": 5.44
+        }
+      ]
+    }
   }
 }
