@@ -1,12 +1,99 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31 16:42:34",
+  "updated_at": "2026-12-31 20:02:52",
   "stats": {
-    "processed": 0,
+    "processed": 4,
     "alerts": 0,
-    "filtered": 0
+    "filtered": 4
   },
-  "events": [],
+  "events": [
+    {
+      "time": "2026-12-31 12:16",
+      "type": "archive",
+      "title": "【午报】深成指震荡走高涨近1%，全市场近4600股飘红，网络安全概念再迎爆发",
+      "content": "①今日市场迎普涨修复，三大指数全线飘红。短线题材热点轮番活跃，网络安全概念股再掀涨停潮，机器人、AI漫剧概念股反复活跃；\n②个股层面，早盘涨停数量为50家，连板股数量为7家，吉大正元、中新赛克3连板。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2578201",
+      "stocks": [
+        {
+          "name": "吉大正元",
+          "code": "003029",
+          "match_reason": "直接提及[吉大正元]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-31 08:16",
+      "type": "archive",
+      "title": "12月31日投资避雷针：8天4板人气股提示风险 2.83亿解禁股将于1月5日上市流通",
+      "content": "①外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本；\n②8天4板启明星辰2.83亿股限售股将于2027年1月5日上市流通，占目前公司总股本的23.3704%；\n③美股三大指数集体收跌，热门科技股普跌。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2577877",
+      "stocks": [
+        {
+          "name": "启明星辰",
+          "code": "002439",
+          "match_reason": "直接提及[启明星辰]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-30 17:45",
+      "type": "archive",
+      "title": "【数据看盘】机构和外资3.13亿元净卖出“羊字辈”人气股，多路资金激烈博弈天融信",
+      "content": "①今日高位人气股大面积下挫，“羊字辈”东方海洋封跌停，遭三家机构卖出1.22亿，同时深股通卖出1.91亿。\n②网络安全概念股天融信炸板回落，获两家机构买入1.73亿，国泰海通证券上海江苏路营业部买入9847万，同时遭一家机构卖出1.06亿，深股通卖出1.42亿。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2577346",
+      "stocks": [
+        {
+          "name": "天融信",
+          "code": "002212",
+          "match_reason": "直接提及[天融信]（选股推荐）"
+        },
+        {
+          "name": "东方海洋",
+          "code": "002086",
+          "match_reason": "直接提及[东方海洋]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-30 17:21",
+      "type": "archive",
+      "title": "【焦点复盘】沪指日线3连阳收复5日线，中字头概念全天强势，多只银行股迭创历史新高",
+      "content": "①连板晋级率持续不足两成，连板高度降至3连板的天地源。高位股再度全线退潮，其中九阳股份、东方海洋、海洋王等“羊字辈”股遭遇跌停； ②避险资金持续抱团红利股，上证50指数突破多条中短期均线，交通银行等多只银行股创历史新高。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2577295",
+      "stocks": [
+        {
+          "name": "东方海洋",
+          "code": "002086",
+          "match_reason": "直接提及[东方海洋]（选股推荐）"
+        },
+        {
+          "name": "海洋王",
+          "code": "002724",
+          "match_reason": "直接提及[海洋王]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    }
+  ],
   "keywords": {
     "high_priority": [
       "出口管制",
@@ -41,7 +128,7 @@
       "现金管理"
     ]
   },
-  "mode": "report",
+  "mode": "scan",
   "week": 53,
   "stock_meta": {
     "600850": "2026-12-31 16:42",
@@ -58,18 +145,73 @@
     "603976": "2026-12-31 16:42",
     "603169": "2026-12-31 16:42",
     "600105": "2026-12-31 16:42",
-    "600135": "2026-12-31 16:42"
+    "600135": "2026-12-31 16:42",
+    "002086": "2026-12-31 20:05",
+    "003029": "2026-12-31 20:05",
+    "002439": "2026-12-31 20:05",
+    "002212": "2026-12-31 20:05",
+    "002724": "2026-12-31 20:05"
   },
   "watchlist": [
+    {
+      "name": "东方海洋",
+      "code": "002086",
+      "keywords": "直接提及[东方海洋]（选股推荐）",
+      "reason": "新闻提及 | 2次",
+      "source": "event",
+      "selected_at": "2026-12-31 20:05",
+      "first_seen": "2026-12-31 20:05",
+      "is_new": true
+    },
+    {
+      "name": "吉大正元",
+      "code": "003029",
+      "keywords": "直接提及[吉大正元]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-31 20:05",
+      "first_seen": "2026-12-31 20:05",
+      "is_new": true
+    },
+    {
+      "name": "启明星辰",
+      "code": "002439",
+      "keywords": "直接提及[启明星辰]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-31 20:05",
+      "first_seen": "2026-12-31 20:05",
+      "is_new": true
+    },
+    {
+      "name": "天融信",
+      "code": "002212",
+      "keywords": "直接提及[天融信]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-31 20:05",
+      "first_seen": "2026-12-31 20:05",
+      "is_new": true
+    },
+    {
+      "name": "海洋王",
+      "code": "002724",
+      "keywords": "直接提及[海洋王]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2026-12-31 20:05",
+      "first_seen": "2026-12-31 20:05",
+      "is_new": true
+    },
     {
       "name": "电科数字",
       "code": "600850",
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.32%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-31 16:42",
+      "selected_at": "2026-12-31 20:05",
       "first_seen": "2026-12-31 16:42",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "国城矿业",
@@ -77,9 +219,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.16%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-31 16:42",
+      "selected_at": "2026-12-31 20:05",
       "first_seen": "2026-12-31 16:42",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "横店影视",
@@ -87,9 +229,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.20%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-31 16:42",
+      "selected_at": "2026-12-31 20:05",
       "first_seen": "2026-12-31 16:42",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "中国科传",
@@ -97,9 +239,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.19%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-31 16:42",
+      "selected_at": "2026-12-31 20:05",
       "first_seen": "2026-12-31 16:42",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "长城科技",
@@ -107,9 +249,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.62%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-31 16:42",
+      "selected_at": "2026-12-31 20:05",
       "first_seen": "2026-12-31 16:42",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "华翔股份",
@@ -117,9 +259,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.55%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-31 16:42",
+      "selected_at": "2026-12-31 20:05",
       "first_seen": "2026-12-31 16:42",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "福达股份",
@@ -127,9 +269,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.97\">涨幅9.97%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.99%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-31 16:42",
+      "selected_at": "2026-12-31 20:05",
       "first_seen": "2026-12-31 16:42",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "杭州热电",
@@ -137,9 +279,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.40%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-31 16:42",
+      "selected_at": "2026-12-31 20:05",
       "first_seen": "2026-12-31 16:42",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "丰元股份",
@@ -147,9 +289,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.97\">涨幅9.97%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率9.48%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-31 16:42",
+      "selected_at": "2026-12-31 20:05",
       "first_seen": "2026-12-31 16:42",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "万向德农",
@@ -157,59 +299,9 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率9.40%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-31 16:42",
+      "selected_at": "2026-12-31 20:05",
       "first_seen": "2026-12-31 16:42",
-      "is_new": true
-    },
-    {
-      "name": "科安达",
-      "code": "002972",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.05\">涨幅10.05%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.21%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-31 16:42",
-      "first_seen": "2026-12-31 16:42",
-      "is_new": true
-    },
-    {
-      "name": "正川股份",
-      "code": "603976",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.00\">涨幅10.00%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.13%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-31 16:42",
-      "first_seen": "2026-12-31 16:42",
-      "is_new": true
-    },
-    {
-      "name": "兰石重装",
-      "code": "603169",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.72%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-31 16:42",
-      "first_seen": "2026-12-31 16:42",
-      "is_new": true
-    },
-    {
-      "name": "永鼎股份",
-      "code": "600105",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"10.01\">涨幅10.01%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率8.57%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-31 16:42",
-      "first_seen": "2026-12-31 16:42",
-      "is_new": true
-    },
-    {
-      "name": "乐凯胶片",
-      "code": "600135",
-      "keywords": "放量",
-      "reason": "菠菜推荐 | <span class=\"chg-val\" data-chg=\"0.00\">涨幅0.00%</span> | <span class=\"vol-val\" data-vol=\"5.3\">量比5.3</span> | <span class=\"turnover-val\">换手率0.00%</span>",
-      "source": "菠菜",
-      "selected_at": "2026-12-31 16:42",
-      "first_seen": "2026-12-31 16:42",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
