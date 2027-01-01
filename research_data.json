@@ -1,8 +1,8 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2027-01-01 12:02:41",
+  "updated_at": "2027-01-01 20:02:42",
   "stats": {
-    "processed": 12,
+    "processed": 18,
     "alerts": 0,
     "filtered": 8
   },
@@ -239,7 +239,7 @@
       "keywords": "直接提及[东方海洋]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2027-01-01 12:05",
+      "selected_at": "2027-01-01 20:05",
       "first_seen": "2026-12-31 20:05",
       "is_new": false
     },
@@ -249,9 +249,9 @@
       "keywords": "直接提及[白云机场]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2027-01-01 12:05",
+      "selected_at": "2027-01-01 20:05",
       "first_seen": "2027-01-01 12:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "五粮液",
@@ -259,9 +259,9 @@
       "keywords": "直接提及[五粮液]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2027-01-01 12:05",
+      "selected_at": "2027-01-01 20:05",
       "first_seen": "2027-01-01 12:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "紫光股份",
@@ -269,9 +269,9 @@
       "keywords": "直接提及[紫光股份]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2027-01-01 12:05",
+      "selected_at": "2027-01-01 20:05",
       "first_seen": "2027-01-01 12:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "盛邦安全",
@@ -279,9 +279,9 @@
       "keywords": "直接提及[盛邦安全]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2027-01-01 12:05",
+      "selected_at": "2027-01-01 20:05",
       "first_seen": "2027-01-01 12:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "吉大正元",
@@ -289,7 +289,7 @@
       "keywords": "直接提及[吉大正元]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2027-01-01 12:05",
+      "selected_at": "2027-01-01 20:05",
       "first_seen": "2026-12-31 20:05",
       "is_new": false
     },
@@ -299,7 +299,7 @@
       "keywords": "直接提及[启明星辰]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2027-01-01 12:05",
+      "selected_at": "2027-01-01 20:05",
       "first_seen": "2026-12-31 20:05",
       "is_new": false
     },
@@ -309,7 +309,7 @@
       "keywords": "直接提及[天融信]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2027-01-01 12:05",
+      "selected_at": "2027-01-01 20:05",
       "first_seen": "2026-12-31 20:05",
       "is_new": false
     },
@@ -319,7 +319,7 @@
       "keywords": "直接提及[海洋王]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2027-01-01 12:05",
+      "selected_at": "2027-01-01 20:05",
       "first_seen": "2026-12-31 20:05",
       "is_new": false
     },
@@ -329,7 +329,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.32%</span>",
       "source": "杰克",
-      "selected_at": "2027-01-01 12:05",
+      "selected_at": "2027-01-01 20:05",
       "first_seen": "2026-12-31 16:42",
       "is_new": false
     },
@@ -339,7 +339,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.16%</span>",
       "source": "杰克",
-      "selected_at": "2027-01-01 12:05",
+      "selected_at": "2027-01-01 20:05",
       "first_seen": "2026-12-31 16:42",
       "is_new": false
     },
@@ -349,7 +349,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.20%</span>",
       "source": "杰克",
-      "selected_at": "2027-01-01 12:05",
+      "selected_at": "2027-01-01 20:05",
       "first_seen": "2026-12-31 16:42",
       "is_new": false
     },
@@ -359,7 +359,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.19%</span>",
       "source": "杰克",
-      "selected_at": "2027-01-01 12:05",
+      "selected_at": "2027-01-01 20:05",
       "first_seen": "2026-12-31 16:42",
       "is_new": false
     },
@@ -369,7 +369,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.62%</span>",
       "source": "杰克",
-      "selected_at": "2027-01-01 12:05",
+      "selected_at": "2027-01-01 20:05",
       "first_seen": "2026-12-31 16:42",
       "is_new": false
     },
@@ -379,7 +379,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.55%</span>",
       "source": "杰克",
-      "selected_at": "2027-01-01 12:05",
+      "selected_at": "2027-01-01 20:05",
       "first_seen": "2026-12-31 16:42",
       "is_new": false
     }
