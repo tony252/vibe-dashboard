@@ -1,12 +1,88 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31 20:02:52",
+  "updated_at": "2027-01-01 12:02:41",
   "stats": {
-    "processed": 4,
+    "processed": 12,
     "alerts": 0,
-    "filtered": 4
+    "filtered": 8
   },
   "events": [
+    {
+      "time": "2027-01-01 10:05",
+      "type": "archive",
+      "title": "“中国第一机场”易主",
+      "content": "作者 |第一财经马一凡 时隔两年，广州从上海手中夺回了“中国第一机场”的宝座。 据航班管家DAST统计，截至2026年12月30日，广州白云机场年内累计旅客吞吐量达到9040...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/wm/2027-01-01/doc-inkhcakr5582175.shtml",
+      "stocks": [
+        {
+          "name": "白云机场",
+          "code": "600004",
+          "match_reason": "直接提及[白云机场]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2027-01-01 09:09",
+      "type": "archive",
+      "title": "飞天、精品茅台领涨 习酒君品四连阳古井贡古20反弹 五粮液双品齐跌青花汾青花郎走低 白酒总价三连阳告终",
+      "content": "新浪财经“酒价内参”过去24小时收集的数据显示，1月1日中国白酒业12大单品的终端零售均价四涨六跌两平，下跌酒品的数量占优，而累计跌幅仅略微超出上涨端...",
+      "source": "新浪财经",
+      "source_url": "https://finance.sina.com.cn/chanjing/jync/2027-01-01/doc-inkhawak8562259.shtml",
+      "stocks": [
+        {
+          "name": "五粮液",
+          "code": "000858",
+          "match_reason": "直接提及[五粮液]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-31 17:40",
+      "type": "archive",
+      "title": "【数据看盘】多路资金联手抢筹华为算力人气股，超4亿元资金买入紫光股份",
+      "content": "①华为算力人气股常山北明获一家机构买入1.36亿，开源证券西安西大街营业部买入1.14亿，同时国泰海通证券北京安贞门营业部买入6181万。\n②涨停的紫光股份获四家机构买入2.46亿，深股通买入1.01亿，同时开源证券西安西大街营业部买入1.39亿。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2578686",
+      "stocks": [
+        {
+          "name": "紫光股份",
+          "code": "000938",
+          "match_reason": "直接提及[紫光股份]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
+    {
+      "time": "2026-12-31 17:22",
+      "type": "archive",
+      "title": "【焦点复盘】双创指数低开高走涨超1.4%，全市场近150股涨逾9%，铜矿股强势爆发",
+      "content": "①连板晋级率升至三成以上，市场短线情绪显著回暖，前期人气龙头粤宏远A上演地天板。网络安全概念持续火爆，奇安信、盛邦安全等多只20厘米股涨停； ②沪指后市若能持续站稳10周均线上方并带动周线MACD金叉，则中期反弹窗口有望开启。",
+      "source": "财联社",
+      "source_url": "https://www.cls.cn/detail/2578646",
+      "stocks": [
+        {
+          "name": "盛邦安全",
+          "code": "688651",
+          "match_reason": "直接提及[盛邦安全]（选股推荐）"
+        }
+      ],
+      "verification": {
+        "memory": false,
+        "source": true
+      }
+    },
     {
       "time": "2026-12-31 12:16",
       "type": "archive",
@@ -150,7 +226,11 @@
     "003029": "2026-12-31 20:05",
     "002439": "2026-12-31 20:05",
     "002212": "2026-12-31 20:05",
-    "002724": "2026-12-31 20:05"
+    "002724": "2026-12-31 20:05",
+    "600004": "2027-01-01 12:05",
+    "000858": "2027-01-01 12:05",
+    "000938": "2027-01-01 12:05",
+    "688651": "2027-01-01 12:05"
   },
   "watchlist": [
     {
@@ -159,8 +239,48 @@
       "keywords": "直接提及[东方海洋]（选股推荐）",
       "reason": "新闻提及 | 2次",
       "source": "event",
-      "selected_at": "2026-12-31 20:05",
+      "selected_at": "2027-01-01 12:05",
       "first_seen": "2026-12-31 20:05",
+      "is_new": false
+    },
+    {
+      "name": "白云机场",
+      "code": "600004",
+      "keywords": "直接提及[白云机场]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2027-01-01 12:05",
+      "first_seen": "2027-01-01 12:05",
+      "is_new": true
+    },
+    {
+      "name": "五粮液",
+      "code": "000858",
+      "keywords": "直接提及[五粮液]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2027-01-01 12:05",
+      "first_seen": "2027-01-01 12:05",
+      "is_new": true
+    },
+    {
+      "name": "紫光股份",
+      "code": "000938",
+      "keywords": "直接提及[紫光股份]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2027-01-01 12:05",
+      "first_seen": "2027-01-01 12:05",
+      "is_new": true
+    },
+    {
+      "name": "盛邦安全",
+      "code": "688651",
+      "keywords": "直接提及[盛邦安全]（选股推荐）",
+      "reason": "新闻提及 | 1次",
+      "source": "event",
+      "selected_at": "2027-01-01 12:05",
+      "first_seen": "2027-01-01 12:05",
       "is_new": true
     },
     {
@@ -169,9 +289,9 @@
       "keywords": "直接提及[吉大正元]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-31 20:05",
+      "selected_at": "2027-01-01 12:05",
       "first_seen": "2026-12-31 20:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "启明星辰",
@@ -179,9 +299,9 @@
       "keywords": "直接提及[启明星辰]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-31 20:05",
+      "selected_at": "2027-01-01 12:05",
       "first_seen": "2026-12-31 20:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "天融信",
@@ -189,9 +309,9 @@
       "keywords": "直接提及[天融信]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-31 20:05",
+      "selected_at": "2027-01-01 12:05",
       "first_seen": "2026-12-31 20:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "海洋王",
@@ -199,9 +319,9 @@
       "keywords": "直接提及[海洋王]（选股推荐）",
       "reason": "新闻提及 | 1次",
       "source": "event",
-      "selected_at": "2026-12-31 20:05",
+      "selected_at": "2027-01-01 12:05",
       "first_seen": "2026-12-31 20:05",
-      "is_new": true
+      "is_new": false
     },
     {
       "name": "电科数字",
@@ -209,7 +329,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.32%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-31 20:05",
+      "selected_at": "2027-01-01 12:05",
       "first_seen": "2026-12-31 16:42",
       "is_new": false
     },
@@ -219,7 +339,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.16%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-31 20:05",
+      "selected_at": "2027-01-01 12:05",
       "first_seen": "2026-12-31 16:42",
       "is_new": false
     },
@@ -229,7 +349,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.20%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-31 20:05",
+      "selected_at": "2027-01-01 12:05",
       "first_seen": "2026-12-31 16:42",
       "is_new": false
     },
@@ -239,7 +359,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.19%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-31 20:05",
+      "selected_at": "2027-01-01 12:05",
       "first_seen": "2026-12-31 16:42",
       "is_new": false
     },
@@ -249,7 +369,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.62%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-31 20:05",
+      "selected_at": "2027-01-01 12:05",
       "first_seen": "2026-12-31 16:42",
       "is_new": false
     },
@@ -259,47 +379,7 @@
       "keywords": "涨停",
       "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率6.55%</span>",
       "source": "杰克",
-      "selected_at": "2026-12-31 20:05",
-      "first_seen": "2026-12-31 16:42",
-      "is_new": false
-    },
-    {
-      "name": "福达股份",
-      "code": "603166",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.97\">涨幅9.97%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率4.99%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-31 20:05",
-      "first_seen": "2026-12-31 16:42",
-      "is_new": false
-    },
-    {
-      "name": "杭州热电",
-      "code": "605011",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.99\">涨幅9.99%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率3.40%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-31 20:05",
-      "first_seen": "2026-12-31 16:42",
-      "is_new": false
-    },
-    {
-      "name": "丰元股份",
-      "code": "002805",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.97\">涨幅9.97%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率9.48%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-31 20:05",
-      "first_seen": "2026-12-31 16:42",
-      "is_new": false
-    },
-    {
-      "name": "万向德农",
-      "code": "600371",
-      "keywords": "涨停",
-      "reason": "杰克推荐 | <span class=\"chg-val\" data-chg=\"9.98\">涨幅9.98%</span> | <span class=\"vol-val\" data-vol=\"0.0\">量比0.0</span> | <span class=\"turnover-val\">换手率9.40%</span>",
-      "source": "杰克",
-      "selected_at": "2026-12-31 20:05",
+      "selected_at": "2027-01-01 12:05",
       "first_seen": "2026-12-31 16:42",
       "is_new": false
     }
